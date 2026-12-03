@@ -25,3 +25,9 @@ Docs/Entregavel2/*_v4.pdf
 Docs/Entregavel2/fig.py
 Docs/Entregavel2/gerar.js
 Docs/Entregavel2/matriz.py
+
+# Correcoes da banca: texto do TCC por secao e guia da UNIP ficam so no disco (repositorio publico)
+CORRECOES_BANCA/tcc_v*/
+CORRECOES_BANCA/referencia/
+HISTORICO_VERSOES.md
+CORRECOES_BANCA/DEVOLUTIVA.md
