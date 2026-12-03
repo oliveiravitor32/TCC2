@@ -5,7 +5,7 @@ Itens citados como `N` ou `N.k` = numeração de `DEVOLUTIVA.md`.
 
 Estados: `a fazer` · `em análise` · `decidido` (registrado em DECISOES.md) · `aplicado vNN` · `revisado` (só os autores marcam) · `rebuttal ok`
 
-> **Versão de trabalho atual: v81** (atualize esta linha a cada versão nova, com a numeração de capítulos em vigor).
+> **Versão de trabalho atual: v82** (03/12/2026) — **a v82 salva pelos autores no Word é a base da v83** (não regerar pelo script), já na estrutura de 7 capítulos: 1 Introdução · 2 Fundamentação teórica e revisão bibliográfica · 3 Metodologia da pesquisa · 4 Desenvolvimento · 5 Resultados · 6 Análise dos resultados · 7 Conclusões e trabalhos futuros · Apêndice H = cronograma. Texto por seção em `tcc_v82/`; mapa de títulos, quadros, figuras e remissões v81 → v82 em `v82_remissoes.md`. **A partir daqui, citar seções e parágrafos `[n]` pela v82.** (Decisões D-05 a D-19 citam parágrafos da v81: usar o mapa.)
 
 ---
 
@@ -41,11 +41,16 @@ Se atrasar, o que **não** pode cair: 4, 7, 11, 26, 27, 28 (enquadramento e conc
 
 | Item | Tarefa | Dific. | Estado |
 |---|---|---|---|
-| 13 | Estrutura de 7 capítulos: Introdução, Fundamentação, Metodologia, **Desenvolvimento** (novo), Resultados, Análise, Conclusões. Compatível com o guia da UNIP (exige só introdução, desenvolvimento e conclusão: `referencia/manual_normalizacao_unip_2025.txt`) | M | a fazer |
-| 12 | Mover os trechos da tabela 12.T1–12.T24 (separar seção que mistura procedimento/resultado) | M | a fazer |
-| 22 (parte) | Banco de dados → Desenvolvimento | F | a fazer |
-| 23 (parte) | Privacidade (3.10) → Fundamentação | F | a fazer |
-| 12.T22 | Cronograma (3.12.8) → Apêndice | F | a fazer |
+| 13 | Estrutura de 7 capítulos: Introdução, Fundamentação, Metodologia, **Desenvolvimento** (novo), Resultados, Análise, Conclusões. Compatível com o guia da UNIP (exige só introdução, desenvolvimento e conclusão: `referencia/manual_normalizacao_unip_2025.txt`) | M | aplicado v82 · revisado (03/12, pelos autores) · rebuttal ok |
+| 12 | Mover os trechos da tabela 12.T1–12.T24 (separar seção que mistura procedimento/resultado) | M | aplicado v82 (12.T2: [212]–[213] ficam em 1.4, por D-07) · revisado (03/12, pelos autores) · rebuttal ok |
+| 22 (parte) | Banco de dados → Desenvolvimento | F | aplicado v82 (4.9) · revisado (03/12, pelos autores) · rebuttal parcial |
+| 23 (parte) | Privacidade (3.10) → Fundamentação | F | aplicado v82 (fundamentação em 2.9; mecanismos em 4.8) · revisado (03/12, pelos autores) · rebuttal parcial |
+| 12.T22 | Cronograma (3.12.8) → Apêndice | F | aplicado v82 (Apêndice H) · revisado (03/12, pelos autores) · rebuttal ok |
+
+### Fase 2 — como foi feito e o que fica para a v83
+
+- `ferramentas_docx/rev_v82.py`: só move. Fora a ordem, mudaram: numeração dos títulos; 4 títulos renomeados com o termo da banca (capítulos 2, 3 e 7; 7.1 "Trabalhos futuros"); 9 títulos novos (1.3, 1.4.1, 3.7 reservados da Fase 1, **vazios**; 2.9, 3.3, 3.5, 4, 5.1, 5.2); o título "3.5.1 Conjuntos de dados…" caiu (ficou sozinho); 5 parágrafos divididos no ponto final de uma frase ([242], [370], [384], [391], [427] da v81); 466 remissões digitadas (seção, capítulo, quadro, figura) trocadas pelo mapa, 6 delas acertadas na revisão do autor (B2 de `REVISAO_v82.md`); roteiro de revisão em `REVISAO_v82.md`; "em 3.12.8" → "no Apêndice H". Conferido por script: palavras do texto corrido idênticas às da v81 (fora as remissões), 14 imagens, 26 tabelas e 40 legendas SEQ.
+- **Para a v83 (frases que a mudança deixou órfãs ou repetidas):** "Foi o que ocorreu na bancada" abrindo 5.1 (v82 [639]); "Encerrada a revisão" nas hipóteses (1.6); "Esta subseção" em 4.1; v82 [240] (fim de 1.8), [379] (abertura de 3.6, "etapas… construção do sistema") e [637] (abertura de 5) descrevem a estrutura antiga; 4.1.2 precisa remeter ao Apêndice H; repetições 4.7 × 6.2 ([443] da v81 × [695]), 3.3 × 5.3 (troca Melbourne → Zurique), 4.2 × 4.2.1; [469]–[470] da v81 ficaram como parágrafos comuns no meio da lista de limitações de 6.3; 3.7 (vazia) e 1.3/1.4.1 recebem o texto da Fase 1. **Também na v83: D-22 (abertura de 5.1), D-23 (demais frases órfãs, aprovadas de antemão; listar antes → depois), D-21 (tirar o valor da sessão de 3.5.1 e do Quadro 3) e as 12 frases da D-20** (custo/investimento/extrapolação/"economia" estimada), já aprovadas.
 
 ## Fase 3 — Texto (boa parte já existe: explicitar e separar)
 
