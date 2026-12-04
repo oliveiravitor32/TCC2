@@ -12,34 +12,34 @@ Agradecemos à banca examinadora a leitura cuidadosa do trabalho e as recomenda�
 |---|---|---|---|---|
 | 1 | Origem e representatividade dos dados | | | |
 | 2 | Identificação das fontes de dados | | | |
-| 3 | Delimitação e proposta de integração | | | |
-| 4 | Caracterização como prova de conceito | | | |
+| 3 | Delimitação e proposta de integração | Quadro novo com a situação de cada sistema externo, interface, conjunto de dados e componente (real, implementado, emulado, simulado ou proposto) e a condição para implantação real; ausência de integração efetiva declarada na contextualização e na delimitação | Quadro 16 | 1.1, 1.4, 1.4.1, 4.3 / p. |
+| 4 | Caracterização como prova de conceito | Trabalho caracterizado como prova de conceito no título, no Resumo, no Abstract, no objetivo geral, na Metodologia, nos Resultados e nas Conclusões; subseção nova com as cinco dimensões de viabilidade e a situação de cada uma; frases de extrapolação, de custo e de "economia" revistas para análise documental ou estimativa | Quadro 1 | Capa, 1.4, 1.4.1, 1.5.1, 3.1, 4.3, 4.4, 5, 6.4, 7 / p. |
 | 5 | Requisitos e níveis de IoT | | | |
 | 6 | Integração protótipo × decisão; falhas | | | |
-| 7 | Pergunta de pesquisa | | | |
-| 8 | Objetivos | | | |
+| 7 | Pergunta de pesquisa | Subseção própria com a pergunta principal e quatro subperguntas ligadas às hipóteses e aos objetivos; problema reescrito como enunciado afirmativo, para não haver duas perguntas <!-- pendente: resposta nas Conclusões (itens 27/28) e coluna da matriz de rastreabilidade (item 15) --> | — | 1.2, 1.3 / p. |
+| 8 | Objetivos | Objetivo geral e dez objetivos específicos reescritos para o que foi desenvolvido e avaliado, com o objetivo de Internet das Coisas explícito (f); etapas da Metodologia remetem às letras novas <!-- pendente: matriz de rastreabilidade (item 15) e avaliação individual (item 26) --> | — | 1.5, 3.6 / p. |
 | 9 | Fundamentação bibliográfica | | | |
-| 10 | Justificativa e lacuna | | | |
-| 11 | Hipóteses | | | |
+| 10 | Justificativa e lacuna | Justificativa reescrita em oito pontos (10.1–10.8), sem repetir a contextualização, cada um apoiado na literatura já revisada; lacuna remetida a 2.11; benefícios apresentados como esperados, com o que foi estimado na prova de conceito | — | 1.7 / p. |
+| 11 | Hipóteses | Hipóteses na Introdução, depois dos objetivos; H1 operacionalizada e H2 sem a parte retórica; quadro com fundamentação, subpergunta, variáveis, métrica, critério de aceitação e escopo; procedimento de avaliação por hipótese na Metodologia <!-- pendente: síntese conclusiva (item 27) --> | Quadro 2 | 1.6, 3.7 / p. |
 | 12 | Reorganização dos conteúdos | Os 24 trechos da tabela 12.T1–12.T24 levados ao capítulo indicado; seções mistas separadas em procedimento (Metodologia), implementação (Desenvolvimento), resultado (Resultados) e interpretação (Análise), sem duplicar texto | Quadro de correspondência 12.Tk → seção, abaixo | 2.2, 2.9, 1.6, 3.5, 3.8, 3.9, Cap. 4, 5.1–5.3, 5.6, 6.2, 6.3, Apêndice H / p. |
 | 13 | Estrutura acadêmica | Monografia reorganizada nos 7 capítulos propostos, com o capítulo novo de Desenvolvimento; compatível com o Guia da UNIP, que exige introdução, desenvolvimento e conclusão | Sumário | Caps. 1–7 / p. |
-| 14 | Arquitetura | | | |
+| 14 | Arquitetura | Arquitetura implementada na prova de conceito em diagrama de implantação UML, com cada elemento marcado como implementado, emulado, simulado, externo ou proposto; arquitetura de referência em diagrama próprio, toda proposta; quadro dos dezesseis elementos 14.1–14.16 | Figuras 4 e 13; Quadro 14 | 4.2, 4.2.2, 4.10 / p. |
 | 15 | Requisitos e rastreabilidade | | | |
 | 16 | Modelo preditivo | | | |
 | 17 | Inferência fuzzy | | | |
-| 18 | Conformidade normativa | | | |
+| 18 | Conformidade normativa | Normas pertinentes identificadas; quadro dos requisitos 18.1–18.8 com a forma de consideração, o que se avalia em bancada ou simulação e o que depende de instalação real; declaração de que a medição de bancada não comprova conformidade | Quadro 5 | 3.4 / p. |
 | 19 | Metodologia experimental e fotometria | | | |
-| 20 | Consumo energético | | | |
-| 21 | Associação espacial e GeoSampa | | | |
-| 22 | Banco de dados | (parte) Documentação do banco movida para o Desenvolvimento, nos modelos conceitual, lógico (diagrama entidade-relacionamento) e físico <!-- pendente (Fase 5): dicionário de dados, 22.5–22.14 e implementado × futuro --> | Quadros 16 e 17, Figura 11 | 4.9 / p. |
+| 20 | Consumo energético | Quadro das grandezas do cálculo (valor, origem, natureza; nenhum consumo medido); regimes 20.1–20.4 nomeados; relação luz × potência fundamentada na bancada pela calibração e mantida como hipótese na luminária de referência, com o efeito de uma parcela fixa; projeção municipal não feita, por falta de perfil anual de ocupação | Quadro 8; Tabela 2 | 3.8, 5.8 / p. |
+| 21 | Associação espacial e GeoSampa | Quadro com origem, sistema de referência, datas, critérios, tratamento de inconsistências e contagens (21.1–21.10); contagem corrigida (19 dos 35 postes em três ou mais trechos); declaração de que a associação é representação construída para a prova de conceito e de que a movimentação não é real | Quadro 24 | 5.2 / p. |
+| 22 | Banco de dados | (parte) Documentação do banco movida para o Desenvolvimento, nos modelos conceitual, lógico (diagrama entidade-relacionamento) e físico <!-- pendente (Fase 5): dicionário de dados, 22.5–22.14 e implementado × futuro --> | Quadros 22 e 23, Figura 12 | 4.9 / p. |
 | 23 | Segurança e privacidade | (parte) Fundamentação sobre privacidade, reconhecimento facial e desvio de finalidade movida para a Fundamentação; mecanismos implementados no Desenvolvimento <!-- pendente (Fase 5): 23.1–23.12 e procedimentos de avaliação na Metodologia --> | — | 2.9, 4.8 / p. |
 | 24 | Casos de teste | | | |
 | 25 | Discussão científica | | | |
 | 26 | Avaliação dos objetivos específicos | | | |
 | 27 | Síntese das hipóteses | | | |
 | 28 | Conclusões | | | |
-| 29 | Trabalhos futuros | | | |
-| 30 | ABNT e revisão documental | | | |
+| 29 | Trabalhos futuros | Trabalhos futuros em dois grupos: da prova de conceito à operação, na ordem de prioridade 29.1–29.11, com cinco itens novos, e aprimoramentos técnicos; nenhum requisito obrigatório transferido para o futuro | — | 7.1 / p. |
+| 30 | ABNT e revisão documental | (parte) Sumário e listas de quadros, figuras e tabelas no formato do Guia da UNIP; lista de siglas completada; título e fonte em todas as ilustrações, tabelas pelas normas tabulares do IBGE; citações conforme a ABNT NBR 10520:2023; referências completadas (local dos periódicos, trabalhos em evento, dissertação, destaque do título) e referência não citada movida à Bibliografia consultada; apêndices conferidos; ficha catalográfica; capa, folha de rosto e folha de aprovação pelos modelos do Guia <!-- pendente (08/12): 30.9 referências cruzadas, 30.11 terminologia, 30.12 alinhamento Resumo × objetivos × resultados × conclusões, nova varredura de siglas, F9 e ficha com o número final de folhas --> | Ficha catalográfica; Sumário; listas; Quadro 29 | Pré-textuais, Referências, Bibliografia consultada, Apêndices / p. |
 
 ## Parágrafos por item
 
@@ -76,6 +76,25 @@ Agradecemos à banca a indicação precisa, trecho a trecho, do que estava fora 
 | 12.T23 | Execução dos casos de teste | Resultados, 5.6 |
 | 12.T24 | Banco de dados | Desenvolvimento, 4.9 |
 
+### Item 4 — Caracterização como prova de conceito
+
+Agradecemos à banca a observação, que corrige o enquadramento do trabalho. O trabalho passou a ser apresentado como prova de conceito desde o título, que passou a ser "Integração de Sistemas de Monitoramento Urbano e Telegestão da Iluminação Pública: Uma Prova de Conceito para o Município de São Paulo", até o Resumo, o Abstract, o objetivo geral, a Metodologia, os Resultados e as Conclusões. A nova subseção 1.4.1 define a prova de conceito pelas três condições apontadas — dados emulados, ausência de integração efetiva e dispositivo experimental — e distingue, no Quadro 1, as cinco dimensões de viabilidade pedidas: a técnica experimental é a demonstrada; a conceitual é argumentada por análise documental; a operacional, parcialmente indicada; a econômica e a de escala municipal não foram avaliadas. As frases que extrapolavam o resultado de bancada ao parque, ou que tratavam como economia obtida o que é consumo estimado, foram revistas.
+
+### Item 7 — Pergunta de pesquisa
+
+Agradecemos a recomendação. A pergunta de pesquisa ganhou subseção própria (1.3), logo depois do problema, e foi formulada para o que efetivamente se testou: uma prova de conceito, em condições controladas, com dados urbanos emulados e sem integração real. Ela se desdobra em quatro subperguntas, três ligadas às hipóteses e uma descritiva, de latência e consumo. O problema (1.2) passou a enunciado afirmativo, para que o texto tenha uma única pergunta.
+<!-- completar nos itens 15 e 27/28: tabela 7.1–7.8 → seção e a resposta nas Conclusões -->
+
+### Item 8 — Objetivos
+
+Agradecemos a observação. O objetivo geral foi reescrito para o que o trabalho desenvolveu e avaliou, como prova de conceito, e os objetivos específicos passaram a dez, entre eles um objetivo de Internet das Coisas (f) que antes não figurava como tal: implementar o nó e sua comunicação com a camada de decisão e validar o percurso completo e o comportamento sob falhas. O parágrafo que excluía o protótipo e a nuvem dos objetivos foi retirado, e as etapas da Metodologia (3.6) remetem às letras novas.
+<!-- completar nos itens 15 e 26: matriz de rastreabilidade e avaliação individual de cada objetivo -->
+
+### Item 11 — Hipóteses
+
+Agradecemos a orientação. As hipóteses passaram à Introdução (1.6), depois dos objetivos e antes da justificativa, com o mesmo conteúdo, para não formular hipótese depois do resultado: a H1 foi operacionalizada pela aderência ao envelope esperado, e a H2 perdeu a parte retórica. O Quadro 2 indica, para cada uma, a fundamentação, a subpergunta e os objetivos, as variáveis independente e dependente, a métrica, o critério de aceitação e o escopo da avaliação, e a nova subseção 3.7 descreve o procedimento de avaliação de cada hipótese.
+<!-- completar no item 27: síntese conclusiva (sustentada / parcialmente / não sustentada / não testada) -->
+
 ### Item 13 — Estrutura acadêmica
 
 Agradecemos a recomendação de estrutura. A monografia passou a ter os sete capítulos propostos: Introdução; Fundamentação Teórica e Revisão Bibliográfica; Metodologia da Pesquisa; Desenvolvimento, capítulo novo que reúne a Engenharia de Software, a arquitetura, o nó de Internet das Coisas, as interfaces, a previsão, a inferência e o banco de dados; Resultados; Análise dos Resultados; e Conclusões e Trabalhos Futuros. A Introdução segue a ordem indicada pela banca — contextualização, problema, pergunta de pesquisa, delimitação, objetivos, hipóteses e justificativa —, e o histórico de atividades passou a apêndice. A estrutura é compatível com o Guia de Normalização da UNIP, que exige introdução, desenvolvimento e conclusão.
@@ -89,3 +108,36 @@ Agradecemos a orientação. A documentação do banco de dados passou ao capítu
 
 Agradecemos a observação. A fundamentação sobre privacidade, reconhecimento facial e risco de desvio de finalidade passou ao capítulo de Fundamentação Teórica (2.9), e os mecanismos de proteção de dados efetivamente implementados — publicação apenas de descritores agregados, ausência de atributo pessoal no banco e sensor que mede luz e não pessoas — ao capítulo de Desenvolvimento (4.8).
 <!-- completar na Fase 5: 23.1–23.12, procedimentos de avaliação na Metodologia e a demonstração de operação só com dado agregado -->
+
+### Item 3 — Delimitação e proposta de integração
+
+Agradecemos a observação. Um quadro novo no início de 4.3 (Quadro 16) responde aos pontos 3.1 a 3.9: para cada sistema externo, interface, conjunto de dados e componente, indica se é real, emulado, simulado, implementado ou apenas proposto, o que está disponível ou foi feito e a condição para a implantação real. A ausência de integração efetiva com o Smart Sampa e com a telegestão é declarada na contextualização (1.1), na delimitação (1.4) e na caracterização da prova de conceito (1.4.1), e a frase de 1.1 que podia sugerir integração já feita foi revista.
+
+### Item 10 — Justificativa e lacuna
+
+Agradecemos a orientação. A justificativa (1.7) foi reescrita sem repetir a contextualização e passou a tratar, cada um com apoio na literatura já revisada, das limitações dos regimes convencionais e da telegestão em uso, dos desafios da integração de dados urbanos, da relevância da iluminação adaptativa, do uso de modelos preditivos, da contribuição da Internet das Coisas, da lacuna (2.11) e da relevância para São Paulo. Os benefícios são apresentados como esperados, e o texto indica quais foram estimados ou demonstrados em bancada na prova de conceito e que nenhum foi demonstrado em campo.
+
+### Item 14 — Arquitetura
+
+Agradecemos a recomendação. A arquitetura implementada na prova de conceito passou a ser apresentada em diagrama de implantação UML (Figura 4, em 4.2.2), com cada elemento marcado como implementado, emulado no lugar de sistema real, simulado para a demonstração, externo e não integrado, ou proposto; a arquitetura de referência para operação em escala ganhou diagrama próprio (Figura 13, em 4.10), com todos os elementos marcados como propostos. A Figura 3, que mostra o fluxo funcional da decisão, foi mantida. O Quadro 14 relaciona os dezesseis elementos pedidos (14.1–14.16) ao componente correspondente, à sua situação e à seção em que é descrito.
+
+### Item 18 — Conformidade normativa
+
+Agradecemos a observação. O texto identifica as normas pertinentes — a ABNT NBR 5101, na edição de 2024, a ABNT NBR 5123, a ANSI C136.41 e a certificação compulsória do Inmetro — e um quadro novo em 3.4 (Quadro 5) relaciona cada requisito pedido (classificação da via, tráfego, pedestres, iluminância, uniformidade, visibilidade, limites operacionais e segurança) à forma como o trabalho o considera, indicando o que foi avaliado em bancada ou em simulação e o que só pode ser verificado em instalação real. O texto declara que a medição de bancada não comprova a conformidade de uma instalação de iluminação pública.
+
+### Item 20 — Consumo energético
+
+Agradecemos a observação. Todo consumo do trabalho é estimado, e não medido, e um quadro novo em 3.8 (Quadro 8) indica, grandeza por grandeza, a origem e a natureza de cada valor. A comparação abrange o regime convencional (fluxo pleno), a programação horária, a atenuação adaptativa por regras fixas e o mecanismo proposto (Tabela 2). A proporcionalidade entre luz e potência é fundamentada na bancada pela própria modulação e pela calibração medida; na luminária de referência, permanece hipótese, e o texto mostra, como ilustração, quanto a redução estimada diminui se houver parcela fixa de consumo. Não se projeta economia municipal, porque não há perfil anual de ocupação do município que a sustente.
+
+### Item 21 — Associação espacial e GeoSampa
+
+Agradecemos a observação. Um quadro novo em 5.2 (Quadro 24) documenta a origem dos dados geográficos, o sistema de referência, as datas de extração e de atualização, os critérios do recorte e da associação, o tratamento das inconsistências encontradas e as contagens de registros processados, associados e não associados; a recontagem corrigiu um valor do texto (19 dos 35 postes, e não 17 dos 36, caem em três ou mais trechos). O texto declara que os trechos e os postes são registros reais do cadastro municipal, mas que a associação entre eles é uma representação construída para a prova de conceito, e que a movimentação empregada não é a movimentação real desses trechos.
+
+### Item 29 — Trabalhos futuros
+
+Agradecemos a recomendação. Os trabalhos futuros (7.1) foram reorganizados em dois grupos: o primeiro segue a ordem de prioridade indicada, dos dados reais e do acesso autorizado às plataformas até a implantação experimental em trechos autorizados, com cinco itens novos (acesso autorizado, validação em ambiente externo, avaliação de segurança, viabilidade econômica e implantação experimental); o segundo reúne os aprimoramentos técnicos. Nenhum requisito obrigatório desta revisão foi transferido para trabalho futuro: a campanha de falhas, a matriz de requisitos de Internet das Coisas e os casos de teste são atendidos no próprio trabalho.
+
+### Item 30 — Adequação às normas ABNT e revisão documental
+
+Agradecemos a recomendação. A monografia foi revista segundo as normas da ABNT e o Guia de Normalização da UNIP. A numeração progressiva das seções foi refeita com a nova estrutura de sete capítulos, os títulos seguem a hierarquia tipográfica do Guia, e o sumário e as listas de quadros, de figuras e de tabelas apresentam o indicativo numa coluna e o título alinhado na seguinte, como no modelo institucional; a lista de siglas foi completada com as siglas empregadas no texto. Todas as ilustrações têm título na parte superior e fonte na inferior, o código do Apêndice F passou a quadro (Quadro 29), e as tabelas seguem as normas de apresentação tabular do IBGE. As citações entre parênteses passaram a maiúsculas e minúsculas, conforme a ABNT NBR 10520:2023, e as referências ganharam o local dos periódicos, a forma própria dos trabalhos publicados em anais de evento, os dados completos da dissertação citada e o destaque do título em todas as entradas; a única referência não citada no texto passou à Bibliografia consultada. Os apêndices foram conferidos quanto ao título, à paginação contínua e à formatação, e o trabalho não tem anexos; foram ainda acrescentados a ficha catalográfica e os agradecimentos, e a capa, a folha de rosto e a folha de aprovação seguem os modelos do Guia.
+<!-- completar na versão final (08/12): 30.9 referências cruzadas, 30.11 coerência terminológica, 30.12 alinhamento entre Resumo, objetivos, resultados e conclusões; nova varredura das siglas; F9; ficha com o número final de folhas -->
