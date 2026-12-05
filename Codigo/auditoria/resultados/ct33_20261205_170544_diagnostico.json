@@ -1,0 +1,13 @@
+{
+  "v6-zurique": {
+    "divergentes": 8437,
+    "explicadas_pelo_arredondamento": 8437,
+    "restricao_gravada=nenhuma": 8437
+  },
+  "v4-volume": {
+    "divergentes": 126,
+    "restricao_gravada=taxa": 126
+  },
+  "entradas_distintas_divergentes_v6": 2264,
+  "grade": "observada e prevista gravadas +- 0,00005, 11 x 11 pontos"
+}
