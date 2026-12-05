@@ -1,0 +1,29 @@
+Aviso de fonte e licenca: arquivos derivados da contagem de pedestres de Melbourne
+
+Fonte: City of Melbourne (City of Melbourne Open Data Team), conjunto
+"Pedestrian Counting System (counts per hour)",
+pedestrian-counting-system-monthly-counts-per-hour, em
+https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-monthly-counts-per-hour/
+Copia empregada: extraida em 23/09/2026 (registro em Codigo/modelo/dados/extracao.json,
+com o resumo SHA-256). O arquivo original nao e versionado neste repositorio.
+
+Licenca da fonte: Creative Commons Atribuicao 4.0 Internacional (CC BY 4.0),
+declarada no portal: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Arquivos deste repositorio derivados dessa fonte:
+  - Codigo/cenarios/avaliacao_ia/melbourne/*.json: 8 noites reais (18h as 6h)
+    de 4 sensores, com a contagem horaria convertida em nivel normalizado
+    (dividida pelo percentil 99 do sensor) e repetida a cada 5 min;
+  - Codigo/cenarios/resultados/**/avaliacao_ia_melbourne_*.json: resultados das
+    execucoes do sistema sobre essas noites;
+  - Codigo/modelo/modelo_previsao.json: modelo de previsao treinado sobre a serie;
+  - Codigo/modelo/resultados/metricas.json e comparacao_modelos.json: metricas
+    calculadas sobre a serie.
+
+Alteracoes feitas sobre os dados da fonte: selecao de sensores e noites por
+sorteio, normalizacao pelo percentil 99 de cada sensor, conversao da contagem
+horaria em eventos a cada 5 min e calculos de previsao e de metricas.
+
+A City of Melbourne nao endossa este trabalho nem o uso que ele faz dos dados.
+Este aviso cobre apenas os arquivos acima e nao atribui licenca de reutilizacao
+aos demais arquivos do repositorio.

@@ -52,7 +52,7 @@ Fase 4, itens 17 (D-46), 16 (D-47) e 1 (D-48). Parágrafos `[n]` e quadros do 'a
 ### Apêndice I, catálogo, Conjunto 3 (D-48; três campos novos)
 
 - **Antes:** (novo)
-- **Depois:** Metodologia de coleta original: Sensores de pedestres instalados pela cidade, que registram as passagens sob o sensor em cada hora, sem separação de sentido neste conjunto; a página do conjunto não descreve a tecnologia dos sensores | Unidades de medida: Pedestres por hora, na hora local de Melbourne; no modelo, nível adimensional, contagem dividida pelo percentil 99 do ponto | Critérios de seleção e tratamento: Sensores com cobertura de ao menos 98 % e ao menos 17.000 horas de registro (49 de 103); hora sem passagem mantida como zero; partição cronológica entre treino e teste
+- **Depois:** Metodologia de coleta original: Sensores de pedestres instalados pela cidade, que registram as passagens sob o sensor em cada hora; a cópia empregada traz o total dos dois sentidos; a página do conjunto não descreve a tecnologia dos sensores | Unidades de medida: Pedestres por hora, na hora local de Melbourne; no modelo, nível adimensional, contagem dividida pelo percentil 99 do ponto | Critérios de seleção e tratamento: Sensores com cobertura de ao menos 98 % e ao menos 17.000 horas de registro (49 de 103); hora sem passagem mantida como zero; partição cronológica entre treino e teste
 
 ### Apêndice I, catálogo, Conjunto 4 (D-48; três campos novos)
 
