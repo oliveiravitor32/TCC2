@@ -250,6 +250,10 @@ const MODOS = [
   { id: "trecho", rotulo: "Trecho" },
 ];
 
+// ?ponto=CODIGO no endereco (junto com ?evento=N) mostra so a decisao desse
+// poste: e o recorte usado para capturar uma decisao rastreada.
+const pontoDaUrl = new URLSearchParams(window.location.search).get("ponto");
+
 export default function Explicacoes({ eventos, trechos = [], pontos = [], filtro, setFiltro }) {
   const [explicacao, setExplicacao] = useState(null);
   const [erro, setErro] = useState(null);
@@ -361,7 +365,9 @@ export default function Explicacoes({ eventos, trechos = [], pontos = [], filtro
                 Nenhuma luminária do sistema neste trecho: a publicação fica registrada, mas não gera decisão.
               </p>
             ) : (
-              explicacao.decisoes.map((d) => <Decisao key={d.ponto} d={d} trechos={trechos} />)
+              explicacao.decisoes
+                .filter((d) => !pontoDaUrl || d.ponto === pontoDaUrl)
+                .map((d) => <Decisao key={d.ponto} d={d} trechos={trechos} />)
             )}
           </>
         )}

@@ -31,12 +31,15 @@ export default function App() {
     pontos: [], decisoes: [], telemetria: [], eventos: [], todosEventos: [], alertas: [], todosAlertas: [], energia: null,
   });
   const [trechos, setTrechos] = useState([]);
-  const [aba, setAba] = useState("mapa");
+  // ?evento=N no endereco abre direto a explicacao dessa publicacao: a lista
+  // da aba so mostra as 200 mais recentes, e o detalhe vale para qualquer uma.
+  const eventoDaUrl = Number(new URLSearchParams(window.location.search).get("evento")) || null;
+  const [aba, setAba] = useState(eventoDaUrl ? "explicacoes" : "mapa");
   // Trechos com que a modal de publicacao abre (null = fechada): os do poste
   // na tela (botao do topo) ou os selecionados no mapa.
   const [modalTrechos, setModalTrechos] = useState(null);
   // Filtro da aba "decisoes explicadas": por publicacao, luminaria ou trecho.
-  const [filtroExpl, setFiltroExpl] = useState({ modo: "publicacao", evento: null, ponto: null, trecho: null });
+  const [filtroExpl, setFiltroExpl] = useState({ modo: "publicacao", evento: eventoDaUrl, ponto: null, trecho: null });
   const [erro, setErro] = useState(null);
   const [rodando, setRodando] = useState(true);
   const [atualizadoEm, setAtualizadoEm] = useState(null);
