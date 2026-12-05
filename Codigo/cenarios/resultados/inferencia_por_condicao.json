@@ -1,0 +1,372 @@
+{
+  "varredura_monotonia_queda_maxima": {
+    "19h_prevista=0.03": 0.0,
+    "19h_prevista=0.18": 0.0,
+    "19h_prevista=0.5": 0.019,
+    "19h_observada=0.03": 0.0,
+    "19h_observada=0.18": 0.0,
+    "19h_observada=0.5": 0.0,
+    "01h_prevista=0.03": 0.0,
+    "01h_prevista=0.18": 0.0,
+    "01h_prevista=0.5": 0.125,
+    "01h_observada=0.03": 0.0,
+    "01h_observada=0.18": 0.0,
+    "01h_observada=0.5": 0.0
+  },
+  "base_regras": "v6-zurique",
+  "hash_regras": "62c42b03ff4af0ef0e456c809ebcf6d08c97d5992bba4c6d05a53ff5f9af7b03",
+  "classe": "P3 (degraus 1,0/0,75/0,5)",
+  "casos": [
+    {
+      "id": "C01",
+      "grupo": "Movimentação",
+      "condicao": "Observada e prevista altas, madrugada",
+      "observada": 0.5,
+      "prevista": 0.5,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        1.0,
+        1.0
+      ],
+      "obtido": 1.0,
+      "degrau": 0.0,
+      "regras_ativas": [
+        "R2",
+        "R3"
+      ],
+      "ativacoes": {
+        "R2": 1.0,
+        "R3": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C02",
+      "grupo": "Movimentação",
+      "condicao": "Observada e prevista médias, madrugada",
+      "observada": 0.18,
+      "prevista": 0.18,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.75,
+        0.75
+      ],
+      "obtido": 0.75,
+      "degrau": 1.0,
+      "regras_ativas": [
+        "R4"
+      ],
+      "ativacoes": {
+        "R4": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C03",
+      "grupo": "Movimentação",
+      "condicao": "Observada e prevista baixas, madrugada",
+      "observada": 0.03,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.5,
+        0.5
+      ],
+      "obtido": 0.5,
+      "degrau": 2.0,
+      "regras_ativas": [
+        "R5"
+      ],
+      "ativacoes": {
+        "R5": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C04",
+      "grupo": "Movimentação",
+      "condicao": "Observada no tercil inferior, prevista baixa, madrugada",
+      "observada": 0.0693,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.625,
+        0.625
+      ],
+      "obtido": 0.625,
+      "degrau": 1.5,
+      "regras_ativas": [
+        "R4",
+        "R5"
+      ],
+      "ativacoes": {
+        "R4": 0.5,
+        "R5": 0.5
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C05",
+      "grupo": "Horário",
+      "condicao": "Observada e prevista baixas, início da noite",
+      "observada": 0.03,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-01T19:00:00",
+      "esperado": [
+        0.625,
+        0.625
+      ],
+      "obtido": 0.625,
+      "degrau": 1.5,
+      "regras_ativas": [
+        "R5",
+        "R7"
+      ],
+      "ativacoes": {
+        "R5": 1.0,
+        "R7": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C06",
+      "grupo": "Horário",
+      "condicao": "Observada e prevista baixas, transição para a madrugada",
+      "observada": 0.03,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-01T22:00:00",
+      "esperado": [
+        0.5,
+        0.625
+      ],
+      "obtido": 0.605,
+      "degrau": 1.5833,
+      "regras_ativas": [
+        "R5",
+        "R7"
+      ],
+      "ativacoes": {
+        "R5": 1.0,
+        "R7": 0.5
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C07",
+      "grupo": "Horário",
+      "condicao": "Observada e prevista baixas, pré-amanhecer",
+      "observada": 0.03,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-02T05:00:00",
+      "esperado": [
+        0.5,
+        0.5
+      ],
+      "obtido": 0.5,
+      "degrau": 2.0,
+      "regras_ativas": [
+        "R5"
+      ],
+      "ativacoes": {
+        "R5": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C08",
+      "grupo": "Demanda prevista",
+      "condicao": "Observada baixa, prevista média, madrugada",
+      "observada": 0.03,
+      "prevista": 0.18,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.75,
+        0.75
+      ],
+      "obtido": 0.75,
+      "degrau": 1.0,
+      "regras_ativas": [
+        "R6"
+      ],
+      "ativacoes": {
+        "R6": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C09",
+      "grupo": "Demanda prevista",
+      "condicao": "Observada baixa, prevista alta, madrugada",
+      "observada": 0.03,
+      "prevista": 0.5,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        1.0,
+        1.0
+      ],
+      "obtido": 1.0,
+      "degrau": 0.0,
+      "regras_ativas": [
+        "R3"
+      ],
+      "ativacoes": {
+        "R3": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C10",
+      "grupo": "Demanda prevista",
+      "condicao": "Observada média, prevista alta, madrugada",
+      "observada": 0.18,
+      "prevista": 0.5,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.875,
+        0.875
+      ],
+      "obtido": 0.875,
+      "degrau": 0.5,
+      "regras_ativas": [
+        "R3",
+        "R4"
+      ],
+      "ativacoes": {
+        "R3": 1.0,
+        "R4": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C15",
+      "grupo": "Demanda prevista",
+      "condicao": "Observada baixa, prevista alta, início da noite",
+      "observada": 0.03,
+      "prevista": 0.5,
+      "ocorrencia": false,
+      "momento": "2026-12-01T19:00:00",
+      "esperado": [
+        0.875,
+        0.875
+      ],
+      "obtido": 0.875,
+      "degrau": 0.5,
+      "regras_ativas": [
+        "R3",
+        "R7"
+      ],
+      "ativacoes": {
+        "R3": 1.0,
+        "R7": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C11",
+      "grupo": "Ocorrência",
+      "condicao": "Ocorrência reportada com observada e prevista baixas, madrugada",
+      "observada": 0.03,
+      "prevista": 0.03,
+      "ocorrencia": true,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        1.0,
+        1.0
+      ],
+      "obtido": 1.0,
+      "degrau": 0.0,
+      "regras_ativas": [
+        "R1"
+      ],
+      "ativacoes": {
+        "R1": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C12",
+      "grupo": "Indisponibilidade de dados",
+      "condicao": "Sem volume observado, prevista baixa, madrugada",
+      "observada": null,
+      "prevista": 0.03,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        1.0,
+        1.0
+      ],
+      "obtido": 1.0,
+      "degrau": 0.0,
+      "regras_ativas": [],
+      "ativacoes": {},
+      "sem_regra_ativa": true,
+      "passou": true
+    },
+    {
+      "id": "C13",
+      "grupo": "Indisponibilidade de dados",
+      "condicao": "Sem previsão (modo reativo), observada baixa, madrugada",
+      "observada": 0.03,
+      "prevista": null,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        0.5,
+        0.5
+      ],
+      "obtido": 0.5,
+      "degrau": 2.0,
+      "regras_ativas": [
+        "R5"
+      ],
+      "ativacoes": {
+        "R5": 1.0
+      },
+      "sem_regra_ativa": false,
+      "passou": true
+    },
+    {
+      "id": "C14",
+      "grupo": "Indisponibilidade de dados",
+      "condicao": "Sem volume observado e sem previsão, madrugada",
+      "observada": null,
+      "prevista": null,
+      "ocorrencia": false,
+      "momento": "2026-12-02T01:00:00",
+      "esperado": [
+        1.0,
+        1.0
+      ],
+      "obtido": 1.0,
+      "degrau": 0.0,
+      "regras_ativas": [],
+      "ativacoes": {},
+      "sem_regra_ativa": true,
+      "passou": true
+    }
+  ],
+  "aprovados": 15,
+  "total": 15
+}

@@ -1,0 +1,29 @@
+{
+  "tercis": {
+    "zurique": [
+      0.0693,
+      0.2946
+    ],
+    "melbourne": [
+      0.1038,
+      0.4053
+    ]
+  },
+  "blocos_noturnos_2019": 201360,
+  "fracao_faixa_muda": 0.1094,
+  "distribuicao_tercis_zurique": {
+    "baixa": 0.6235,
+    "media": 0.2388,
+    "alta": 0.1378
+  },
+  "distribuicao_tercis_melbourne": {
+    "baixa": 0.6831,
+    "media": 0.229,
+    "alta": 0.088
+  },
+  "mudancas": {
+    "media->baixa": 0.0596,
+    "alta->media": 0.0498
+  },
+  "leitura": "faixa pelos tercis de Zurique (vigentes) -> faixa pelos tercis de Melbourne; blocos de 15 min, 18h-6h, nivel observado normalizado pelo p99 do treino de cada ponto"
+}
