@@ -1,0 +1,26 @@
+Aviso de fonte e licenca: arquivos derivados do GeoSampa
+
+Fonte: GeoSampa, Prefeitura do Municipio de Sao Paulo (Secretaria Municipal de
+Urbanismo e Licenciamento e Prodam), servico WFS publico
+https://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs
+Camadas: geoportal:segmento_logradouro e geoportal:iluminacao_publica.
+Extracao: 27/09/2026.
+
+Licenca da fonte: Creative Commons Atribuicao-CompartilhaIgual 4.0
+Internacional (CC BY-SA 4.0), declarada no portal do GeoSampa:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode.pt
+
+Arquivos deste repositorio derivados dessa fonte, que seguem a mesma licenca
+CC BY-SA 4.0, com atribuicao ao GeoSampa:
+  - Codigo/cadastro/dados/recorte_jardim_helena.json
+  - Codigo/db/seed_cadastro.sql
+  - Codigo/db/seed_mapa.sql
+
+Alteracoes feitas sobre os dados da fonte: recorte de cerca de 210 m por 210 m
+no Jardim Helena (zona leste de Sao Paulo), conversao para JSON e para
+comandos SQL de carga do banco e, em seed_mapa.sql, coordenadas convertidas
+para WGS84. Em seed_mapa.sql, os nos de iluminacao associados aos postes sao
+simulados, apenas para a demonstracao do painel.
+
+Este aviso cobre apenas os arquivos acima. Os demais arquivos do repositorio
+nao tem licenca de reutilizacao declarada.
