@@ -40,6 +40,9 @@ def conn():
     for t in ("alerta_diagnostico", "telemetria", "decisao_evento", "decisao",
               "calibracao", "sessao_medicao", "evento_urbano"):
         c.execute(f"DELETE FROM {t}")
+    # A regua aprendida do banco local depende do que rodou nele (o servico aprende com os volumes dos ultimos
+    # 28 dias, inclusive os dos cenarios); os testes partem da regua inicial do cadastro (desfeito no rollback).
+    c.execute("UPDATE trecho_via SET referencia_aprendida = NULL")
     try:
         yield c
     finally:
