@@ -488,6 +488,17 @@ def test_explicacao_mostra_regras_e_correcao(cliente, conn):
     assert "observada = baixa" in d["regras_ativadas"][0]["texto"]
     assert d["restricao_aplicada"] == "nenhuma" and "sem correcao" in d["motivo_restricao"]
     assert d["nivel_emitido"] == 0.5
+    assert d["lux_medido"] is None and d["nivel_medido"] is None  # ainda sem telemetria
+
+    # O no responde logo que recebe o comando, ainda no inicio da rampa: a
+    # leitura se compara com o esperado do nivel aplicado nela, nao com o alvo.
+    conn.execute(
+        "INSERT INTO telemetria (decisao_id, ponto_de_luz_id, medido_em, duty, lux_medido, nivel_aplicado)"
+        " SELECT %s, ponto_de_luz_id, now(), 0.9, 9.85, 1.0 FROM decisao WHERE id = %s",
+        (d["decisao_id"], d["decisao_id"]))
+    d = cliente.get(f"/eventos/{ev['id']}/explicacao").json()["decisoes"][0]
+    assert d["lux_medido"] == 9.85 and d["nivel_medido"] == 1.0
+    assert d["lux_esperado_medicao"] == 10.0 and d["lux_esperado"] == 5.0
 
 
 def test_explicacao_de_evento_inexistente(cliente):

@@ -509,7 +509,7 @@ def explicar_evento(evento_id: int, decisao: UUID | None = None,
                d.id, d.criado_em, d.nivel_pretendido, d.nivel_emitido, d.restricao_aplicada,
                d.nivel_anterior, d.entrada, d.ativacoes, r.rotulo AS versao_base_regras,
                cm.iluminancia_media_min_lux / c.iluminancia_media_min_lux AS piso_fracao,
-               t.lux_medido, t.duty, c.iluminancia_media_min_lux AS lux_pleno
+               t.lux_medido, t.duty, t.nivel_aplicado, c.iluminancia_media_min_lux AS lux_pleno
           FROM trecho_ponto tp
           JOIN ponto_de_luz p ON p.id = tp.ponto_de_luz_id
           LEFT JOIN LATERAL (
@@ -566,6 +566,11 @@ def explicar_evento(evento_id: int, decisao: UUID | None = None,
             "lux_esperado": None if l["lux_pleno"] is None else round(emit * float(l["lux_pleno"]), 2),
             "lux_medido": None if l["lux_medido"] is None else float(l["lux_medido"]),
             "duty": None if l["duty"] is None else float(l["duty"]),
+            # O no mede logo que recebe o comando: numa descida, ainda no inicio
+            # da rampa. O esperado DESSA leitura e o do nivel aplicado nela.
+            "nivel_medido": None if l["nivel_aplicado"] is None else float(l["nivel_aplicado"]),
+            "lux_esperado_medicao": None if l["nivel_aplicado"] is None or l["lux_pleno"] is None
+            else round(float(l["nivel_aplicado"]) * float(l["lux_pleno"]), 2),
         })
         decisoes.append(item)
 

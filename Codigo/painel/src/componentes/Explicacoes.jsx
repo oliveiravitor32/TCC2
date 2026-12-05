@@ -102,6 +102,38 @@ function ModalTrechos({ ponto, observada, children, fechar }) {
   );
 }
 
+// O no mede uma vez, logo que recebe o comando. Numa descida a rampa ainda
+// nem comecou: a leitura e do nivel aplicado naquele instante, e e com o
+// esperado desse nivel que ela se compara; o alvo da decisao vem no fim da
+// rampa (nao ha nova telemetria dessa decisao).
+function LuzEntregue({ d }) {
+  if (d.lux_medido == null) {
+    return (
+      <p className="text-xs">
+        medido <b>--</b> · esperado {lux(d.lux_esperado)}
+        <span className="mt-1 block text-suave">sem telemetria desta decisão</span>
+      </p>
+    );
+  }
+  const nivel = d.nivel_medido;
+  const emRampa = nivel != null && Math.abs(nivel - d.nivel_emitido) > 0.0005;
+  return (
+    <div className="space-y-1 text-xs">
+      <p>
+        medido <b>{lux(d.lux_medido)}</b> · esperado {lux(d.lux_esperado_medicao ?? d.lux_esperado)}
+      </p>
+      <p className="text-suave">
+        leitura feita logo após o nó receber o comando
+        {nivel != null && <>, no nível <span className="tabular-nums">{nivel.toFixed(3)}</span></>}
+        {emRampa
+          ? <>: a descida é em rampa, e o alvo ({lux(d.lux_esperado)}, nível{" "}
+              <span className="tabular-nums">{d.nivel_emitido.toFixed(3)}</span>) é alcançado depois.</>
+          : "."}
+      </p>
+    </div>
+  );
+}
+
 export function Decisao({ d, trechos }) {
   const [trechosAbertos, setTrechosAbertos] = useState(false);
   const [faixasAbertas, setFaixasAbertas] = useState(false);
@@ -234,9 +266,7 @@ export function Decisao({ d, trechos }) {
             </p>
           </Etapa>
           <Etapa icone={Lightbulb} titulo="luz entregue">
-            <p className="text-xs">
-              medido <b>{lux(d.lux_medido)}</b> · esperado {lux(d.lux_esperado)}
-            </p>
+            <LuzEntregue d={d} />
           </Etapa>
         </div>
       </div>
