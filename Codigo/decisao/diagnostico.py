@@ -297,14 +297,18 @@ def verificar_confirmacoes(conn: psycopg.Connection, agora, prazo_s: float) -> d
         ).fetchone()
         if confirmada:
             if aberto:
-                conn.execute("UPDATE alerta_diagnostico SET encerrado_em = %s WHERE id = %s",
-                             (max(agora, publicado_em), aberto[0]))
+                # Instante real do encerramento (o relogio corre durante a
+                # varredura; 'agora' e so o inicio dela). GREATEST mantem o
+                # relogio virtual dos testes.
+                conn.execute("UPDATE alerta_diagnostico"
+                             " SET encerrado_em = GREATEST(%s, clock_timestamp()) WHERE id = %s",
+                             (agora, aberto[0]))
                 encerrados.append(ponto_id)
                 log.info("ponto %s: comando confirmado; alerta sem_confirmacao encerrado", ponto_id)
         elif not aberto and (agora - publicado_em).total_seconds() > prazo_s:
             conn.execute(
                 "INSERT INTO alerta_diagnostico (ponto_de_luz_id, decisao_id, tipo, aberto_em)"
-                " VALUES (%s, %s, 'sem_confirmacao', %s)",
+                " VALUES (%s, %s, 'sem_confirmacao', GREATEST(%s, clock_timestamp()))",
                 (ponto_id, decisao_id, agora),
             )
             abertos.append(ponto_id)
