@@ -43,6 +43,9 @@ PRAZO_CONFIRMACAO_S = 180.0  # RNF03 / Caderno de Encargos 7.2.1 (D-50)
 VARREDURA_S = 60.0           # decisao.config.VARREDURA_S na VM
 VALIDADE_VOLUME_S = 900.0    # 15 min (4.5)
 KEEPALIVE_S = 30.0           # firmware/no/no.ino: cfg.session.keepalive
+# Failsafe: latencia ate o recebimento (max. medido 1,47 s) + incerteza do
+# relogio VM x notebook (cabecalho Date, 1 s) + folga = 5 s (autores, 05/12/2026).
+FOLGA_FAILSAFE_S = 5.0
 
 # Fixados antes da execucao (05/12/2026). Proposta da IA, aprovada no pacote
 # da D-50; os numeros derivam de parametros do sistema, nao do resultado.
@@ -58,9 +61,10 @@ CRITERIOS = {
     "f2": "Com o Wi-Fi do no desligado: (a) o ponto passa a 'sem_comunicacao' em ate 60 s "
           "(1,5 x keepalive de 30 s, mais a varredura do teste); (b) um comando publicado no "
           "periodo nao e confirmado e abre o alerta 'sem_confirmacao' em ate 180 s + 60 s + 30 s "
-          "(prazo, varredura, margem de consulta); (c) o no assume o nivel 1,0 em ate 15 s apos "
-          "o fim da validade do ultimo comando recebido, registrado pela serial com a leitura do "
-          "sensor. Religado o Wi-Fi: (d) 'operante' em ate 120 s; (e) o comando seguinte e "
+          "(prazo, varredura, margem de consulta); (c) o no assume o nivel 1,0 em ate 5 s apos "
+          "o fim da validade do ultimo comando recebido (ate ~1,5 s de latencia ate o recebimento, "
+          "mais ~1 s de incerteza entre os relogios, mais folga), registrado pela serial com a "
+          "leitura do sensor. Religado o Wi-Fi: (d) 'operante' em ate 120 s; (e) o comando seguinte e "
           "confirmado e o alerta 'sem_confirmacao' e encerrado em ate 90 s.",
     "f3": "Com o no sem energia: (a) 'sem_comunicacao' em ate 60 s; (b) o que a fita faz e "
           "REGISTRADO (caracterizacao, sem criterio: o failsafe nao age sem o controlador). "
@@ -421,7 +425,7 @@ def cmd_f2(b: Bancada) -> int:
     b.encerrar_ocorrencias("bancada-f2")
     crit = {"a_sem_comunicacao_ate_60s": det_s is not None and det_s <= 60,
             "b_alerta_ate_270s": al_s is not None and al_s <= PRAZO_CONFIRMACAO_S + VARREDURA_S + 30,
-            "c_failsafe_ate_15s": fs_s is not None and fs_s <= 15,
+            "c_failsafe_ate_5s": fs_s is not None and fs_s <= FOLGA_FAILSAFE_S,
             "d_operante_ate_120s": volta_s is not None and volta_s <= 120,
             "e_confirmado_e_alerta_encerrado_ate_90s": bool(tel) and fechou_s is not None and fechou_s <= 90}
     print("  " + " | ".join(f"{k}: {'ok' if v else 'NAO'}" for k, v in crit.items()))
