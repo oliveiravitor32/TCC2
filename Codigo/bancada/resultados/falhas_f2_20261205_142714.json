@@ -1,0 +1,335 @@
+{
+  "preparo": {
+    "volume": {
+      "aceitos": [
+        {
+          "id": 250567,
+          "ocorrido_em": "2026-12-05T17:10:54.989769Z",
+          "recebido_em": "2026-12-05T17:10:57.689725Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f2",
+          "trecho": 20159,
+          "vigente_ate": null
+        },
+        {
+          "id": 250568,
+          "ocorrido_em": "2026-12-05T17:10:54.989769Z",
+          "recebido_em": "2026-12-05T17:10:57.694561Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f2",
+          "trecho": 22661,
+          "vigente_ate": null
+        },
+        {
+          "id": 250569,
+          "ocorrido_em": "2026-12-05T17:10:54.989769Z",
+          "recebido_em": "2026-12-05T17:10:57.697024Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f2",
+          "trecho": 21198,
+          "vigente_ate": null
+        }
+      ],
+      "recusados": []
+    },
+    "alvo": 0.625,
+    "decisao": {
+      "id": "f4d7999b-beb4-442e-a2fe-61f9e890895e",
+      "criado_em": "2026-12-05T17:10:58.188320Z",
+      "ponto": "BANCADA-01",
+      "classe_codigo": "P3",
+      "nivel_pretendido": 0.625,
+      "nivel_emitido": 0.625,
+      "restricao_aplicada": "nenhuma",
+      "nivel_anterior": 1.0,
+      "previsao_movimentacao": 0.0,
+      "publicado_em": "2026-12-05T17:10:58.645528Z",
+      "taxa_min": 0.1,
+      "piso": 0.5,
+      "validade_s": 896,
+      "versao_base_regras": "v6-zurique",
+      "versao_modelo": "xgboost-zurique-15min-v1",
+      "execucao_id": null,
+      "evento_ids": [
+        250567,
+        250568,
+        250569
+      ],
+      "entrada": {
+        "modo": "antecipado",
+        "degrau": 1.5,
+        "prevista": 0.0,
+        "sem_dado": false,
+        "observada": 0.0,
+        "ocorrencia": false,
+        "niveis_classe": [
+          1.0,
+          0.75,
+          0.5
+        ],
+        "horas_desde_18h": 0.0,
+        "pessoas_media_por_trecho": {
+          "20159": 0.0,
+          "21198": 0.0,
+          "22661": 0.0
+        }
+      },
+      "ativacoes": {
+        "R1": 0.0,
+        "R2": 0.0,
+        "R3": 0.0,
+        "R4": 0.0,
+        "R5": 1.0,
+        "R6": 0.0,
+        "R7": 1.0
+      }
+    },
+    "volume_em": "2026-12-05 17:10:53.876241+00:00"
+  },
+  "ultimo_comando_antes_do_corte": {
+    "id": "f4d7999b-beb4-442e-a2fe-61f9e890895e",
+    "criado_em": "2026-12-05T17:10:58.188320Z",
+    "ponto": "BANCADA-01",
+    "classe_codigo": "P3",
+    "nivel_pretendido": 0.625,
+    "nivel_emitido": 0.625,
+    "restricao_aplicada": "nenhuma",
+    "nivel_anterior": 1.0,
+    "previsao_movimentacao": 0.0,
+    "publicado_em": "2026-12-05T17:10:58.645528Z",
+    "taxa_min": 0.1,
+    "piso": 0.5,
+    "validade_s": 896,
+    "versao_base_regras": "v6-zurique",
+    "versao_modelo": "xgboost-zurique-15min-v1",
+    "execucao_id": null,
+    "evento_ids": [
+      250567,
+      250568,
+      250569
+    ],
+    "entrada": {
+      "modo": "antecipado",
+      "degrau": 1.5,
+      "prevista": 0.0,
+      "sem_dado": false,
+      "observada": 0.0,
+      "ocorrencia": false,
+      "niveis_classe": [
+        1.0,
+        0.75,
+        0.5
+      ],
+      "horas_desde_18h": 0.0,
+      "pessoas_media_por_trecho": {
+        "20159": 0.0,
+        "21198": 0.0,
+        "22661": 0.0
+      }
+    },
+    "ativacoes": {
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0,
+      "R4": 0.0,
+      "R5": 1.0,
+      "R6": 0.0,
+      "R7": 1.0
+    }
+  },
+  "fim_validade_vm": "2026-12-05 17:25:54.645528+00:00",
+  "corte_notebook": "2026-12-05 17:15:24.350401+00:00",
+  "sem_comunicacao_s": 31.436336,
+  "decisao_nao_entregue": {
+    "id": "7336fa38-a084-4f5d-8fe9-2f2a2fcb7ef4",
+    "criado_em": "2026-12-05T17:15:55.731448Z",
+    "ponto": "BANCADA-01",
+    "classe_codigo": "P3",
+    "nivel_pretendido": 1.0,
+    "nivel_emitido": 1.0,
+    "restricao_aplicada": "nenhuma",
+    "nivel_anterior": 0.625,
+    "previsao_movimentacao": 0.0,
+    "publicado_em": "2026-12-05T17:15:56.150712Z",
+    "taxa_min": 0.1,
+    "piso": 0.5,
+    "validade_s": 599,
+    "versao_base_regras": "v6-zurique",
+    "versao_modelo": "xgboost-zurique-15min-v1",
+    "execucao_id": null,
+    "evento_ids": [
+      250567,
+      250568,
+      250569,
+      250583
+    ],
+    "entrada": {
+      "modo": "antecipado",
+      "degrau": 0.0,
+      "prevista": 0.0,
+      "sem_dado": false,
+      "observada": 0.0,
+      "ocorrencia": true,
+      "niveis_classe": [
+        1.0,
+        0.75,
+        0.5
+      ],
+      "horas_desde_18h": 0.0,
+      "pessoas_media_por_trecho": {
+        "20159": 0.0,
+        "21198": 0.0,
+        "22661": 0.0
+      }
+    },
+    "ativacoes": {
+      "R1": 1.0,
+      "R2": 0.0,
+      "R3": 0.0,
+      "R4": 0.0,
+      "R5": 0.0,
+      "R6": 0.0,
+      "R7": 0.0
+    }
+  },
+  "alerta": {
+    "id": 26,
+    "ponto": "BANCADA-01",
+    "tipo": "sem_confirmacao",
+    "razao": null,
+    "tolerancia": null,
+    "ciclos": null,
+    "aberto_em": "2026-12-05T17:18:59.843698Z",
+    "encerrado_em": null
+  },
+  "alerta_apos_publicacao_s": 183.692986,
+  "failsafe_serial": [
+    [
+      "2026-12-05T17:25:57.711522+00:00",
+      "FAILSAFE: comando vencido (896 s sem renovacao) -> nivel 1,0"
+    ]
+  ],
+  "failsafe_apos_validade_s": 2.251339,
+  "leituras_no_pleno": [
+    [
+      "2026-12-05T17:25:57.716524+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 6.11 (898 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:25:59.935968+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (900 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:26:02.162600+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (903 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:26:04.387296+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (905 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:26:06.613083+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.85 (907 s sem comando)"
+    ]
+  ],
+  "operante_apos_religar_s": 8.820397,
+  "decisao_seguinte": {
+    "id": "d351cc0a-8299-421a-9ee0-587ce72ab9e3",
+    "criado_em": "2026-12-05T17:27:09.974730Z",
+    "ponto": "BANCADA-01",
+    "classe_codigo": "P3",
+    "nivel_pretendido": 0.625,
+    "nivel_emitido": 0.625,
+    "restricao_aplicada": "nenhuma",
+    "nivel_anterior": 1.0,
+    "previsao_movimentacao": 0.0,
+    "publicado_em": "2026-12-05T17:27:10.482089Z",
+    "taxa_min": 0.1,
+    "piso": 0.5,
+    "validade_s": 896,
+    "versao_base_regras": "v6-zurique",
+    "versao_modelo": "xgboost-zurique-15min-v1",
+    "execucao_id": null,
+    "evento_ids": [
+      250626,
+      250627,
+      250628
+    ],
+    "entrada": {
+      "modo": "antecipado",
+      "degrau": 1.5,
+      "prevista": 0.0,
+      "sem_dado": false,
+      "observada": 0.0,
+      "ocorrencia": false,
+      "niveis_classe": [
+        1.0,
+        0.75,
+        0.5
+      ],
+      "horas_desde_18h": 0.0,
+      "pessoas_media_por_trecho": {
+        "20159": 0.0,
+        "21198": 0.0,
+        "22661": 0.0
+      }
+    },
+    "ativacoes": {
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0,
+      "R4": 0.0,
+      "R5": 1.0,
+      "R6": 0.0,
+      "R7": 1.0
+    }
+  },
+  "telemetria_seguinte": {
+    "decisao_id": "d351cc0a-8299-421a-9ee0-587ce72ab9e3",
+    "ponto": "BANCADA-01",
+    "medido_em": "2026-12-05T17:27:11Z",
+    "recebido_em": "2026-12-05T17:27:11.368147Z",
+    "duty": 0.5126,
+    "lux_medido": 9.73,
+    "nivel_aplicado": 1.0,
+    "nivel_antes": 1.0,
+    "lux_antes": 9.73
+  },
+  "alerta_encerrado": {
+    "id": 26,
+    "ponto": "BANCADA-01",
+    "tipo": "sem_confirmacao",
+    "razao": null,
+    "tolerancia": null,
+    "ciclos": null,
+    "aberto_em": "2026-12-05T17:18:59.843698Z",
+    "encerrado_em": "2026-12-05T17:27:11.371367Z"
+  },
+  "encerramento_apos_telemetria_s": 0.00322,
+  "criterios": {
+    "a_sem_comunicacao_ate_60s": true,
+    "b_alerta_ate_270s": true,
+    "c_failsafe_ate_5s": true,
+    "d_operante_ate_120s": true,
+    "e_confirmado_e_alerta_encerrado_ate_90s": true
+  },
+  "teste": "f2",
+  "criterio": "Com o Wi-Fi do no desligado: (a) o ponto passa a 'sem_comunicacao' em ate 60 s (1,5 x keepalive de 30 s, mais a varredura do teste); (b) um comando publicado no periodo nao e confirmado e abre o alerta 'sem_confirmacao' em ate 180 s + 60 s + 30 s (prazo, varredura, margem de consulta); (c) o no assume o nivel 1,0 em ate 5 s apos o fim da validade do ultimo comando recebido (ate ~1,5 s de latencia ate o recebimento, mais ~1 s de incerteza entre os relogios, mais folga), registrado pela serial com a leitura do sensor. Religado o Wi-Fi: (d) 'operante' em ate 120 s; (e) o comando seguinte e confirmado e o alerta 'sem_confirmacao' e encerrado em ate 90 s.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "desvio_relogio_vm_s": -0.815,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\falhas_serial_20261205_141052.log"
+}

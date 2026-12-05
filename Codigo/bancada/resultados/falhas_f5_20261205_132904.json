@@ -1,0 +1,113 @@
+{
+  "inicio_vm": "2026-12-05 16:28:49.862036+00:00",
+  "telemetrias_novas_do_ponto": [],
+  "casos": [
+    {
+      "caso": "telemetria que nao e JSON",
+      "topico": "iluminacao/BANCADA-01/telemetria",
+      "carga": "isto nao e json",
+      "resposta_broker": "Success",
+      "ok": true
+    },
+    {
+      "caso": "telemetria de decisao inexistente",
+      "topico": "iluminacao/BANCADA-01/telemetria",
+      "carga": "{\"decisao_id\": \"ebd7b616-14aa-41ef-abaa-f5848b1a1223\", \"duty\": 0.3, \"lux\": 5.0, \"nivel\": 0.5}",
+      "resposta_broker": "Success",
+      "ok": true
+    },
+    {
+      "caso": "telemetria duplicada (decisao ja confirmada)",
+      "topico": "iluminacao/BANCADA-01/telemetria",
+      "carga": "{\"decisao_id\": \"f0127970-7fb5-4fdc-a51b-f57e1ea4f41c\", \"duty\": 0.3, \"lux\": 1.23, \"nivel\": 0.5}",
+      "resposta_broker": "Success",
+      "ok": true
+    },
+    {
+      "caso": "telemetria fora do dominio (lux negativo)",
+      "topico": "iluminacao/BANCADA-01/telemetria",
+      "carga": "{\"decisao_id\": \"db6ec642-1962-4380-85be-cb2470085144\", \"duty\": 0.3, \"lux\": -1.0, \"nivel\": 0.5}",
+      "resposta_broker": "Success",
+      "ok": true
+    },
+    {
+      "caso": "telemetria de decisao de outro ponto",
+      "topico": "iluminacao/BANCADA-01/telemetria",
+      "carga": "{\"decisao_id\": \"1cb33fa6-9999-4c25-a89d-7fc354b7b033\", \"duty\": 0.3, \"lux\": 5.0, \"nivel\": 0.5}",
+      "resposta_broker": "Success",
+      "ok": true,
+      "outro_ponto": "JH-IP0410150"
+    },
+    {
+      "caso": "comando forjado com a credencial do no",
+      "topico": "iluminacao/BANCADA-01/comando",
+      "carga": "{\"forjado\": true}",
+      "resposta_broker": "Not authorized",
+      "chegou_ao_no": false,
+      "ok": true
+    },
+    {
+      "caso": "campo fora do contrato",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":[{\"type\":\"extra_forbidden\",\"loc\":[\"extra\"],\"msg\":\"Extra inputs are not permitted\",\"input\":1,\"url\":\"https://errors.pydantic.dev/2.14/v/extra_forbidden\"}]}",
+      "ok": true
+    },
+    {
+      "caso": "media de pessoas negativa",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":[{\"type\":\"greater_than_equal\",\"loc\":[\"pessoas_media\"],\"msg\":\"Input should be greater than or equal to 0\",\"input\":-1,\"ctx\":{\"ge\":0.0},\"url\":\"https://errors.pydantic.dev/2.14/v/greater_than_equal\"}]}",
+      "ok": true
+    },
+    {
+      "caso": "volume com ocorrencia",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":[{\"type\":\"value_error\",\"loc\":[],\"msg\":\"Value error, volume nao leva 'ocorrencia': publique-a como tipo 'ocorrencia'\",\"input\":{\"ocorrido_em\":\"2026-12-05T16:29:01.295041+00:00\",\"tipo\":\"volume\",\"pessoas_media\":0,\"periodo_s\":300,\"origem\":\"bancada-f5\",\"trecho\":20159,\"ocorrencia\":\"seguranca\"},\"ctx\":{\"error\":{}},\"url\":\"https://errors.pydantic.dev/2.14/v/value_error\"}]}",
+      "ok": true
+    },
+    {
+      "caso": "ocorrencia fora do vocabulario",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":[{\"type\":\"literal_error\",\"loc\":[\"ocorrencia\"],\"msg\":\"Input should be 'seguranca', 'transito' or 'encerrada'\",\"input\":\"incendio\",\"ctx\":{\"expected\":\"'seguranca', 'transito' or 'encerrada'\"},\"url\":\"https://errors.pydantic.dev/2.14/v/literal_error\"}]}",
+      "ok": true
+    },
+    {
+      "caso": "trecho fora do cadastro",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":\"trecho 999999999 nao cadastrado\"}",
+      "ok": true
+    },
+    {
+      "caso": "corpo que nao e JSON",
+      "esperado": 422,
+      "status": 422,
+      "resposta": "{\"detail\":[{\"type\":\"json_invalid\",\"loc\":[\"body\",1],\"msg\":\"JSON decode error\",\"input\":{},\"ctx\":{\"error\":\"Expecting property name enclosed in double quotes\"}}]}",
+      "ok": true
+    },
+    {
+      "caso": "sem chave de acesso",
+      "esperado": 401,
+      "status": 401,
+      "resposta": "{\"detail\":\"chave de acesso ausente ou invalida\"}",
+      "ok": true
+    },
+    {
+      "caso": "pacote com um item errado",
+      "esperado": 200,
+      "status": 200,
+      "resposta": "{\"aceitos\":[{\"id\":250429,\"ocorrido_em\":\"2026-12-05T16:29:01.295041Z\",\"recebido_em\":\"2026-12-05T16:29:04.486667Z\",\"tipo\":\"volume\",\"pessoas_media\":0.0,\"periodo_s\":300,\"ocorrencia\":null,\"abrangencia\":\"via\",\"origem\":\"bancada-f5\",\"trecho\":20159,\"vigente_ate\":null}],\"recusados\":[{\"indice\":1,\"erro\":\"Input should be greater than or equal to 0\"}]}",
+      "ok": true
+    }
+  ],
+  "teste": "f5",
+  "criterio": "Toda entrada inconsistente e recusada sem efeito no banco: na API, 422 para campo fora do contrato, media negativa, volume com ocorrencia, ocorrencia fora do vocabulario, trecho fora do cadastro e corpo que nao e JSON, 401 sem chave e, no pacote, so o item errado recusado; no broker, telemetria que nao e JSON, de decisao inexistente, duplicada, fora do dominio ou de decisao de outro ponto e descartada (nenhuma linha nova ou alterada), e o comando forjado com a credencial do no nao chega ao no.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "desvio_relogio_vm_s": -0.815,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\falhas_serial_20261205_132848.log"
+}

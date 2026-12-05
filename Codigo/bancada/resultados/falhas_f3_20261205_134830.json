@@ -1,0 +1,202 @@
+{
+  "ponto_antes": {
+    "codigo": "BANCADA-01",
+    "placa": "IP0412418",
+    "logradouro": "RUA ANTONIO VIANA",
+    "trechos": [
+      20159,
+      22661,
+      21198
+    ],
+    "classe_codigo": "P3",
+    "estado_operacional": "operante",
+    "lux_pleno": 10.0,
+    "piso_fracao": 0.5,
+    "nivel_emitido": 0.625,
+    "restricao_aplicada": "nenhuma",
+    "decidido_em": "2026-12-05T16:40:23.087949Z",
+    "lux_medido": 8.72,
+    "duty": 0.4554,
+    "medido_em": "2026-12-05T16:39:37Z",
+    "nivel_antes": 0.888,
+    "lux_antes": 8.72,
+    "nivel_medido": 0.625,
+    "latitude": -23.485791,
+    "longitude": -46.423597,
+    "simulado": false,
+    "grupo_id": 1,
+    "alertas_abertos": 0
+  },
+  "sem_comunicacao_s": 33.437049,
+  "observacao_da_fita_sem_controlador": "APAGADA",
+  "operante_apos_religar_s": 9.000675,
+  "serial_partida": [
+    [
+      "2026-12-05T16:48:17.662871+00:00",
+      "# porta COM3 aberta"
+    ],
+    [
+      "2026-12-05T16:48:21.022836+00:00",
+      "     \"[rede omitida]\"  sinal -36 dBm  canal 10"
+    ],
+    [
+      "2026-12-05T16:48:21.026853+00:00",
+      "     \"[rede omitida]\"  sinal -36 dBm  canal 10"
+    ],
+    [
+      "2026-12-05T16:48:21.027819+00:00",
+      "  >> \"[rede omitida]\"  sinal -49 dBm  canal 5"
+    ],
+    [
+      "2026-12-05T16:48:21.032766+00:00",
+      "     \"[rede omitida]\"  sinal -73 dBm  canal 2"
+    ],
+    [
+      "2026-12-05T16:48:21.036309+00:00",
+      "     \"[rede omitida]\"  sinal -89 dBm  canal 1"
+    ],
+    [
+      "2026-12-05T16:48:21.039113+00:00",
+      "     \"[rede omitida]\"  sinal -89 dBm  canal 1"
+    ],
+    [
+      "2026-12-05T16:48:21.044226+00:00",
+      "     \"[rede omitida]\"  sinal -90 dBm  canal 5"
+    ],
+    [
+      "2026-12-05T16:48:21.047127+00:00",
+      "     \"[rede omitida]\"  sinal -91 dBm  canal 5"
+    ],
+    [
+      "2026-12-05T16:48:21.050119+00:00",
+      "     \"[rede omitida]\"  sinal -92 dBm  canal 1"
+    ],
+    [
+      "2026-12-05T16:48:21.055518+00:00",
+      "     \"[rede omitida]\"  sinal -92 dBm  canal 5"
+    ],
+    [
+      "2026-12-05T16:48:21.061037+00:00",
+      "     \"[rede omitida]\"  sinal -92 dBm  canal 11"
+    ],
+    [
+      "2026-12-05T16:48:21.063819+00:00",
+      "     \"[rede omitida]\"  sinal -94 dBm  canal 4"
+    ],
+    [
+      "2026-12-05T16:48:21.066269+00:00",
+      "     \"[rede omitida]\"  sinal -95 dBm  canal 11"
+    ],
+    [
+      "2026-12-05T16:48:21.069267+00:00",
+      "     \"[rede omitida]\"  sinal -95 dBm  canal 11"
+    ],
+    [
+      "2026-12-05T16:48:21.072242+00:00",
+      "     \"[rede omitida]\"  sinal -97 dBm  canal 10"
+    ],
+    [
+      "2026-12-05T16:48:21.080203+00:00",
+      "-> a rede configurada APARECE: confira a SENHA (maiusculas, espacos)."
+    ],
+    [
+      "2026-12-05T16:48:22.327815+00:00",
+      "conectando ao Wi-Fi \"[rede do nó]\"..... ok, IP [IP local]"
+    ],
+    [
+      "2026-12-05T16:48:24.326946+00:00",
+      "acertando o relogio (NTP).... ok"
+    ],
+    [
+      "2026-12-05T16:48:24.336728+00:00",
+      "Wi-Fi CONECTADO em \"[rede do nó]\", IP [IP local], sinal -52 dBm"
+    ],
+    [
+      "2026-12-05T16:48:24.340936+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (7 s sem comando)"
+    ],
+    [
+      "2026-12-05T16:48:25.341805+00:00",
+      "MQTT conectado"
+    ],
+    [
+      "2026-12-05T16:48:26.371922+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (9 s sem comando)"
+    ]
+  ],
+  "decisao_seguinte": {
+    "id": "333020fb-7af5-42a0-8f28-4d745624d85c",
+    "criado_em": "2026-12-05T16:48:26.429124Z",
+    "ponto": "BANCADA-01",
+    "classe_codigo": "P3",
+    "nivel_pretendido": 1.0,
+    "nivel_emitido": 1.0,
+    "restricao_aplicada": "nenhuma",
+    "nivel_anterior": 0.625,
+    "previsao_movimentacao": 0.0,
+    "publicado_em": "2026-12-05T16:48:26.879506Z",
+    "taxa_min": 0.1,
+    "piso": 0.5,
+    "validade_s": 295,
+    "versao_base_regras": "v6-zurique",
+    "versao_modelo": "xgboost-zurique-15min-v1",
+    "execucao_id": null,
+    "evento_ids": [
+      250460,
+      250461,
+      250462,
+      250492
+    ],
+    "entrada": {
+      "modo": "antecipado",
+      "degrau": 0.0,
+      "prevista": 0.0,
+      "sem_dado": false,
+      "observada": 0.0,
+      "ocorrencia": true,
+      "niveis_classe": [
+        1.0,
+        0.75,
+        0.5
+      ],
+      "horas_desde_18h": 0.0,
+      "pessoas_media_por_trecho": {
+        "20159": 0.0,
+        "21198": 0.0,
+        "22661": 0.0
+      }
+    },
+    "ativacoes": {
+      "R1": 1.0,
+      "R2": 0.0,
+      "R3": 0.0,
+      "R4": 0.0,
+      "R5": 0.0,
+      "R6": 0.0,
+      "R7": 0.0
+    }
+  },
+  "telemetria_seguinte": {
+    "decisao_id": "333020fb-7af5-42a0-8f28-4d745624d85c",
+    "ponto": "BANCADA-01",
+    "medido_em": "2026-12-05T16:48:28Z",
+    "recebido_em": "2026-12-05T16:48:28.440839Z",
+    "duty": 0.5126,
+    "lux_medido": 9.73,
+    "nivel_aplicado": 1.0,
+    "nivel_antes": 1.0,
+    "lux_antes": 9.73
+  },
+  "criterios": {
+    "a_sem_comunicacao_ate_60s": true,
+    "c_operante_ate_120s": true,
+    "d_confirmado_com_nivel_antes_1": true
+  },
+  "teste": "f3",
+  "criterio": "Com o no sem energia: (a) 'sem_comunicacao' em ate 60 s; (b) o que a fita faz e REGISTRADO (caracterizacao, sem criterio: o failsafe nao age sem o controlador). Religado: (c) o no parte no nivel 1,0 e fica 'operante' em ate 120 s; (d) o comando seguinte e confirmado, com nivel_antes = 1,0.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "desvio_relogio_vm_s": -1.137,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\falhas_serial_20261205_134027.log"
+}

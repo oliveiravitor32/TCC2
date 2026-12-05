@@ -1,0 +1,1256 @@
+{
+  "descida": {
+    "eventos": [
+      {
+        "id": 250421,
+        "ocorrido_em": "2026-12-05T16:28:12.167157Z",
+        "recebido_em": "2026-12-05T16:28:16.068534Z",
+        "tipo": "volume",
+        "pessoas_media": 0.0,
+        "periodo_s": 300,
+        "ocorrencia": null,
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 20159,
+        "vigente_ate": null
+      },
+      {
+        "id": 250422,
+        "ocorrido_em": "2026-12-05T16:28:12.167157Z",
+        "recebido_em": "2026-12-05T16:28:16.071334Z",
+        "tipo": "volume",
+        "pessoas_media": 0.0,
+        "periodo_s": 300,
+        "ocorrencia": null,
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 22661,
+        "vigente_ate": null
+      },
+      {
+        "id": 250423,
+        "ocorrido_em": "2026-12-05T16:28:12.167157Z",
+        "recebido_em": "2026-12-05T16:28:16.074495Z",
+        "tipo": "volume",
+        "pessoas_media": 0.0,
+        "periodo_s": 300,
+        "ocorrencia": null,
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 21198,
+        "vigente_ate": null
+      }
+    ],
+    "evento_rastreado": {
+      "id": 250421,
+      "ocorrido_em": "2026-12-05T16:28:12.167157Z",
+      "recebido_em": "2026-12-05T16:28:16.068534Z",
+      "tipo": "volume",
+      "pessoas_media": 0.0,
+      "periodo_s": 300,
+      "ocorrencia": null,
+      "abrangencia": "via",
+      "origem": "bancada-fluxo",
+      "trecho": 20159,
+      "vigente_ate": null
+    },
+    "decisao": {
+      "id": "601fa1c9-3a6c-424c-bdca-7a49da2dd91f",
+      "criado_em": "2026-12-05T16:28:17.585725Z",
+      "ponto": "BANCADA-01",
+      "classe_codigo": "P3",
+      "nivel_pretendido": 0.625,
+      "nivel_emitido": 0.625,
+      "restricao_aplicada": "nenhuma",
+      "nivel_anterior": 1.0,
+      "previsao_movimentacao": 0.0,
+      "publicado_em": "2026-12-05T16:28:18.100197Z",
+      "taxa_min": 0.1,
+      "piso": 0.5,
+      "validade_s": 894,
+      "versao_base_regras": "v6-zurique",
+      "versao_modelo": "xgboost-zurique-15min-v1",
+      "execucao_id": null,
+      "evento_ids": [
+        250421,
+        250422,
+        250423
+      ],
+      "entrada": {
+        "modo": "antecipado",
+        "degrau": 1.5,
+        "prevista": 0.0,
+        "sem_dado": false,
+        "observada": 0.0,
+        "ocorrencia": false,
+        "niveis_classe": [
+          1.0,
+          0.75,
+          0.5
+        ],
+        "horas_desde_18h": 0.0,
+        "pessoas_media_por_trecho": {
+          "20159": 0.0,
+          "21198": 0.0,
+          "22661": 0.0
+        }
+      },
+      "ativacoes": {
+        "R1": 0.0,
+        "R2": 0.0,
+        "R3": 0.0,
+        "R4": 0.0,
+        "R5": 1.0,
+        "R6": 0.0,
+        "R7": 1.0
+      }
+    },
+    "telemetria": {
+      "decisao_id": "601fa1c9-3a6c-424c-bdca-7a49da2dd91f",
+      "ponto": "BANCADA-01",
+      "medido_em": "2026-12-05T16:28:18Z",
+      "recebido_em": "2026-12-05T16:28:18.697811Z",
+      "duty": 0.5126,
+      "lux_medido": 9.85,
+      "nivel_aplicado": 1.0,
+      "nivel_antes": 1.0,
+      "lux_antes": 9.85
+    },
+    "razao": 0.985,
+    "explicacao": {
+      "evento": {
+        "id": 250421,
+        "ocorrido_em": "2026-12-05T16:28:12.167157Z",
+        "recebido_em": "2026-12-05T16:28:16.068534Z",
+        "tipo": "volume",
+        "pessoas_media": 0.0,
+        "periodo_s": 300,
+        "ocorrencia": null,
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 20159,
+        "vigente_ate": null
+      },
+      "trecho_nome": "R ANTONIO VIANA",
+      "decisoes": [
+        {
+          "ponto": "BANCADA-01",
+          "placa": "IP0412418",
+          "distancia_m": 5.59,
+          "decidida": true,
+          "decisao_id": "e6bc00a1-56d3-42d7-b4d6-8999be450f21",
+          "criado_em": "2026-12-05T16:28:16.071980Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 1.0,
+            "sem_dado": false,
+            "observada": 1.0,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "20159": 0.0,
+              "21198": 10.0,
+              "22661": 10.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412417",
+          "placa": "IP0412417",
+          "distancia_m": 5.94,
+          "decidida": true,
+          "decisao_id": "675a7171-12c4-43b1-ba51-e8201c5173fb",
+          "criado_em": "2026-12-05T16:28:16.524006Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412415",
+          "placa": "IP0412415",
+          "distancia_m": 7.04,
+          "decidida": true,
+          "decisao_id": "712f1c37-21cb-4318-9a6e-e79ee5dadb60",
+          "criado_em": "2026-12-05T16:28:16.524006Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412423",
+          "placa": "IP0412423",
+          "distancia_m": 7.25,
+          "decidida": true,
+          "decisao_id": "3c3d571a-d707-4df3-bc9e-6634f58f9500",
+          "criado_em": "2026-12-05T16:28:17.098624Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.8071,
+            "sem_dado": false,
+            "observada": 0.6667,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18570": 3.19,
+              "20121": 0.2,
+              "20159": 0.0,
+              "21198": 0.0,
+              "22661": 0.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18570": {
+              "pessoas": 8.43,
+              "aprendida": true
+            },
+            "20121": {
+              "pessoas": 0.3,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412416",
+          "placa": "IP0412416",
+          "distancia_m": 14.32,
+          "decidida": true,
+          "decisao_id": "0e5b655b-b4af-4543-be0e-526bf001e06e",
+          "criado_em": "2026-12-05T16:28:16.524006Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0550388",
+          "placa": "IP0550388",
+          "distancia_m": 19.7,
+          "decidida": false
+        },
+        {
+          "ponto": "JH-IP0412419",
+          "placa": "IP0412419",
+          "distancia_m": 22.79,
+          "decidida": true,
+          "decisao_id": "9198cb90-eb6d-47e9-984b-7529555a4dba",
+          "criado_em": "2026-12-05T16:28:17.098624Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.8071,
+            "sem_dado": false,
+            "observada": 0.6667,
+            "ocorrencia": false,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18570": 3.19,
+              "20121": 0.2,
+              "20159": 0.0,
+              "21198": 0.0,
+              "22661": 0.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18570": {
+              "pessoas": 8.43,
+              "aprendida": true
+            },
+            "20121": {
+              "pessoas": 0.3,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        }
+      ]
+    },
+    "ponto_depois": {
+      "codigo": "BANCADA-01",
+      "placa": "IP0412418",
+      "logradouro": "RUA ANTONIO VIANA",
+      "trechos": [
+        20159,
+        22661,
+        21198
+      ],
+      "classe_codigo": "P3",
+      "estado_operacional": "operante",
+      "lux_pleno": 10.0,
+      "piso_fracao": 0.5,
+      "nivel_emitido": 0.625,
+      "restricao_aplicada": "nenhuma",
+      "decidido_em": "2026-12-05T16:28:18.842170Z",
+      "lux_medido": 9.85,
+      "duty": 0.5126,
+      "medido_em": "2026-12-05T16:28:18Z",
+      "nivel_antes": 1.0,
+      "lux_antes": 9.85,
+      "nivel_medido": 0.625,
+      "latitude": -23.485791,
+      "longitude": -46.423597,
+      "simulado": false,
+      "grupo_id": 1,
+      "alertas_abertos": 0
+    },
+    "serial_do_no": [
+      [
+        "2026-12-05T16:28:18.608244+00:00",
+        "alvo 0.625 validade 894 s; nivel 1.000 duty 2099 (601fa1c9-3a6c-424c-bdca-7a49da2dd91f)"
+      ]
+    ],
+    "latencia_evento_telemetria_s": 2.629
+  },
+  "subida": {
+    "eventos": [
+      {
+        "id": 250424,
+        "ocorrido_em": "2026-12-05T16:28:32.096482Z",
+        "recebido_em": "2026-12-05T16:28:35.991789Z",
+        "tipo": "ocorrencia",
+        "pessoas_media": null,
+        "periodo_s": null,
+        "ocorrencia": "seguranca",
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 20159,
+        "vigente_ate": "2026-12-05T16:33:32.096482Z"
+      }
+    ],
+    "evento_rastreado": {
+      "id": 250424,
+      "ocorrido_em": "2026-12-05T16:28:32.096482Z",
+      "recebido_em": "2026-12-05T16:28:35.991789Z",
+      "tipo": "ocorrencia",
+      "pessoas_media": null,
+      "periodo_s": null,
+      "ocorrencia": "seguranca",
+      "abrangencia": "via",
+      "origem": "bancada-fluxo",
+      "trecho": 20159,
+      "vigente_ate": "2026-12-05T16:33:32.096482Z"
+    },
+    "decisao": {
+      "id": "7004d96c-ae93-4269-a377-54f399501dbd",
+      "criado_em": "2026-12-05T16:28:35.995571Z",
+      "ponto": "BANCADA-01",
+      "classe_codigo": "P3",
+      "nivel_pretendido": 1.0,
+      "nivel_emitido": 1.0,
+      "restricao_aplicada": "nenhuma",
+      "nivel_anterior": 0.625,
+      "previsao_movimentacao": 0.0,
+      "publicado_em": "2026-12-05T16:28:36.450723Z",
+      "taxa_min": 0.1,
+      "piso": 0.5,
+      "validade_s": 876,
+      "versao_base_regras": "v6-zurique",
+      "versao_modelo": "xgboost-zurique-15min-v1",
+      "execucao_id": null,
+      "evento_ids": [
+        250421,
+        250422,
+        250423,
+        250424
+      ],
+      "entrada": {
+        "modo": "antecipado",
+        "degrau": 0.0,
+        "prevista": 0.0,
+        "sem_dado": false,
+        "observada": 0.0,
+        "ocorrencia": true,
+        "niveis_classe": [
+          1.0,
+          0.75,
+          0.5
+        ],
+        "horas_desde_18h": 0.0,
+        "pessoas_media_por_trecho": {
+          "20159": 0.0,
+          "21198": 0.0,
+          "22661": 0.0
+        }
+      },
+      "ativacoes": {
+        "R1": 1.0,
+        "R2": 0.0,
+        "R3": 0.0,
+        "R4": 0.0,
+        "R5": 0.0,
+        "R6": 0.0,
+        "R7": 0.0
+      }
+    },
+    "telemetria": {
+      "decisao_id": "7004d96c-ae93-4269-a377-54f399501dbd",
+      "ponto": "BANCADA-01",
+      "medido_em": "2026-12-05T16:28:37Z",
+      "recebido_em": "2026-12-05T16:28:37.843207Z",
+      "duty": 0.5126,
+      "lux_medido": 9.85,
+      "nivel_aplicado": 1.0,
+      "nivel_antes": 0.976,
+      "lux_antes": 9.73
+    },
+    "razao": 0.985,
+    "explicacao": {
+      "evento": {
+        "id": 250424,
+        "ocorrido_em": "2026-12-05T16:28:32.096482Z",
+        "recebido_em": "2026-12-05T16:28:35.991789Z",
+        "tipo": "ocorrencia",
+        "pessoas_media": null,
+        "periodo_s": null,
+        "ocorrencia": "seguranca",
+        "abrangencia": "via",
+        "origem": "bancada-fluxo",
+        "trecho": 20159,
+        "vigente_ate": "2026-12-05T16:33:32.096482Z"
+      },
+      "trecho_nome": "R ANTONIO VIANA",
+      "decisoes": [
+        {
+          "ponto": "BANCADA-01",
+          "placa": "IP0412418",
+          "distancia_m": 5.59,
+          "decidida": true,
+          "decisao_id": "7004d96c-ae93-4269-a377-54f399501dbd",
+          "criado_em": "2026-12-05T16:28:35.995571Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.0,
+            "sem_dado": false,
+            "observada": 0.0,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "20159": 0.0,
+              "21198": 0.0,
+              "22661": 0.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 0.625,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": 9.85,
+          "duty": 0.5126
+        },
+        {
+          "ponto": "JH-IP0412417",
+          "placa": "IP0412417",
+          "distancia_m": 5.94,
+          "decidida": true,
+          "decisao_id": "5e1f44a2-a976-437a-885c-7ce9a4eafda1",
+          "criado_em": "2026-12-05T16:28:36.453158Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            },
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412415",
+          "placa": "IP0412415",
+          "distancia_m": 7.04,
+          "decidida": true,
+          "decisao_id": "617265d9-4978-4c3c-a8f0-2affe2816ce5",
+          "criado_em": "2026-12-05T16:28:36.453158Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            },
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412423",
+          "placa": "IP0412423",
+          "distancia_m": 7.25,
+          "decidida": true,
+          "decisao_id": "6bb136b0-cbba-485c-9b7c-96678b6955d8",
+          "criado_em": "2026-12-05T16:28:37.036653Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.8071,
+            "sem_dado": false,
+            "observada": 0.6667,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18570": 3.19,
+              "20121": 0.2,
+              "20159": 0.0,
+              "21198": 0.0,
+              "22661": 0.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            },
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18570": {
+              "pessoas": 8.43,
+              "aprendida": true
+            },
+            "20121": {
+              "pessoas": 0.3,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0412416",
+          "placa": "IP0412416",
+          "distancia_m": 14.32,
+          "decidida": true,
+          "decisao_id": "19093fc6-4cfa-4372-8a07-72a5aa36168b",
+          "criado_em": "2026-12-05T16:28:36.453158Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.7107,
+            "sem_dado": false,
+            "observada": 0.7753,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18571": 0.69,
+              "20159": 0.0,
+              "20345": 0.26
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            },
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18571": {
+              "pessoas": 0.89,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "20345": {
+              "pessoas": 1.01,
+              "aprendida": true
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        },
+        {
+          "ponto": "JH-IP0550388",
+          "placa": "IP0550388",
+          "distancia_m": 19.7,
+          "decidida": false
+        },
+        {
+          "ponto": "JH-IP0412419",
+          "placa": "IP0412419",
+          "distancia_m": 22.79,
+          "decidida": true,
+          "decisao_id": "dc784d3d-12dd-45ab-b30c-6ed19a37e6af",
+          "criado_em": "2026-12-05T16:28:37.036653Z",
+          "versao_base_regras": "v6-zurique",
+          "entrada": {
+            "modo": "antecipado",
+            "degrau": 0.0,
+            "prevista": 0.8071,
+            "sem_dado": false,
+            "observada": 0.6667,
+            "ocorrencia": true,
+            "niveis_classe": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "horas_desde_18h": 0.0,
+            "pessoas_media_por_trecho": {
+              "18570": 3.19,
+              "20121": 0.2,
+              "20159": 0.0,
+              "21198": 0.0,
+              "22661": 0.0
+            }
+          },
+          "regras_ativadas": [
+            {
+              "id": "R1",
+              "texto": "R1: SE ocorrencia = sim ENTAO nivel = classe_da_via",
+              "origem": "Dominio: ocorrencia reportada justifica elevacao independentemente da movimentacao (Quadro 7, 1.6)",
+              "grau": 1.0
+            },
+            {
+              "id": "R2",
+              "texto": "R2: SE observada = alta ENTAO nivel = classe_da_via",
+              "origem": "Norma: NBR 5101 - a classe da via corresponde a atividade de pedestres para a qual foi selecionada; 6.10.3",
+              "grau": 1.0
+            },
+            {
+              "id": "R3",
+              "texto": "R3: SE prevista = alta ENTAO nivel = classe_da_via",
+              "origem": "Literatura: antecipacao da demanda (2.7; BELLONI et al., 2024)",
+              "grau": 1.0
+            }
+          ],
+          "faixas_movimentacao": {
+            "fronteiras": [
+              0.0693,
+              0.2946
+            ],
+            "meia_largura_rampa": 0.0173
+          },
+          "reguas": {
+            "18570": {
+              "pessoas": 8.43,
+              "aprendida": true
+            },
+            "20121": {
+              "pessoas": 0.3,
+              "aprendida": true
+            },
+            "20159": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "21198": {
+              "pessoas": 5.0,
+              "aprendida": false
+            },
+            "22661": {
+              "pessoas": 5.0,
+              "aprendida": false
+            }
+          },
+          "nivel_pretendido": 1.0,
+          "restricao_aplicada": "nenhuma",
+          "motivo_restricao": "o nivel pedido respeita o piso e a taxa: emitido sem correcao",
+          "nivel_anterior": 1.0,
+          "nivel_emitido": 1.0,
+          "lux_esperado": 10.0,
+          "lux_medido": null,
+          "duty": null
+        }
+      ]
+    },
+    "ponto_depois": {
+      "codigo": "BANCADA-01",
+      "placa": "IP0412418",
+      "logradouro": "RUA ANTONIO VIANA",
+      "trechos": [
+        20159,
+        22661,
+        21198
+      ],
+      "classe_codigo": "P3",
+      "estado_operacional": "operante",
+      "lux_pleno": 10.0,
+      "piso_fracao": 0.5,
+      "nivel_emitido": 1.0,
+      "restricao_aplicada": "nenhuma",
+      "decidido_em": "2026-12-05T16:28:35.995571Z",
+      "lux_medido": 9.85,
+      "duty": 0.5126,
+      "medido_em": "2026-12-05T16:28:37Z",
+      "nivel_antes": 0.976,
+      "lux_antes": 9.73,
+      "nivel_medido": 1.0,
+      "latitude": -23.485791,
+      "longitude": -46.423597,
+      "simulado": false,
+      "grupo_id": 1,
+      "alertas_abertos": 0
+    },
+    "serial_do_no": [
+      [
+        "2026-12-05T16:28:36.803977+00:00",
+        "alvo 1.000 validade 876 s; nivel 1.000 duty 2099 (7004d96c-ae93-4269-a377-54f399501dbd)"
+      ]
+    ],
+    "latencia_evento_telemetria_s": 1.851
+  },
+  "teste": "fluxo",
+  "criterio": "Um evento publicado na interface gera decisao com previsao, regras ativadas, nivel pretendido e emitido; o comando chega ao no, que aplica o nivel; a telemetria da MESMA decisao volta com iluminancia dentro da tolerancia do diagnostico e com o estado anterior; a explicacao do evento fica disponivel na API que o painel consome.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "desvio_relogio_vm_s": -1.916,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\falhas_serial_20261205_132800.log"
+}

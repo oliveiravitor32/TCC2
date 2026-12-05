@@ -1,0 +1,17 @@
+2026-12-05T16:28:00.244752+00:00 # porta COM3 aberta
+2026-12-05T16:28:01.965190+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (64 s sem comando)
+2026-12-05T16:28:04.191298+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (66 s sem comando)
+2026-12-05T16:28:06.413923+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (68 s sem comando)
+2026-12-05T16:28:08.641457+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (70 s sem comando)
+2026-12-05T16:28:10.863967+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (73 s sem comando)
+2026-12-05T16:28:13.091266+00:00   failsafe: nivel 1,000 duty 2099 lux 9.96 (75 s sem comando)
+2026-12-05T16:28:15.315650+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (77 s sem comando)
+2026-12-05T16:28:17.542214+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (79 s sem comando)
+2026-12-05T16:28:18.601250+00:00 comando recebido: saindo do failsafe
+2026-12-05T16:28:18.608244+00:00 alvo 0.625 validade 894 s; nivel 1.000 duty 2099 (601fa1c9-3a6c-424c-bdca-7a49da2dd91f)
+2026-12-05T16:28:18.873800+00:00   telemetria: duty 0.5126 lux 9.85
+2026-12-05T16:28:23.604917+00:00 ����������������������������������������������������������������)
+2026-12-05T16:28:28.602086+00:00   rampa: nivel 0.984 (alvo 0.625)
+2026-12-05T16:28:33.605339+00:00   rampa: nivel 0.976 (alvo 0.625)
+2026-12-05T16:28:36.803977+00:00 alvo 1.000 validade 876 s; nivel 1.000 duty 2099 (7004d96c-ae93-4269-a377-54f399501dbd)
+2026-12-05T16:28:38.008990+00:00   telemetria: duty 0.5126 lux 9.85

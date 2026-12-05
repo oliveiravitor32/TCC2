@@ -1,0 +1,155 @@
+2026-12-05T16:40:27.611344+00:00 # porta COM3 aberta
+2026-12-05T16:40:28.095378+00:00   rampa: nivel 0.808 (alvo 0.625)
+2026-12-05T16:40:33.094714+00:00   rampa: nivel 0.800 (alvo 0.625)
+2026-12-05T16:40:38.097775+00:00   rampa: nivel 0.792 (alvo 0.625)
+2026-12-05T16:40:43.094142+00:00   rampa: nivel 0.784 (alvo 0.625)
+2026-12-05T16:40:48.096681+00:00   rampa: nivel 0.776 (alvo 0.625)
+2026-12-05T16:40:53.096929+00:00   rampa: nivel 0.768 (alvo 0.625)
+2026-12-05T16:40:58.093762+00:00   rampa: nivel 0.760 (alvo 0.625)
+2026-12-05T16:41:03.098240+00:00   rampa: nivel 0.752 (alvo 0.625)
+2026-12-05T16:41:08.094299+00:00   rampa: nivel 0.744 (alvo 0.625)
+2026-12-05T16:41:13.096390+00:00   rampa: nivel 0.736 (alvo 0.625)
+2026-12-05T16:41:18.094112+00:00   rampa: nivel 0.728 (alvo 0.625)
+2026-12-05T16:41:23.096253+00:00   rampa: nivel 0.720 (alvo 0.625)
+2026-12-05T16:41:28.092601+00:00   rampa: nivel 0.712 (alvo 0.625)
+2026-12-05T16:41:33.094460+00:00   rampa: nivel 0.704 (alvo 0.625)
+2026-12-05T16:41:38.096261+00:00   rampa: nivel 0.696 (alvo 0.625)
+2026-12-05T16:41:43.097375+00:00   rampa: nivel 0.688 (alvo 0.625)
+2026-12-05T16:41:48.093759+00:00   rampa: nivel 0.680 (alvo 0.625)
+2026-12-05T16:41:53.095609+00:00   rampa: nivel 0.672 (alvo 0.625)
+2026-12-05T16:41:58.093096+00:00   rampa: nivel 0.664 (alvo 0.625)
+2026-12-05T16:42:03.095004+00:00   rampa: nivel 0.656 (alvo 0.625)
+2026-12-05T16:42:08.095932+00:00   rampa: nivel 0.648 (alvo 0.625)
+2026-12-05T16:42:13.092927+00:00   rampa: nivel 0.640 (alvo 0.625)
+2026-12-05T16:42:18.095107+00:00   rampa: nivel 0.632 (alvo 0.625)
+2026-12-05T16:42:23.096324+00:00   rampa: nivel 0.625 (alvo 0.625)
+2026-12-05T16:43:56.792314+00:00 # porta COM3 indisponivel: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))
+2026-12-05T16:44:00.800542+00:00 # porta COM3 aberta
+2026-12-05T16:44:04.368240+00:00      "[rede omitida]"  sinal -37 dBm  canal 10
+2026-12-05T16:44:04.374192+00:00      "[rede omitida]"  sinal -37 dBm  canal 10
+2026-12-05T16:44:04.376174+00:00   >> "[rede omitida]"  sinal -46 dBm  canal 5
+2026-12-05T16:44:04.379106+00:00      "[rede omitida]"  sinal -74 dBm  canal 2
+2026-12-05T16:44:04.382120+00:00      "[rede omitida]"  sinal -87 dBm  canal 4
+2026-12-05T16:44:04.384671+00:00      "[rede omitida]"  sinal -88 dBm  canal 5
+2026-12-05T16:44:04.389683+00:00      "[rede omitida]"  sinal -89 dBm  canal 1
+2026-12-05T16:44:04.392690+00:00      "[rede omitida]"  sinal -90 dBm  canal 5
+2026-12-05T16:44:04.397685+00:00      "[rede omitida]"  sinal -91 dBm  canal 1
+2026-12-05T16:44:04.400690+00:00      "[rede omitida]"  sinal -91 dBm  canal 5
+2026-12-05T16:44:04.405874+00:00      "[rede omitida]"  sinal -91 dBm  canal 11
+2026-12-05T16:44:04.408881+00:00      "[rede omitida]"  sinal -92 dBm  canal 1
+2026-12-05T16:44:04.411874+00:00      "[rede omitida]"  sinal -94 dBm  canal 1
+2026-12-05T16:44:04.414883+00:00      "[rede omitida]"  sinal -96 dBm  canal 11
+2026-12-05T16:44:04.420476+00:00 -> a rede configurada APARECE: confira a SENHA (maiusculas, espacos).
+2026-12-05T16:44:06.673825+00:00 conectando ao Wi-Fi "[rede do nó]"......... ok, IP [IP local]
+2026-12-05T16:44:09.672470+00:00 acertando o relogio (NTP)...... ok
+2026-12-05T16:44:09.682468+00:00 Wi-Fi CONECTADO em "[rede do nó]", IP [IP local], sinal -48 dBm
+2026-12-05T16:44:09.688287+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (9 s sem comando)
+2026-12-05T16:44:10.989104+00:00 MQTT conectado
+2026-12-05T16:44:12.023708+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (11 s sem comando)
+2026-12-05T16:44:14.247773+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (13 s sem comando)
+2026-12-05T16:44:16.471582+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (16 s sem comando)
+2026-12-05T16:44:18.696982+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (18 s sem comando)
+2026-12-05T16:44:20.922121+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (20 s sem comando)
+2026-12-05T16:44:23.148026+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (22 s sem comando)
+2026-12-05T16:44:25.375096+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (24 s sem comando)
+2026-12-05T16:44:27.599970+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (27 s sem comando)
+2026-12-05T16:44:29.825283+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (29 s sem comando)
+2026-12-05T16:44:32.050451+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (31 s sem comando)
+2026-12-05T16:44:34.275481+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (33 s sem comando)
+2026-12-05T16:44:36.503187+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (36 s sem comando)
+2026-12-05T16:44:38.727838+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (38 s sem comando)
+2026-12-05T16:44:40.952434+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (40 s sem comando)
+2026-12-05T16:44:43.177203+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (42 s sem comando)
+2026-12-05T16:44:45.403083+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (44 s sem comando)
+2026-12-05T16:44:47.627833+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (47 s sem comando)
+2026-12-05T16:44:49.853976+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (49 s sem comando)
+2026-12-05T16:44:52.080126+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (51 s sem comando)
+2026-12-05T16:44:54.307224+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (53 s sem comando)
+2026-12-05T16:44:56.530972+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (56 s sem comando)
+2026-12-05T16:44:58.757737+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (58 s sem comando)
+2026-12-05T16:45:00.983817+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (60 s sem comando)
+2026-12-05T16:45:03.209253+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (62 s sem comando)
+2026-12-05T16:45:05.433327+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (65 s sem comando)
+2026-12-05T16:45:07.659181+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (67 s sem comando)
+2026-12-05T16:45:09.883998+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (69 s sem comando)
+2026-12-05T16:45:12.107941+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (71 s sem comando)
+2026-12-05T16:45:14.332434+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (73 s sem comando)
+2026-12-05T16:45:16.560236+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (76 s sem comando)
+2026-12-05T16:45:18.782443+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (78 s sem comando)
+2026-12-05T16:45:21.009370+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (80 s sem comando)
+2026-12-05T16:45:23.233207+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (82 s sem comando)
+2026-12-05T16:45:25.459689+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (85 s sem comando)
+2026-12-05T16:45:27.679135+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (87 s sem comando)
+2026-12-05T16:45:29.907342+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (89 s sem comando)
+2026-12-05T16:45:32.129650+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (91 s sem comando)
+2026-12-05T16:45:34.355649+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (93 s sem comando)
+2026-12-05T16:45:36.580602+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (96 s sem comando)
+2026-12-05T16:45:38.805829+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (98 s sem comando)
+2026-12-05T16:45:41.030932+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (100 s sem comando)
+2026-12-05T16:45:43.255980+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (102 s sem comando)
+2026-12-05T16:45:45.483127+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (105 s sem comando)
+2026-12-05T16:45:47.708209+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (107 s sem comando)
+2026-12-05T16:45:49.935509+00:00 ����������������������������������������������������������������9 lux 9.85 (109 s sem comando)
+2026-12-05T16:45:52.158593+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (111 s sem comando)
+2026-12-05T16:45:54.385099+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (113 s sem comando)
+2026-12-05T16:45:56.608872+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (116 s sem comando)
+2026-12-05T16:45:58.834445+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (118 s sem comando)
+2026-12-05T16:46:01.060404+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (120 s sem comando)
+2026-12-05T16:46:03.285129+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (122 s sem comando)
+2026-12-05T16:46:05.510428+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (125 s sem comando)
+2026-12-05T16:46:07.737045+00:00 ����������������������������������������������������������������9 lux 9.85 (127 s sem comando)
+2026-12-05T16:46:09.962262+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (129 s sem comando)
+2026-12-05T16:46:12.189213+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (131 s sem comando)
+2026-12-05T16:46:14.412665+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (134 s sem comando)
+2026-12-05T16:46:16.637316+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (136 s sem comando)
+2026-12-05T16:46:18.868291+00:00 ����������������������������������������������������������������9 lux 9.85 (138 s sem comando)
+2026-12-05T16:46:21.090616+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (140 s sem comando)
+2026-12-05T16:46:23.315215+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (142 s sem comando)
+2026-12-05T16:46:25.540216+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (145 s sem comando)
+2026-12-05T16:46:27.764237+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (147 s sem comando)
+2026-12-05T16:46:29.992246+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (149 s sem comando)
+2026-12-05T16:46:32.216145+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (151 s sem comando)
+2026-12-05T16:46:34.440239+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (154 s sem comando)
+2026-12-05T16:46:36.665016+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (156 s sem comando)
+2026-12-05T16:46:38.890457+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (158 s sem comando)
+2026-12-05T16:46:41.119018+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (160 s sem comando)
+2026-12-05T16:46:43.342618+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (162 s sem comando)
+2026-12-05T16:46:45.568169+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (165 s sem comando)
+2026-12-05T16:46:47.795108+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (167 s sem comando)
+2026-12-05T16:46:50.018176+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (169 s sem comando)
+2026-12-05T16:46:52.243831+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (171 s sem comando)
+2026-12-05T16:46:54.467619+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (174 s sem comando)
+2026-12-05T16:46:56.695681+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (176 s sem comando)
+2026-12-05T16:46:58.919139+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (178 s sem comando)
+2026-12-05T16:47:01.145565+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (180 s sem comando)
+2026-12-05T16:47:03.370421+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (182 s sem comando)
+2026-12-05T16:47:05.597085+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (185 s sem comando)
+2026-12-05T16:47:07.822261+00:00   failsafe: nivel 1,000 duty 2099 lux 9.85 (187 s sem comando)
+2026-12-05T16:47:10.047086+00:00 ����������������������������������������������������������������9 lux 9.85 (189 s sem comando)
+2026-12-05T16:47:11.638954+00:00 # porta COM3 indisponivel: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))
+2026-12-05T16:48:17.662871+00:00 # porta COM3 aberta
+2026-12-05T16:48:21.022836+00:00      "[rede omitida]"  sinal -36 dBm  canal 10
+2026-12-05T16:48:21.026853+00:00      "[rede omitida]"  sinal -36 dBm  canal 10
+2026-12-05T16:48:21.027819+00:00   >> "[rede omitida]"  sinal -49 dBm  canal 5
+2026-12-05T16:48:21.032766+00:00      "[rede omitida]"  sinal -73 dBm  canal 2
+2026-12-05T16:48:21.036309+00:00      "[rede omitida]"  sinal -89 dBm  canal 1
+2026-12-05T16:48:21.039113+00:00      "[rede omitida]"  sinal -89 dBm  canal 1
+2026-12-05T16:48:21.044226+00:00      "[rede omitida]"  sinal -90 dBm  canal 5
+2026-12-05T16:48:21.047127+00:00      "[rede omitida]"  sinal -91 dBm  canal 5
+2026-12-05T16:48:21.050119+00:00      "[rede omitida]"  sinal -92 dBm  canal 1
+2026-12-05T16:48:21.055518+00:00      "[rede omitida]"  sinal -92 dBm  canal 5
+2026-12-05T16:48:21.061037+00:00      "[rede omitida]"  sinal -92 dBm  canal 11
+2026-12-05T16:48:21.063819+00:00      "[rede omitida]"  sinal -94 dBm  canal 4
+2026-12-05T16:48:21.066269+00:00      "[rede omitida]"  sinal -95 dBm  canal 11
+2026-12-05T16:48:21.069267+00:00      "[rede omitida]"  sinal -95 dBm  canal 11
+2026-12-05T16:48:21.072242+00:00      "[rede omitida]"  sinal -97 dBm  canal 10
+2026-12-05T16:48:21.080203+00:00 -> a rede configurada APARECE: confira a SENHA (maiusculas, espacos).
+2026-12-05T16:48:22.327815+00:00 conectando ao Wi-Fi "[rede do nó]"..... ok, IP [IP local]
+2026-12-05T16:48:24.326946+00:00 acertando o relogio (NTP).... ok
+2026-12-05T16:48:24.336728+00:00 Wi-Fi CONECTADO em "[rede do nó]", IP [IP local], sinal -52 dBm
+2026-12-05T16:48:24.340936+00:00   failsafe: nivel 1,000 duty 2099 lux 9.73 (7 s sem comando)
+2026-12-05T16:48:25.341805+00:00 MQTT conectado
+2026-12-05T16:48:26.371922+00:00   failsafe: nivel 1,000 duty 2099 lux 9.73 (9 s sem comando)
+2026-12-05T16:48:27.511244+00:00 comando recebido: saindo do failsafe
+2026-12-05T16:48:27.516238+00:00 alvo 1.000 validade 295 s; nivel 1.000 duty 2099 (333020fb-7af5-42a0-8f28-4d745624d85c)
+2026-12-05T16:48:28.600119+00:00   telemetria: duty 0.5126 lux 9.73

@@ -1,0 +1,148 @@
+{
+  "preparo": {
+    "volume": {
+      "aceitos": [
+        {
+          "id": 250522,
+          "ocorrido_em": "2026-12-05T16:54:43.936586Z",
+          "recebido_em": "2026-12-05T16:54:47.771382Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f1",
+          "trecho": 20159,
+          "vigente_ate": null
+        },
+        {
+          "id": 250523,
+          "ocorrido_em": "2026-12-05T16:54:43.936586Z",
+          "recebido_em": "2026-12-05T16:54:47.773865Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f1",
+          "trecho": 22661,
+          "vigente_ate": null
+        },
+        {
+          "id": 250524,
+          "ocorrido_em": "2026-12-05T16:54:43.936586Z",
+          "recebido_em": "2026-12-05T16:54:47.776063Z",
+          "tipo": "volume",
+          "pessoas_media": 0.0,
+          "periodo_s": 300,
+          "ocorrencia": null,
+          "abrangencia": "via",
+          "origem": "bancada-f1",
+          "trecho": 21198,
+          "vigente_ate": null
+        }
+      ],
+      "recusados": []
+    },
+    "alvo": 0.625,
+    "decisao": null,
+    "volume_em": "2026-12-05 16:54:42.851533+00:00"
+  },
+  "decisao_pleno": {
+    "id": "75f30fe3-4e5c-4256-9da7-4e1eac9dfac4",
+    "criado_em": "2026-12-05T17:10:23.771131Z",
+    "ponto": "BANCADA-01",
+    "classe_codigo": "P3",
+    "nivel_pretendido": 1.0,
+    "nivel_emitido": 1.0,
+    "restricao_aplicada": "nenhuma",
+    "nivel_anterior": 0.625,
+    "previsao_movimentacao": null,
+    "publicado_em": "2026-12-05T17:10:24.131196Z",
+    "taxa_min": 0.1,
+    "piso": 0.5,
+    "validade_s": 900,
+    "versao_base_regras": "v6-zurique",
+    "versao_modelo": "xgboost-zurique-15min-v1",
+    "execucao_id": null,
+    "evento_ids": [],
+    "entrada": {
+      "modo": "antecipado",
+      "degrau": null,
+      "prevista": null,
+      "sem_dado": true,
+      "observada": null,
+      "ocorrencia": false,
+      "niveis_classe": [
+        1.0,
+        0.75,
+        0.5
+      ],
+      "horas_desde_18h": 0.0,
+      "pessoas_media_por_trecho": {}
+    },
+    "ativacoes": null
+  },
+  "telemetria": {
+    "decisao_id": "75f30fe3-4e5c-4256-9da7-4e1eac9dfac4",
+    "ponto": "BANCADA-01",
+    "medido_em": "2026-12-05T17:10:25Z",
+    "recebido_em": "2026-12-05T17:10:25.521879Z",
+    "duty": 0.5126,
+    "lux_medido": 9.73,
+    "nivel_aplicado": 1.0,
+    "nivel_antes": 1.0,
+    "lux_antes": 9.73
+  },
+  "atraso_s": 941.279663,
+  "razao": 0.973,
+  "serial_failsafe": [
+    [
+      "2026-12-05T17:09:44.406910+00:00",
+      "FAILSAFE: comando vencido (343 s sem renovacao) -> nivel 1,0"
+    ],
+    [
+      "2026-12-05T17:09:44.707600+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 6.11 (343 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:46.934993+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (345 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:49.156670+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (347 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:51.381844+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (349 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:53.608467+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (352 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:55.835188+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (354 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:09:58.059810+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (356 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:10:00.282144+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (358 s sem comando)"
+    ],
+    [
+      "2026-12-05T17:10:02.507493+00:00",
+      "  failsafe: nivel 1,000 duty 2099 lux 9.73 (361 s sem comando)"
+    ]
+  ],
+  "teste": "f1",
+  "criterio": "Sem nova publicacao, ao vencer o ultimo volume (15 min) o ponto recebe comando de nivel 1,0 com 'observada' nula (sem volume vigente), em ate 15 min + 1 varredura (16 min) apos o ultimo volume, e a telemetria confirma o pleno dentro da tolerancia.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "desvio_relogio_vm_s": -1.945,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\falhas_serial_20261205_135442.log"
+}
