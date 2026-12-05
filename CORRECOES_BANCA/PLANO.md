@@ -5,7 +5,7 @@ Itens citados como `N` ou `N.k` = numeração de `DEVOLUTIVA.md`.
 
 Estados: `a fazer` · `em análise` · `decidido` (registrado em DECISOES.md) · `aplicado vNN` · `revisado` (só os autores marcam) · `rebuttal ok`
 
-> **Versão de trabalho atual: v91** (05/12/2026) — gerada por `ferramentas_docx/rev_v91.py` a partir da v90 **gerada** (ainda não salva pelos autores), com a D-54 (4.5: a avaliação "carga modesta para um serviço em nuvem" deu lugar ao resultado do teste de carga). Sem quadro nem figura novos. Texto por seção em `tcc_v91/`; lista antes → depois em `v91_trocas.md`.
+> **Versão de trabalho atual: v92** (05/12/2026) — gerada por `ferramentas_docx/rev_v92.py` a partir da v91 **gerada** (ainda não salva pelos autores), com a D-55 (item 5): subseção nova **5.12** com a matriz de atendimento aos requisitos de IoT (Quadro 34; os seguintes renumerados) e remissão de 1.4 completada; corrige também a entrada da Figura 14 na lista de figuras. Texto por seção em `tcc_v92/`; lista antes → depois em `v92_trocas.md`.
 
 > Versão anterior: **v88** (05/12/2026) — gerada por `ferramentas_docx/rev_v88.py` a partir da v87 **gerada** (ainda não salva pelos autores; se a salvarem, regerar a v88 a partir dela), com o **item 6** (D-50): procedimento da campanha na Etapa 5 de 3.6; **CT21 a CT26** no Quadro 11; alerta de ausência de confirmação em 4.4.2 e nos Quadros 26 e 27; remissão em 5.6; subseção nova **5.11 Funcionamento do fluxo completo e comportamento em situações de falha**, com o **Quadro 31** (decisão rastreada, 6.1–6.10 e realimentação), a **Figura 14** (captura do painel) e o **Quadro 32** (situações de falha, 6.11–6.16); limitação do controlador sem energia e da execução única em 6.3; linha nova no Apêndice B (Quadro 34). Quadros 31→33 em diante e Figuras 14→15 em diante renumerados. Texto por seção em `tcc_v88/`; lista antes → depois em `v88_trocas.md`. No Word: "Atualizar apenas os números de página" no sumário e nas listas.
 
@@ -94,7 +94,7 @@ Se atrasar, o que **não** pode cair: 4, 7, 11, 26, 27, 28 (enquadramento e conc
 
 | Item | Tarefa | Já existe (conferir) | Dific. | Estado |
 |---|---|---|---|---|
-| 5 | **Matriz de atendimento aos requisitos de IoT**: os 16 elementos de 5.1–5.16 × componente × funcionalidade × teste × evidência (não há documento da UNIP: usar a lista da própria banca) | nó, firmware, MQTT/TLS, ACL, banco, painel | M | a fazer |
+| 5 | **Matriz de atendimento aos requisitos de IoT**: os 16 elementos de 5.1–5.16 × componente × funcionalidade × teste × evidência (não há documento da UNIP: usar a lista da própria banca) | nó, firmware, MQTT/TLS, ACL, banco, painel | M | decidido (D-55, opção A) · aplicado v92 · rebuttal ok |
 | 6 | Fluxo completo demonstrado (6.1–6.10) e **falhas validadas** (6.11–6.16): dados indisponíveis, perda de comunicação, falha do dispositivo, sem confirmação, dado inconsistente, decisão indisponível | CT15–CT20, failsafe, last will, 422, diagnóstico | D | decidido (D-50) · código na VM e campanha aprovada (05/12) · aplicado v88 · rebuttal ok |
 | 24 | Casos de teste com os 13 campos (24.1–24.13) e as 11 áreas (24.14–24.24) | Quadro 15, 3.12.9, 281 testes | D | decidido (D-53) · relatório dos automatizados e carga executados (05/12) · aplicado v90 · rebuttal ok |
 | 15 | Requisitos revisados por tipo + **matriz de rastreabilidade** objetivo → requisito → funcionalidade → caso de uso → teste → evidência, com situação atendido/parcial/não | Quadros 10, 11, 15 | M | a fazer |
