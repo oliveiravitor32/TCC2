@@ -1,0 +1,192 @@
+# Mapa dos testes automatizados -> casos de teste do Quadro 11 (item 24, D-53).
+#
+# Cada caso lista padroes "arquivo::funcao" (fnmatch; sem "::" = o arquivo inteiro). Um teste pode provar mais de
+# um caso. Teste que nao casa com nenhum padrao entra como "apoio" no relatorio (demonstracao do painel e da frota,
+# fora do TCC). Padrao que nao casa com nenhum teste e erro: o mapa nao pode citar teste que nao existe.
+# Relatorio: python tests/relatorio_casos.py
+
+[CT01]
+descricao = "Validacao e recusa das publicacoes na interface de dados urbanos"
+testes = [
+  "test_api_eventos.py::test_publica_*",
+  "test_api_eventos.py::test_recusa_*",
+  "test_api_eventos.py::test_trecho_fora_do_cadastro_e_recusado",
+  "test_api_eventos.py::test_evento_sem_trecho_e_recusado",
+  "test_api_eventos.py::test_pacote_*",
+  "test_api_eventos.py::test_nenhum_evento_invalido_chega_ao_banco",
+  "test_api_eventos.py::test_post_*",
+  "test_api_eventos.py::test_chave_demo_tambem_publica",
+  "test_api_eventos.py::test_log_*",
+  "test_ciclo.py::test_publicacao_futura_nao_entra",
+]
+
+[CT02]
+descricao = "Previsao da demanda"
+testes = [
+  "test_previsao.py",
+  "test_ciclo.py::test_historico_horario_normaliza_pela_referencia_do_trecho",
+  "test_ciclo.py::test_referencia_e_aprendida_com_historico_suficiente",
+  "test_ciclo.py::test_previsao_do_modelo_e_gravada",
+]
+
+[CT03]
+descricao = "Base de regras e inferencia nebulosa"
+testes = [
+  "test_inferencia.py::test_base_*",
+  "test_inferencia.py::test_saida_em_tres_degraus_de_classe",
+  "test_inferencia.py::test_hash_independe_do_fim_de_linha",
+  "test_inferencia.py::test_nenhuma_regra_atenua_com_ocorrencia",
+  "test_inferencia.py::test_bases_antigas_ainda_carregam_para_o_historico",
+  "test_inferencia.py::test_volume_*",
+  "test_inferencia.py::test_uma_pessoa_na_rua_vazia_nao_forca_o_pleno",
+  "test_inferencia.py::test_previsao_*",
+  "test_inferencia.py::test_inicio_da_noite_segura_a_descida",
+  "test_inferencia.py::test_fronteira_do_tercil_da_meio_termo",
+  "test_inferencia.py::test_classe_p4_desce_ate_p6",
+  "test_inferencia.py::test_degrau_*",
+  "test_inferencia.py::test_degraus_*",
+  "test_inferencia.py::test_niveis_incoerentes_sao_recusados",
+  "test_inferencia.py::test_modo_reativo_usa_a_observada_no_lugar_da_previsao",
+  "test_inferencia.py::test_sem_movimentacao_nao_atenua",
+  "test_inferencia.py::test_rastreabilidade_devolve_grau_de_cada_regra",
+  "test_inferencia.py::test_entrada_fora_do_universo_e_recusada",
+  "test_inferencia.py::test_faixa_horaria",
+  "test_inferencia.py::test_alguma_regra_sempre_ativa_com_movimentacao",
+  "test_ciclo.py::test_volume_baixo_de_madrugada_vai_a_classe_minima",
+  "test_ciclo.py::test_uma_pessoa_em_media_nao_forca_o_pleno",
+  "test_ciclo.py::test_volume_alto_fica_na_classe_da_via",
+]
+
+[CT04]
+descricao = "Ocorrencia reportada leva a classe da via"
+testes = [
+  "test_inferencia.py::test_ocorrencia_*",
+  "test_ciclo.py::test_ocorrencia_*",
+]
+
+[CT05]
+descricao = "Camada de verificacao: piso e taxa"
+testes = [
+  "test_verificacao.py",
+  "test_inferencia.py::test_cadeia_inferencia_verificacao_nunca_viola",
+  "test_rampa.py::test_sequencias_aleatorias_nunca_violam_taxa_nem_piso",
+]
+
+[CT06]
+descricao = "Descida em rampa ate o piso em no minimo cinco minutos"
+testes = [
+  "test_rampa.py::test_desce_na_taxa_e_chega_ao_alvo_em_pelo_menos_cinco_minutos",
+  "test_rampa.py::test_sobe_na_hora",
+  "test_rampa.py::test_alvo_abaixo_do_piso_para_no_piso",
+  "test_ciclo.py::test_central_manda_o_alvo_e_a_rampa_fica_no_controlador",
+]
+
+[CT07]
+descricao = "Validade do comando e failsafe"
+testes = [
+  "test_rampa.py::test_liga_no_pleno_ate_o_primeiro_comando",
+  "test_rampa.py::test_comando_vencido_volta_ao_pleno",
+  "test_rampa.py::test_comando_novo_renova_a_validade",
+  "test_rampa.py::test_publica_*",
+  "test_rampa.py::test_alvo_igual_longe_do_vencimento_nao_publica",
+  "test_rampa.py::test_renova_perto_do_vencimento_se_estender",
+  "test_ciclo.py::test_validade_*",
+  "test_ciclo.py::test_varredura_pega_so_comando_vencendo",
+]
+
+[CT08]
+descricao = "Cadeia da decisao gravada e reconstituivel"
+testes = [
+  "test_ciclo.py::test_hash_da_base_e_gravado_e_conferido",
+  "test_ciclo.py::test_decisao_grava_o_porque",
+  "test_ciclo.py::test_modo_reativo_nao_grava_previsao",
+  "test_api_eventos.py::test_decisoes_trazem_a_cadeia_de_auditoria",
+  "test_servico.py",
+]
+
+[CT09]
+descricao = "Telemetria: uma por decisao, mensagem invalida descartada"
+testes = [
+  "test_ciclo.py::test_telemetria_*",
+  "test_ciclo.py::test_last_will_marca_sem_comunicacao",
+  "test_api_eventos.py::test_telemetria_liga_a_decisao",
+  "test_rampa.py::test_comando_malformado_e_recusado",
+  "test_rampa.py::test_carga_ida_e_volta",
+]
+
+[CT10]
+descricao = "Parametros normativos lidos da tabela"
+testes = [
+  "test_ciclo.py::test_criterio_de_p3_vem_da_tabela",
+  "test_ciclo.py::test_classe_*",
+  "test_ciclo.py::test_degraus_de_classe_vem_da_tabela",
+  "test_inferencia.py::test_classe_nao_dimerizavel_fica_sempre_no_pleno",
+  "test_grupos.py::test_grupo_com_classes_diferentes_e_recusado",
+]
+
+[CT11]
+descricao = "Suite de cenarios reprodutivel"
+testes = [
+  "test_ciclo.py::test_execucao_de_cenario_so_enxerga_os_proprios_eventos",
+  "test_cenarios.py::test_suite_*",
+  "test_cenarios.py::test_cenario_bem_formado",
+  "test_cenarios.py::test_volume_publicado_*",
+  "test_cenarios.py::test_perfil_horario_*",
+  "test_cenarios.py::test_conta_*",
+  "test_cenarios.py::test_rampa_no_limite_nao_e_violacao",
+  "test_cenarios.py::test_aderencia_ao_envelope",
+  "test_cenarios.py::test_h3_*",
+  "test_diagnostico.py::test_decisao_de_cenario_nao_alerta",
+]
+
+[CT12]
+descricao = "Diagnostico: falha total, perda de controle, ausencia de confirmacao e tolerancia"
+testes = [
+  "test_diagnostico.py",
+  "test_conferir.py",
+  "test_calibrar.py",
+  "test_api_eventos.py::test_bancada_*",
+  "test_api_eventos.py::test_conferencia_aprovada_abre_sessao_e_encerra_as_anteriores",
+  "test_api_eventos.py::test_lux_da_classe_vem_do_banco_e_nao_do_cliente",
+  "test_api_eventos.py::test_calibracao_grava_sessao_encerrada_e_linhas",
+]
+
+[CT13]
+descricao = "Estimativa de energia"
+testes = [
+  "test_energia.py",
+  "test_cenarios.py::test_energia_*",
+  "test_cenarios.py::test_regime_adaptativo_no_piso_gasta_metade_do_pleno",
+  "test_api_eventos.py::test_energia_*",
+]
+
+[CT14]
+descricao = "Consultas da interface para o painel"
+testes = [
+  "test_api_eventos.py::test_consulta*",
+  "test_api_eventos.py::test_pontos_*",
+  "test_api_eventos.py::test_alertas_*",
+  "test_api_eventos.py::test_cors_liberado_para_o_painel",
+  "test_api_eventos.py::test_evento_devolve_e_filtra_por_trecho",
+  "test_api_eventos.py::test_trechos_*",
+  "test_api_eventos.py::test_explicacao_*",
+  "test_api_eventos.py::test_ponto_simulado_nunca_e_o_padrao_e_vem_marcado",
+]
+
+[CT32]
+descricao = "Tratamento dos volumes e associacao espacial trecho-ponto"
+testes = [
+  "test_cadastro.py",
+  "test_grupos.py::test_cada_ponto_em_um_unico_grupo_e_recalculo_estavel",
+  "test_grupos.py::test_decisao_por_grupo_igual_a_ponto_a_ponto",
+  "test_grupos.py::test_sem_cascata_entre_grupos",
+  "test_ciclo.py::test_sem_volume_decide_pleno",
+  "test_ciclo.py::test_evento_acorda_so_os_pontos_do_trecho",
+  "test_ciclo.py::test_volume_vale_tres_periodos_e_expira",
+  "test_ciclo.py::test_volume_mais_recente_do_trecho_prevalece",
+  "test_ciclo.py::test_publicacao_de_outro_trecho_nao_afeta_o_ponto",
+  "test_ciclo.py::test_poste_perto_da_esquina_responde_aos_dois_trechos",
+  "test_ciclo.py::test_entre_trechos_vale_o_maior_volume",
+  "test_ciclo.py::test_trecho_sem_ponto_nao_gera_estado",
+  "test_ciclo.py::test_decisoes_independentes_por_ponto",
+]
