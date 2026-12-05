@@ -84,6 +84,36 @@ Fase 4, itens 17 (D-46), 16 (D-47) e 1 (D-48). Parágrafos `[n]` e quadros do 'a
 - **Antes:** (novo)
 - **Depois:** Metodologia de coleta original: Documentos obtidos nos portais oficiais dos órgãos e junto à ABNT; não há coleta de dados | Unidades de medida: Iluminância em lux; potência em watts; fluxo luminoso em lúmens; eficiência luminosa em lúmens por watt; tensão de controle em volts | Critérios de seleção e tratamento: Documentos que estabelecem as obrigações da concessão e da plataforma, e a norma vigente de iluminação pública; deles se extraem só os valores e requisitos empregados
 
+### Apêndice I, catálogo, Conjunto 4, licença (D-49)
+
+- **Antes:** CC BY 4.0, no repositório público
+- **Depois:** Produzido pelos autores; disponível no repositório público, para conferência
+
+### Apêndice I, catálogo, Conjunto 5, licença (D-49)
+
+- **Antes:** CC BY 4.0, no repositório público
+- **Depois:** Produzido pelos autores; disponível no repositório público, para conferência
+
+### Apêndice I, catálogo, Conjunto 6, licença (D-49)
+
+- **Antes:** CC BY 4.0, no repositório público; a série de origem é CC0
+- **Depois:** Produzido pelos autores; disponível no repositório público, para conferência; a série de origem é CC0
+
+### Apêndice I, catálogo, Conjunto 7, licença (D-49)
+
+- **Antes:** MIT, com o código do repositório
+- **Depois:** Produzido pelos autores; disponível com o código do repositório, para conferência
+
+### Apêndice I, catálogo, Conjunto 8, licença (D-49)
+
+- **Antes:** CC BY 4.0, no repositório público
+- **Depois:** Produzido pelos autores; disponível no repositório público, para conferência
+
+### Apêndice I, abertura (D-49)
+
+- **Antes:** Os conjuntos produzidos pelos autores estão no repositório do trabalho (Apêndice B): os programas, sob a licença MIT, e os dados e resultados, sob a licença CC BY 4.0; os arquivos derivados do GeoSampa seguem a licença deste.
+- **Depois:** Os programas, os dados e os resultados produzidos pelos autores estão disponíveis no repositório público do trabalho (Apêndice B), para conferência; os dados de terceiros seguem as licenças das fontes, e os arquivos derivados do GeoSampa, a licença deste.
+
 ### 3.2.2 (D-48)
 
 - **Antes:** variáveis utilizadas, finalidade de utilização no projeto
