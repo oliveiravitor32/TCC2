@@ -248,8 +248,11 @@ def esgotamento(tempos: list[datetime], fim: datetime, limite: datetime) -> dict
         if t >= limite:
             return {"esgotou": False, "segundos": None, "obs": "decisoes continuas ate o fim da espera"}
         if (t - ultimo).total_seconds() > INTERVALO_FILA_S:
-            break
+            return {"esgotou": True, "segundos": round((ultimo - fim).total_seconds(), 3)}
         ultimo = t
+    # Sem intervalo ate a ultima decisao observada: so e esgotamento se ela ficou longe do fim da observacao.
+    if (limite - ultimo).total_seconds() <= INTERVALO_FILA_S:
+        return {"esgotou": False, "segundos": None, "obs": "decisoes continuas ate o fim da espera"}
     return {"esgotou": True, "segundos": round((ultimo - fim).total_seconds(), 3)}
 
 

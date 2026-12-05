@@ -27,7 +27,9 @@ SAIDA = PASTA / "resultados"
 
 def _versao() -> str:
     r = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=RAIZ, capture_output=True, text=True)
-    sujo = subprocess.run(["git", "status", "--porcelain", "--", "."], cwd=RAIZ, capture_output=True, text=True)
+    # Os arquivos que este programa grava em tests/resultados nao contam como alteracao do codigo.
+    sujo = subprocess.run(["git", "status", "--porcelain", "--", ".", ":!tests/resultados"], cwd=RAIZ,
+                          capture_output=True, text=True)
     return r.stdout.strip() + (" (com alteracoes locais)" if sujo.stdout.strip() else "")
 
 

@@ -1,0 +1,4130 @@
+{
+ "caso": "CT31",
+ "protocolo": "carga/PROTOCOLO_CARGA.md (commit b5f212c)",
+ "piloto": false,
+ "versao_codigo": "908bc8f",
+ "ambiente": {
+  "processadores_logicos": 20,
+  "memoria_gb": null,
+  "sistema": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.10",
+  "postgres": "16.15 (Debian 16.15-1.pgdg13+2)",
+  "banco": "iluminacao_carga",
+  "cadastro": {
+   "pontos": 35,
+   "trechos_com_ponto": 16,
+   "grupos": 18,
+   "eventos_antes": 298129
+  },
+  "aquecimento_servico_s": 16.0
+ },
+ "parametros": {
+  "estagios": [
+   10,
+   50,
+   170,
+   500
+  ],
+  "duracao_s": 120,
+  "pausa_s": 60,
+  "semente": 24,
+  "trechos": [
+   1411,
+   4645,
+   4646,
+   18459,
+   18570,
+   18571,
+   19319,
+   19400,
+   20121,
+   20159,
+   20345,
+   20799,
+   20800,
+   20802,
+   21198,
+   22661
+  ],
+  "espera_max_s": 1200,
+  "intervalo_fila_s": 5.0,
+  "silencio_final_s": 15.0,
+  "percentil": "posto mais proximo (nearest rank)",
+  "postes_excluidos_m5": [
+   "JH-IP0410150",
+   "JH-IP0410156",
+   "JH-IP0412414",
+   "JH-IP0412420",
+   "JH-IP0412425",
+   "JH-IP0412429",
+   "JH-IP0550388"
+  ]
+ },
+ "espera_final_s": 1201.9,
+ "processos_vivos_ao_fim": {
+  "api": true,
+  "frota": true,
+  "servico": true
+ },
+ "estagios": [
+  {
+   "taxa_itens_por_s": 10,
+   "inicio": "2026-12-05T18:16:31.607828+00:00",
+   "fim": "2026-12-05T18:18:31.127038+00:00",
+   "m1_aceitacao": {
+    "enviados": 1200,
+    "aceitos": 1200,
+    "recusados": 0,
+    "requisicoes": 120,
+    "respostas_diferentes_de_200": 0,
+    "status": []
+   },
+   "m2_resposta_post_s": {
+    "n": 120,
+    "mediana": 0.022767400136217475,
+    "p95": 0.044494499918073416,
+    "maximo": 1.512586599914357
+   },
+   "m3_atraso_reflexo_s": {
+    "n": 1200,
+    "mediana": 0.205435,
+    "p95": 0.942367,
+    "maximo": 1.699995,
+    "nao_refletidos": 0
+   },
+   "m4_decisoes": {
+    "durante_o_estagio": 5579,
+    "por_segundo": 46.49,
+    "fila": {
+     "esgotou": false,
+     "segundos": null,
+     "obs": "decisoes continuas ate o fim da espera"
+    }
+   },
+   "m5_comando_telemetria_frota_s": {
+    "n": 160,
+    "mediana": 0.002718,
+    "p95": 0.048876,
+    "maximo": 0.052394,
+    "comandos": 160,
+    "sem_telemetria": 0
+   }
+  },
+  {
+   "taxa_itens_por_s": 50,
+   "inicio": "2026-12-05T18:19:31.128456+00:00",
+   "fim": "2026-12-05T18:21:30.709825+00:00",
+   "m1_aceitacao": {
+    "enviados": 6000,
+    "aceitos": 6000,
+    "recusados": 0,
+    "requisicoes": 120,
+    "respostas_diferentes_de_200": 0,
+    "status": []
+   },
+   "m2_resposta_post_s": {
+    "n": 120,
+    "mediana": 0.08887280011549592,
+    "p95": 0.10369730019010603,
+    "maximo": 0.16687080007977784
+   },
+   "m3_atraso_reflexo_s": {
+    "n": 6000,
+    "mediana": 0.220341,
+    "p95": 0.999379,
+    "maximo": 1.665754,
+    "nao_refletidos": 0
+   },
+   "m4_decisoes": {
+    "durante_o_estagio": 5595,
+    "por_segundo": 46.62,
+    "fila": {
+     "esgotou": false,
+     "segundos": null,
+     "obs": "decisoes continuas ate o fim da espera"
+    }
+   },
+   "m5_comando_telemetria_frota_s": {
+    "n": 251,
+    "mediana": 0.002994,
+    "p95": 0.050151,
+    "maximo": 0.095599,
+    "comandos": 251,
+    "sem_telemetria": 0
+   }
+  },
+  {
+   "taxa_itens_por_s": 170,
+   "inicio": "2026-12-05T18:22:30.710620+00:00",
+   "fim": "2026-12-05T18:24:30.475611+00:00",
+   "m1_aceitacao": {
+    "enviados": 20400,
+    "aceitos": 20400,
+    "recusados": 0,
+    "requisicoes": 120,
+    "respostas_diferentes_de_200": 0,
+    "status": []
+   },
+   "m2_resposta_post_s": {
+    "n": 120,
+    "mediana": 0.27315120003186166,
+    "p95": 0.3141854000277817,
+    "maximo": 0.42712180013768375
+   },
+   "m3_atraso_reflexo_s": {
+    "n": 20400,
+    "mediana": 0.240048,
+    "p95": 1.113493,
+    "maximo": 1.859682,
+    "nao_refletidos": 0
+   },
+   "m4_decisoes": {
+    "durante_o_estagio": 5029,
+    "por_segundo": 41.91,
+    "fila": {
+     "esgotou": false,
+     "segundos": null,
+     "obs": "decisoes continuas ate o fim da espera"
+    }
+   },
+   "m5_comando_telemetria_frota_s": {
+    "n": 205,
+    "mediana": 0.003466,
+    "p95": 0.081416,
+    "maximo": 0.089013,
+    "comandos": 205,
+    "sem_telemetria": 0
+   }
+  },
+  {
+   "taxa_itens_por_s": 500,
+   "inicio": "2026-12-05T18:25:30.476990+00:00",
+   "fim": "2026-12-05T18:27:30.683534+00:00",
+   "m1_aceitacao": {
+    "enviados": 60000,
+    "aceitos": 60000,
+    "recusados": 0,
+    "requisicoes": 120,
+    "respostas_diferentes_de_200": 0,
+    "status": []
+   },
+   "m2_resposta_post_s": {
+    "n": 120,
+    "mediana": 0.7553580000530928,
+    "p95": 0.833563799969852,
+    "maximo": 0.8783352999016643
+   },
+   "m3_atraso_reflexo_s": {
+    "n": 60000,
+    "mediana": 0.274991,
+    "p95": 1.344154,
+    "maximo": 2.40033,
+    "nao_refletidos": 0
+   },
+   "m4_decisoes": {
+    "durante_o_estagio": 4285,
+    "por_segundo": 35.71,
+    "fila": {
+     "esgotou": false,
+     "segundos": null,
+     "obs": "decisoes continuas ate o fim da espera"
+    }
+   },
+   "m5_comando_telemetria_frota_s": {
+    "n": 310,
+    "mediana": 0.003753,
+    "p95": 0.060601,
+    "maximo": 0.091366,
+    "comandos": 310,
+    "sem_telemetria": 0
+   }
+  }
+ ],
+ "criterio_ct31": {
+  "estagio": 170,
+  "a_todos_aceitos_sem_erro": true,
+  "b_p95_atraso_ate_180_s": true,
+  "situacao": "aprovado"
+ },
+ "requisicoes": [
+  {
+   "taxa": 10,
+   "respostas": [
+    {
+     "k": 0,
+     "envio": "2026-12-05T18:16:32.109015+00:00",
+     "duracao_s": 0.08635760005563498,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 1,
+     "envio": "2026-12-05T18:16:33.109352+00:00",
+     "duracao_s": 0.026778100058436394,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 2,
+     "envio": "2026-12-05T18:16:34.110111+00:00",
+     "duracao_s": 0.021442499943077564,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 3,
+     "envio": "2026-12-05T18:16:35.110286+00:00",
+     "duracao_s": 0.03192560002207756,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 4,
+     "envio": "2026-12-05T18:16:36.109479+00:00",
+     "duracao_s": 0.023837999906390905,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 5,
+     "envio": "2026-12-05T18:16:37.109577+00:00",
+     "duracao_s": 0.026319599943235517,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 6,
+     "envio": "2026-12-05T18:16:38.109740+00:00",
+     "duracao_s": 0.02747660013847053,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 7,
+     "envio": "2026-12-05T18:16:39.110877+00:00",
+     "duracao_s": 1.512586599914357,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 8,
+     "envio": "2026-12-05T18:16:40.110253+00:00",
+     "duracao_s": 0.5355377001687884,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 9,
+     "envio": "2026-12-05T18:16:41.110637+00:00",
+     "duracao_s": 0.026899700053036213,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 10,
+     "envio": "2026-12-05T18:16:42.110881+00:00",
+     "duracao_s": 0.026419600006192923,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 11,
+     "envio": "2026-12-05T18:16:43.110662+00:00",
+     "duracao_s": 0.028734399937093258,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 12,
+     "envio": "2026-12-05T18:16:44.111103+00:00",
+     "duracao_s": 0.023424699902534485,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 13,
+     "envio": "2026-12-05T18:16:45.110616+00:00",
+     "duracao_s": 0.02419749996624887,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 14,
+     "envio": "2026-12-05T18:16:46.110532+00:00",
+     "duracao_s": 0.02471129992045462,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 15,
+     "envio": "2026-12-05T18:16:47.111513+00:00",
+     "duracao_s": 0.024490500101819634,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 16,
+     "envio": "2026-12-05T18:16:48.111461+00:00",
+     "duracao_s": 0.030359999975189567,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 17,
+     "envio": "2026-12-05T18:16:49.111134+00:00",
+     "duracao_s": 0.02127989986911416,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 18,
+     "envio": "2026-12-05T18:16:50.111013+00:00",
+     "duracao_s": 0.02629700000397861,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 19,
+     "envio": "2026-12-05T18:16:51.111197+00:00",
+     "duracao_s": 0.02859390014782548,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 20,
+     "envio": "2026-12-05T18:16:52.111036+00:00",
+     "duracao_s": 0.020967199932783842,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 21,
+     "envio": "2026-12-05T18:16:53.111847+00:00",
+     "duracao_s": 0.018608500016853213,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 22,
+     "envio": "2026-12-05T18:16:54.111244+00:00",
+     "duracao_s": 0.02184189995750785,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 23,
+     "envio": "2026-12-05T18:16:55.111384+00:00",
+     "duracao_s": 0.022898599971085787,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 24,
+     "envio": "2026-12-05T18:16:56.111254+00:00",
+     "duracao_s": 0.02114880015142262,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 25,
+     "envio": "2026-12-05T18:16:57.111679+00:00",
+     "duracao_s": 0.025775899877771735,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 26,
+     "envio": "2026-12-05T18:16:58.111619+00:00",
+     "duracao_s": 0.02393900020979345,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 27,
+     "envio": "2026-12-05T18:16:59.112327+00:00",
+     "duracao_s": 0.022767400136217475,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 28,
+     "envio": "2026-12-05T18:17:00.112134+00:00",
+     "duracao_s": 0.022186199901625514,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 29,
+     "envio": "2026-12-05T18:17:01.112288+00:00",
+     "duracao_s": 0.023920200066640973,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 30,
+     "envio": "2026-12-05T18:17:02.112277+00:00",
+     "duracao_s": 0.02436289982870221,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 31,
+     "envio": "2026-12-05T18:17:03.112725+00:00",
+     "duracao_s": 0.02069370006211102,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 32,
+     "envio": "2026-12-05T18:17:04.112314+00:00",
+     "duracao_s": 0.01984019996598363,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 33,
+     "envio": "2026-12-05T18:17:05.112138+00:00",
+     "duracao_s": 0.022112900158390403,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 34,
+     "envio": "2026-12-05T18:17:06.112356+00:00",
+     "duracao_s": 0.019935799995437264,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 35,
+     "envio": "2026-12-05T18:17:07.112688+00:00",
+     "duracao_s": 0.019387299893423915,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 36,
+     "envio": "2026-12-05T18:17:08.112760+00:00",
+     "duracao_s": 0.025428000139072537,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 37,
+     "envio": "2026-12-05T18:17:09.112609+00:00",
+     "duracao_s": 0.02223289990797639,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 38,
+     "envio": "2026-12-05T18:17:10.112798+00:00",
+     "duracao_s": 0.02626439998857677,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 39,
+     "envio": "2026-12-05T18:17:11.112556+00:00",
+     "duracao_s": 0.01726639992557466,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 40,
+     "envio": "2026-12-05T18:17:12.112776+00:00",
+     "duracao_s": 0.022215500008314848,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 41,
+     "envio": "2026-12-05T18:17:13.112739+00:00",
+     "duracao_s": 0.02404680009931326,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 42,
+     "envio": "2026-12-05T18:17:14.113081+00:00",
+     "duracao_s": 0.02323040016926825,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 43,
+     "envio": "2026-12-05T18:17:15.113062+00:00",
+     "duracao_s": 0.023674699943512678,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 44,
+     "envio": "2026-12-05T18:17:16.112869+00:00",
+     "duracao_s": 0.025691599817946553,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 45,
+     "envio": "2026-12-05T18:17:17.113471+00:00",
+     "duracao_s": 0.020901900017634034,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 46,
+     "envio": "2026-12-05T18:17:18.113345+00:00",
+     "duracao_s": 0.023094099946320057,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 47,
+     "envio": "2026-12-05T18:17:19.113265+00:00",
+     "duracao_s": 0.022573200054466724,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 48,
+     "envio": "2026-12-05T18:17:20.112992+00:00",
+     "duracao_s": 0.023651399882510304,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 49,
+     "envio": "2026-12-05T18:17:21.113240+00:00",
+     "duracao_s": 0.03227600012905896,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 50,
+     "envio": "2026-12-05T18:17:22.113820+00:00",
+     "duracao_s": 0.01645200001075864,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 51,
+     "envio": "2026-12-05T18:17:23.114022+00:00",
+     "duracao_s": 0.02031539985910058,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 52,
+     "envio": "2026-12-05T18:17:24.114105+00:00",
+     "duracao_s": 0.021501699928194284,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 53,
+     "envio": "2026-12-05T18:17:25.113989+00:00",
+     "duracao_s": 0.020237100077793002,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 54,
+     "envio": "2026-12-05T18:17:26.113563+00:00",
+     "duracao_s": 0.022937099914997816,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 55,
+     "envio": "2026-12-05T18:17:27.113889+00:00",
+     "duracao_s": 0.024878600146621466,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 56,
+     "envio": "2026-12-05T18:17:28.113751+00:00",
+     "duracao_s": 0.018997600069269538,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 57,
+     "envio": "2026-12-05T18:17:29.113959+00:00",
+     "duracao_s": 0.0235814000479877,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 58,
+     "envio": "2026-12-05T18:17:30.114358+00:00",
+     "duracao_s": 0.021941499784588814,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 59,
+     "envio": "2026-12-05T18:17:31.114628+00:00",
+     "duracao_s": 0.018503100145608187,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 60,
+     "envio": "2026-12-05T18:17:32.114435+00:00",
+     "duracao_s": 0.02094799978658557,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 61,
+     "envio": "2026-12-05T18:17:33.114200+00:00",
+     "duracao_s": 0.02144340006634593,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 62,
+     "envio": "2026-12-05T18:17:34.114855+00:00",
+     "duracao_s": 0.02665839996188879,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 63,
+     "envio": "2026-12-05T18:17:35.114863+00:00",
+     "duracao_s": 0.029060699976980686,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 64,
+     "envio": "2026-12-05T18:17:36.116834+00:00",
+     "duracao_s": 0.02251879987306893,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 65,
+     "envio": "2026-12-05T18:17:37.105266+00:00",
+     "duracao_s": 0.019534100079908967,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 66,
+     "envio": "2026-12-05T18:17:38.115947+00:00",
+     "duracao_s": 0.023373299976810813,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 67,
+     "envio": "2026-12-05T18:17:39.111370+00:00",
+     "duracao_s": 0.027639299863949418,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 68,
+     "envio": "2026-12-05T18:17:40.117602+00:00",
+     "duracao_s": 0.021680800011381507,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 69,
+     "envio": "2026-12-05T18:17:41.104514+00:00",
+     "duracao_s": 0.020744199864566326,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 70,
+     "envio": "2026-12-05T18:17:42.105516+00:00",
+     "duracao_s": 0.018411700148135424,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 71,
+     "envio": "2026-12-05T18:17:43.108590+00:00",
+     "duracao_s": 0.017926899949088693,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 72,
+     "envio": "2026-12-05T18:17:44.114128+00:00",
+     "duracao_s": 0.02438160008750856,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 73,
+     "envio": "2026-12-05T18:17:45.106205+00:00",
+     "duracao_s": 0.018120599910616875,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 74,
+     "envio": "2026-12-05T18:17:46.105861+00:00",
+     "duracao_s": 0.021504100179299712,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 75,
+     "envio": "2026-12-05T18:17:47.108545+00:00",
+     "duracao_s": 0.02857409999705851,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 76,
+     "envio": "2026-12-05T18:17:48.119239+00:00",
+     "duracao_s": 0.020413400139659643,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 77,
+     "envio": "2026-12-05T18:17:49.102938+00:00",
+     "duracao_s": 0.02528479997999966,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 78,
+     "envio": "2026-12-05T18:17:50.103590+00:00",
+     "duracao_s": 0.022722400026395917,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 79,
+     "envio": "2026-12-05T18:17:51.104859+00:00",
+     "duracao_s": 0.022570200031623244,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 80,
+     "envio": "2026-12-05T18:17:52.110875+00:00",
+     "duracao_s": 0.01730189984664321,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 81,
+     "envio": "2026-12-05T18:17:53.116954+00:00",
+     "duracao_s": 0.02659639995545149,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 82,
+     "envio": "2026-12-05T18:17:54.106299+00:00",
+     "duracao_s": 0.025344200199469924,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 83,
+     "envio": "2026-12-05T18:17:55.108566+00:00",
+     "duracao_s": 0.021831899881362915,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 84,
+     "envio": "2026-12-05T18:17:56.116716+00:00",
+     "duracao_s": 0.024642799980938435,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 85,
+     "envio": "2026-12-05T18:17:57.114923+00:00",
+     "duracao_s": 0.047701100120320916,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 86,
+     "envio": "2026-12-05T18:17:58.117322+00:00",
+     "duracao_s": 0.02056169998832047,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 87,
+     "envio": "2026-12-05T18:17:59.102437+00:00",
+     "duracao_s": 0.02870899997651577,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 88,
+     "envio": "2026-12-05T18:18:00.117049+00:00",
+     "duracao_s": 0.01899420004338026,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 89,
+     "envio": "2026-12-05T18:18:01.106112+00:00",
+     "duracao_s": 0.02471500006504357,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 90,
+     "envio": "2026-12-05T18:18:02.104510+00:00",
+     "duracao_s": 0.021736500086262822,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 91,
+     "envio": "2026-12-05T18:18:03.103607+00:00",
+     "duracao_s": 0.02227719989605248,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 92,
+     "envio": "2026-12-05T18:18:04.103481+00:00",
+     "duracao_s": 0.02196520008146763,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 93,
+     "envio": "2026-12-05T18:18:05.104653+00:00",
+     "duracao_s": 0.02416599984280765,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 94,
+     "envio": "2026-12-05T18:18:06.104899+00:00",
+     "duracao_s": 0.022148999851197004,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 95,
+     "envio": "2026-12-05T18:18:07.117666+00:00",
+     "duracao_s": 0.04590300004929304,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 96,
+     "envio": "2026-12-05T18:18:08.117088+00:00",
+     "duracao_s": 0.023236999986693263,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 97,
+     "envio": "2026-12-05T18:18:09.119045+00:00",
+     "duracao_s": 0.02276439988054335,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 98,
+     "envio": "2026-12-05T18:18:10.116609+00:00",
+     "duracao_s": 0.0522237999830395,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 99,
+     "envio": "2026-12-05T18:18:11.117387+00:00",
+     "duracao_s": 0.017306199995800853,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 100,
+     "envio": "2026-12-05T18:18:12.107440+00:00",
+     "duracao_s": 0.018367900047451258,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 101,
+     "envio": "2026-12-05T18:18:13.103829+00:00",
+     "duracao_s": 0.020289799897000194,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 102,
+     "envio": "2026-12-05T18:18:14.107761+00:00",
+     "duracao_s": 0.02269520005211234,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 103,
+     "envio": "2026-12-05T18:18:15.114121+00:00",
+     "duracao_s": 0.03336300002411008,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 104,
+     "envio": "2026-12-05T18:18:16.103407+00:00",
+     "duracao_s": 0.02410190016962588,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 105,
+     "envio": "2026-12-05T18:18:17.105780+00:00",
+     "duracao_s": 0.018857700051739812,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 106,
+     "envio": "2026-12-05T18:18:18.105435+00:00",
+     "duracao_s": 0.035618900088593364,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 107,
+     "envio": "2026-12-05T18:18:19.105474+00:00",
+     "duracao_s": 0.03231760021299124,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 108,
+     "envio": "2026-12-05T18:18:20.107630+00:00",
+     "duracao_s": 0.022633699933066964,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 109,
+     "envio": "2026-12-05T18:18:21.103010+00:00",
+     "duracao_s": 0.020289199892431498,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 110,
+     "envio": "2026-12-05T18:18:22.105010+00:00",
+     "duracao_s": 0.02190829999744892,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 111,
+     "envio": "2026-12-05T18:18:23.105276+00:00",
+     "duracao_s": 0.0182368999812752,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 112,
+     "envio": "2026-12-05T18:18:24.105313+00:00",
+     "duracao_s": 0.02440810017287731,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 113,
+     "envio": "2026-12-05T18:18:25.114319+00:00",
+     "duracao_s": 0.02150979987345636,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 114,
+     "envio": "2026-12-05T18:18:26.114580+00:00",
+     "duracao_s": 0.044494499918073416,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 115,
+     "envio": "2026-12-05T18:18:27.102794+00:00",
+     "duracao_s": 0.022412299877032638,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 116,
+     "envio": "2026-12-05T18:18:28.104592+00:00",
+     "duracao_s": 0.02061919984407723,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 117,
+     "envio": "2026-12-05T18:18:29.119008+00:00",
+     "duracao_s": 0.02746409992687404,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 118,
+     "envio": "2026-12-05T18:18:30.105053+00:00",
+     "duracao_s": 0.02663019997999072,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    },
+    {
+     "k": 119,
+     "envio": "2026-12-05T18:18:31.107200+00:00",
+     "duracao_s": 0.01964129996486008,
+     "status": 200,
+     "aceitos": 10,
+     "recusados": 0
+    }
+   ]
+  },
+  {
+   "taxa": 50,
+   "respostas": [
+    {
+     "k": 0,
+     "envio": "2026-12-05T18:19:31.631433+00:00",
+     "duracao_s": 0.11871520010754466,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 1,
+     "envio": "2026-12-05T18:19:32.632586+00:00",
+     "duracao_s": 0.10486189997754991,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 2,
+     "envio": "2026-12-05T18:19:33.633892+00:00",
+     "duracao_s": 0.09332649991847575,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 3,
+     "envio": "2026-12-05T18:19:34.619453+00:00",
+     "duracao_s": 0.07660860009491444,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 4,
+     "envio": "2026-12-05T18:19:35.620459+00:00",
+     "duracao_s": 0.09012300008907914,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 5,
+     "envio": "2026-12-05T18:19:36.621832+00:00",
+     "duracao_s": 0.10869390005245805,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 6,
+     "envio": "2026-12-05T18:19:37.623303+00:00",
+     "duracao_s": 0.08735070005059242,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 7,
+     "envio": "2026-12-05T18:19:38.624900+00:00",
+     "duracao_s": 0.08887280011549592,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 8,
+     "envio": "2026-12-05T18:19:39.626136+00:00",
+     "duracao_s": 0.09114479995332658,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 9,
+     "envio": "2026-12-05T18:19:40.620256+00:00",
+     "duracao_s": 0.08896580012515187,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 10,
+     "envio": "2026-12-05T18:19:41.620498+00:00",
+     "duracao_s": 0.09789750003255904,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 11,
+     "envio": "2026-12-05T18:19:42.621964+00:00",
+     "duracao_s": 0.07580450014211237,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 12,
+     "envio": "2026-12-05T18:19:43.622007+00:00",
+     "duracao_s": 0.09129300015047193,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 13,
+     "envio": "2026-12-05T18:19:44.622880+00:00",
+     "duracao_s": 0.0802012998610735,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 14,
+     "envio": "2026-12-05T18:19:45.624011+00:00",
+     "duracao_s": 0.08918750006705523,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 15,
+     "envio": "2026-12-05T18:19:46.624762+00:00",
+     "duracao_s": 0.09110129997134209,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 16,
+     "envio": "2026-12-05T18:19:47.624916+00:00",
+     "duracao_s": 0.07920800009742379,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 17,
+     "envio": "2026-12-05T18:19:48.626128+00:00",
+     "duracao_s": 0.07964050001464784,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 18,
+     "envio": "2026-12-05T18:19:49.626850+00:00",
+     "duracao_s": 0.08732850011438131,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 19,
+     "envio": "2026-12-05T18:19:50.627234+00:00",
+     "duracao_s": 0.1009630998596549,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 20,
+     "envio": "2026-12-05T18:19:51.627424+00:00",
+     "duracao_s": 0.10369730019010603,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 21,
+     "envio": "2026-12-05T18:19:52.628468+00:00",
+     "duracao_s": 0.16687080007977784,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 22,
+     "envio": "2026-12-05T18:19:53.628782+00:00",
+     "duracao_s": 0.09051290014758706,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 23,
+     "envio": "2026-12-05T18:19:54.629079+00:00",
+     "duracao_s": 0.08414130005985498,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 24,
+     "envio": "2026-12-05T18:19:55.629503+00:00",
+     "duracao_s": 0.09016679995693266,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 25,
+     "envio": "2026-12-05T18:19:56.629705+00:00",
+     "duracao_s": 0.08585149981081486,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 26,
+     "envio": "2026-12-05T18:19:57.630186+00:00",
+     "duracao_s": 0.09327100007794797,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 27,
+     "envio": "2026-12-05T18:19:58.630752+00:00",
+     "duracao_s": 0.08849440002813935,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 28,
+     "envio": "2026-12-05T18:19:59.631748+00:00",
+     "duracao_s": 0.09292299998924136,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 29,
+     "envio": "2026-12-05T18:20:00.632104+00:00",
+     "duracao_s": 0.08981269993819296,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 30,
+     "envio": "2026-12-05T18:20:01.632189+00:00",
+     "duracao_s": 0.10808489983901381,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 31,
+     "envio": "2026-12-05T18:20:02.632873+00:00",
+     "duracao_s": 0.07609060010872781,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 32,
+     "envio": "2026-12-05T18:20:03.633303+00:00",
+     "duracao_s": 0.08789109997451305,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 33,
+     "envio": "2026-12-05T18:20:04.633767+00:00",
+     "duracao_s": 0.0862436001189053,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 34,
+     "envio": "2026-12-05T18:20:05.633890+00:00",
+     "duracao_s": 0.09152780007570982,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 35,
+     "envio": "2026-12-05T18:20:06.634601+00:00",
+     "duracao_s": 0.0990906001534313,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 36,
+     "envio": "2026-12-05T18:20:07.634377+00:00",
+     "duracao_s": 0.09943139995448291,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 37,
+     "envio": "2026-12-05T18:20:08.634961+00:00",
+     "duracao_s": 0.09584229998290539,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 38,
+     "envio": "2026-12-05T18:20:09.618888+00:00",
+     "duracao_s": 0.09140069992281497,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 39,
+     "envio": "2026-12-05T18:20:10.620125+00:00",
+     "duracao_s": 0.09142780001275241,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 40,
+     "envio": "2026-12-05T18:20:11.620674+00:00",
+     "duracao_s": 0.0929996999911964,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 41,
+     "envio": "2026-12-05T18:20:12.620982+00:00",
+     "duracao_s": 0.07727689994499087,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 42,
+     "envio": "2026-12-05T18:20:13.621031+00:00",
+     "duracao_s": 0.07896259985864162,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 43,
+     "envio": "2026-12-05T18:20:14.621283+00:00",
+     "duracao_s": 0.07499529980123043,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 44,
+     "envio": "2026-12-05T18:20:15.622142+00:00",
+     "duracao_s": 0.08816249994561076,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 45,
+     "envio": "2026-12-05T18:20:16.621927+00:00",
+     "duracao_s": 0.08772800001315773,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 46,
+     "envio": "2026-12-05T18:20:17.622823+00:00",
+     "duracao_s": 0.0890907000284642,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 47,
+     "envio": "2026-12-05T18:20:18.622578+00:00",
+     "duracao_s": 0.08632889995351434,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 48,
+     "envio": "2026-12-05T18:20:19.623170+00:00",
+     "duracao_s": 0.0893238999415189,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 49,
+     "envio": "2026-12-05T18:20:20.623613+00:00",
+     "duracao_s": 0.09061700012534857,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 50,
+     "envio": "2026-12-05T18:20:21.624531+00:00",
+     "duracao_s": 0.08959869993850589,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 51,
+     "envio": "2026-12-05T18:20:22.624162+00:00",
+     "duracao_s": 0.07503409986384213,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 52,
+     "envio": "2026-12-05T18:20:23.624734+00:00",
+     "duracao_s": 0.08895749994553626,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 53,
+     "envio": "2026-12-05T18:20:24.625259+00:00",
+     "duracao_s": 0.08235400007106364,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 54,
+     "envio": "2026-12-05T18:20:25.625410+00:00",
+     "duracao_s": 0.0899227000772953,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 55,
+     "envio": "2026-12-05T18:20:26.625837+00:00",
+     "duracao_s": 0.08385260007344186,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 56,
+     "envio": "2026-12-05T18:20:27.626122+00:00",
+     "duracao_s": 0.0960616001393646,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 57,
+     "envio": "2026-12-05T18:20:28.626820+00:00",
+     "duracao_s": 0.09476069989614189,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 58,
+     "envio": "2026-12-05T18:20:29.627077+00:00",
+     "duracao_s": 0.08571340003982186,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 59,
+     "envio": "2026-12-05T18:20:30.627187+00:00",
+     "duracao_s": 0.09129530005156994,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 60,
+     "envio": "2026-12-05T18:20:31.627374+00:00",
+     "duracao_s": 0.09556289995089173,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 61,
+     "envio": "2026-12-05T18:20:32.627608+00:00",
+     "duracao_s": 0.07942729978822172,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 62,
+     "envio": "2026-12-05T18:20:33.628218+00:00",
+     "duracao_s": 0.09647200000472367,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 63,
+     "envio": "2026-12-05T18:20:34.628803+00:00",
+     "duracao_s": 0.08417550008744001,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 64,
+     "envio": "2026-12-05T18:20:35.625741+00:00",
+     "duracao_s": 0.08847089996561408,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 65,
+     "envio": "2026-12-05T18:20:36.629258+00:00",
+     "duracao_s": 0.08928070007823408,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 66,
+     "envio": "2026-12-05T18:20:37.633908+00:00",
+     "duracao_s": 0.08662110008299351,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 67,
+     "envio": "2026-12-05T18:20:38.634249+00:00",
+     "duracao_s": 0.09664040012285113,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 68,
+     "envio": "2026-12-05T18:20:39.633246+00:00",
+     "duracao_s": 0.09035919979214668,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 69,
+     "envio": "2026-12-05T18:20:40.622077+00:00",
+     "duracao_s": 0.08420680020935833,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 70,
+     "envio": "2026-12-05T18:20:41.633657+00:00",
+     "duracao_s": 0.09445219999179244,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 71,
+     "envio": "2026-12-05T18:20:42.620794+00:00",
+     "duracao_s": 0.09534270013682544,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 72,
+     "envio": "2026-12-05T18:20:43.623769+00:00",
+     "duracao_s": 0.0861426000483334,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 73,
+     "envio": "2026-12-05T18:20:44.631605+00:00",
+     "duracao_s": 0.07490360015071929,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 74,
+     "envio": "2026-12-05T18:20:45.625441+00:00",
+     "duracao_s": 0.08773000002838671,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 75,
+     "envio": "2026-12-05T18:20:46.620848+00:00",
+     "duracao_s": 0.0824072000104934,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 76,
+     "envio": "2026-12-05T18:20:47.620443+00:00",
+     "duracao_s": 0.09423350007273257,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 77,
+     "envio": "2026-12-05T18:20:48.625557+00:00",
+     "duracao_s": 0.08726369985379279,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 78,
+     "envio": "2026-12-05T18:20:49.620338+00:00",
+     "duracao_s": 0.08906119992025197,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 79,
+     "envio": "2026-12-05T18:20:50.622782+00:00",
+     "duracao_s": 0.09008989995345473,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 80,
+     "envio": "2026-12-05T18:20:51.626791+00:00",
+     "duracao_s": 0.08841160009615123,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 81,
+     "envio": "2026-12-05T18:20:52.628183+00:00",
+     "duracao_s": 0.07572299987077713,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 82,
+     "envio": "2026-12-05T18:20:53.621004+00:00",
+     "duracao_s": 0.08824010007083416,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 83,
+     "envio": "2026-12-05T18:20:54.620337+00:00",
+     "duracao_s": 0.08365340018644929,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 84,
+     "envio": "2026-12-05T18:20:55.622705+00:00",
+     "duracao_s": 0.08141899993643165,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 85,
+     "envio": "2026-12-05T18:20:56.624560+00:00",
+     "duracao_s": 0.092434799997136,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 86,
+     "envio": "2026-12-05T18:20:57.625947+00:00",
+     "duracao_s": 0.09102259995415807,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 87,
+     "envio": "2026-12-05T18:20:58.619529+00:00",
+     "duracao_s": 0.08572610002011061,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 88,
+     "envio": "2026-12-05T18:20:59.626546+00:00",
+     "duracao_s": 0.09145490010268986,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 89,
+     "envio": "2026-12-05T18:21:00.622817+00:00",
+     "duracao_s": 0.09145750012248755,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 90,
+     "envio": "2026-12-05T18:21:01.630154+00:00",
+     "duracao_s": 0.0922056999988854,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 91,
+     "envio": "2026-12-05T18:21:02.626349+00:00",
+     "duracao_s": 0.07413320010527968,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 92,
+     "envio": "2026-12-05T18:21:03.631550+00:00",
+     "duracao_s": 0.07897699996829033,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 93,
+     "envio": "2026-12-05T18:21:04.628377+00:00",
+     "duracao_s": 0.08642629999667406,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 94,
+     "envio": "2026-12-05T18:21:05.631691+00:00",
+     "duracao_s": 0.08609190001152456,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 95,
+     "envio": "2026-12-05T18:21:06.631968+00:00",
+     "duracao_s": 0.08693620003759861,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 96,
+     "envio": "2026-12-05T18:21:07.628135+00:00",
+     "duracao_s": 0.0926216000225395,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 97,
+     "envio": "2026-12-05T18:21:08.626656+00:00",
+     "duracao_s": 0.09239290002733469,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 98,
+     "envio": "2026-12-05T18:21:09.631786+00:00",
+     "duracao_s": 0.09656890016049147,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 99,
+     "envio": "2026-12-05T18:21:10.625512+00:00",
+     "duracao_s": 0.07876900001429021,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 100,
+     "envio": "2026-12-05T18:21:11.625631+00:00",
+     "duracao_s": 0.08648629998788238,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 101,
+     "envio": "2026-12-05T18:21:12.622090+00:00",
+     "duracao_s": 0.12421579984948039,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 102,
+     "envio": "2026-12-05T18:21:13.633134+00:00",
+     "duracao_s": 0.08866530004888773,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 103,
+     "envio": "2026-12-05T18:21:14.634509+00:00",
+     "duracao_s": 0.08679500012658536,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 104,
+     "envio": "2026-12-05T18:21:15.620146+00:00",
+     "duracao_s": 0.0835126000456512,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 105,
+     "envio": "2026-12-05T18:21:16.621126+00:00",
+     "duracao_s": 0.08255659998394549,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 106,
+     "envio": "2026-12-05T18:21:17.622823+00:00",
+     "duracao_s": 0.08299340005032718,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 107,
+     "envio": "2026-12-05T18:21:18.634389+00:00",
+     "duracao_s": 0.09539030003361404,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 108,
+     "envio": "2026-12-05T18:21:19.633228+00:00",
+     "duracao_s": 0.08366150013171136,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 109,
+     "envio": "2026-12-05T18:21:20.632308+00:00",
+     "duracao_s": 0.0896513001061976,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 110,
+     "envio": "2026-12-05T18:21:21.635229+00:00",
+     "duracao_s": 0.09082909999415278,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 111,
+     "envio": "2026-12-05T18:21:22.631338+00:00",
+     "duracao_s": 0.09244629996828735,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 112,
+     "envio": "2026-12-05T18:21:23.635539+00:00",
+     "duracao_s": 0.10014880006201565,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 113,
+     "envio": "2026-12-05T18:21:24.621360+00:00",
+     "duracao_s": 0.07715189992450178,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 114,
+     "envio": "2026-12-05T18:21:25.620527+00:00",
+     "duracao_s": 0.08507149992510676,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 115,
+     "envio": "2026-12-05T18:21:26.622090+00:00",
+     "duracao_s": 0.08026179997250438,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 116,
+     "envio": "2026-12-05T18:21:27.620471+00:00",
+     "duracao_s": 0.08352109999395907,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 117,
+     "envio": "2026-12-05T18:21:28.630880+00:00",
+     "duracao_s": 0.08774790004827082,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 118,
+     "envio": "2026-12-05T18:21:29.622431+00:00",
+     "duracao_s": 0.08534360001794994,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    },
+    {
+     "k": 119,
+     "envio": "2026-12-05T18:21:30.632809+00:00",
+     "duracao_s": 0.07724489993415773,
+     "status": 200,
+     "aceitos": 50,
+     "recusados": 0
+    }
+   ]
+  },
+  {
+   "taxa": 170,
+   "respostas": [
+    {
+     "k": 0,
+     "envio": "2026-12-05T18:22:31.211473+00:00",
+     "duracao_s": 0.308691400103271,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 1,
+     "envio": "2026-12-05T18:22:32.211837+00:00",
+     "duracao_s": 0.31771639990620315,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 2,
+     "envio": "2026-12-05T18:22:33.211723+00:00",
+     "duracao_s": 0.2699521998874843,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 3,
+     "envio": "2026-12-05T18:22:34.197427+00:00",
+     "duracao_s": 0.26012220000848174,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 4,
+     "envio": "2026-12-05T18:22:35.198097+00:00",
+     "duracao_s": 0.2803686000406742,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 5,
+     "envio": "2026-12-05T18:22:36.197872+00:00",
+     "duracao_s": 0.26447169994935393,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 6,
+     "envio": "2026-12-05T18:22:37.198053+00:00",
+     "duracao_s": 0.2735061999410391,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 7,
+     "envio": "2026-12-05T18:22:38.198385+00:00",
+     "duracao_s": 0.27129819989204407,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 8,
+     "envio": "2026-12-05T18:22:39.198757+00:00",
+     "duracao_s": 0.2713354001753032,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 9,
+     "envio": "2026-12-05T18:22:40.199172+00:00",
+     "duracao_s": 0.3277406000997871,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 10,
+     "envio": "2026-12-05T18:22:41.200190+00:00",
+     "duracao_s": 0.2787611000239849,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 11,
+     "envio": "2026-12-05T18:22:42.200489+00:00",
+     "duracao_s": 0.2797087000217289,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 12,
+     "envio": "2026-12-05T18:22:43.200928+00:00",
+     "duracao_s": 0.2712425000499934,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 13,
+     "envio": "2026-12-05T18:22:44.200698+00:00",
+     "duracao_s": 0.3092382000759244,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 14,
+     "envio": "2026-12-05T18:22:45.201176+00:00",
+     "duracao_s": 0.27837760001420975,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 15,
+     "envio": "2026-12-05T18:22:46.201575+00:00",
+     "duracao_s": 0.2756960999686271,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 16,
+     "envio": "2026-12-05T18:22:47.201705+00:00",
+     "duracao_s": 0.27164980000816286,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 17,
+     "envio": "2026-12-05T18:22:48.201977+00:00",
+     "duracao_s": 0.25332730007357895,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 18,
+     "envio": "2026-12-05T18:22:49.202877+00:00",
+     "duracao_s": 0.27842739992775023,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 19,
+     "envio": "2026-12-05T18:22:50.203203+00:00",
+     "duracao_s": 0.2812414998188615,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 20,
+     "envio": "2026-12-05T18:22:51.203812+00:00",
+     "duracao_s": 0.2814866001717746,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 21,
+     "envio": "2026-12-05T18:22:52.203663+00:00",
+     "duracao_s": 0.3186667999252677,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 22,
+     "envio": "2026-12-05T18:22:53.204295+00:00",
+     "duracao_s": 0.27657760004512966,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 23,
+     "envio": "2026-12-05T18:22:54.204807+00:00",
+     "duracao_s": 0.3124561000149697,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 24,
+     "envio": "2026-12-05T18:22:55.204496+00:00",
+     "duracao_s": 0.261189800221473,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 25,
+     "envio": "2026-12-05T18:22:56.205680+00:00",
+     "duracao_s": 0.270655500004068,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 26,
+     "envio": "2026-12-05T18:22:57.205333+00:00",
+     "duracao_s": 0.2568248000461608,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 27,
+     "envio": "2026-12-05T18:22:58.205619+00:00",
+     "duracao_s": 0.269057699944824,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 28,
+     "envio": "2026-12-05T18:22:59.206555+00:00",
+     "duracao_s": 0.2576635000295937,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 29,
+     "envio": "2026-12-05T18:23:00.207237+00:00",
+     "duracao_s": 0.4137212000787258,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 30,
+     "envio": "2026-12-05T18:23:01.207747+00:00",
+     "duracao_s": 0.2608224998693913,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 31,
+     "envio": "2026-12-05T18:23:02.207332+00:00",
+     "duracao_s": 0.2596229000482708,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 32,
+     "envio": "2026-12-05T18:23:03.208010+00:00",
+     "duracao_s": 0.2617810999508947,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 33,
+     "envio": "2026-12-05T18:23:04.208272+00:00",
+     "duracao_s": 0.26656850008293986,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 34,
+     "envio": "2026-12-05T18:23:05.209147+00:00",
+     "duracao_s": 0.251066799974069,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 35,
+     "envio": "2026-12-05T18:23:06.209616+00:00",
+     "duracao_s": 0.25821240013465285,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 36,
+     "envio": "2026-12-05T18:23:07.209455+00:00",
+     "duracao_s": 0.2684595000464469,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 37,
+     "envio": "2026-12-05T18:23:08.209796+00:00",
+     "duracao_s": 0.26169479987584054,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 38,
+     "envio": "2026-12-05T18:23:09.210239+00:00",
+     "duracao_s": 0.2731578000821173,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 39,
+     "envio": "2026-12-05T18:23:10.210579+00:00",
+     "duracao_s": 0.2533016998786479,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 40,
+     "envio": "2026-12-05T18:23:11.210735+00:00",
+     "duracao_s": 0.3103834001813084,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 41,
+     "envio": "2026-12-05T18:23:12.211008+00:00",
+     "duracao_s": 0.2756405998952687,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 42,
+     "envio": "2026-12-05T18:23:13.211571+00:00",
+     "duracao_s": 0.26424489985220134,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 43,
+     "envio": "2026-12-05T18:23:14.212039+00:00",
+     "duracao_s": 0.3141854000277817,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 44,
+     "envio": "2026-12-05T18:23:15.212883+00:00",
+     "duracao_s": 0.26545069995336235,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 45,
+     "envio": "2026-12-05T18:23:16.198301+00:00",
+     "duracao_s": 0.3106959001161158,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 46,
+     "envio": "2026-12-05T18:23:17.198137+00:00",
+     "duracao_s": 0.27963100001215935,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 47,
+     "envio": "2026-12-05T18:23:18.198744+00:00",
+     "duracao_s": 0.27758380002342165,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 48,
+     "envio": "2026-12-05T18:23:19.199381+00:00",
+     "duracao_s": 0.28369960002601147,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 49,
+     "envio": "2026-12-05T18:23:20.199498+00:00",
+     "duracao_s": 0.2698025000281632,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 50,
+     "envio": "2026-12-05T18:23:21.199666+00:00",
+     "duracao_s": 0.2740996000356972,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 51,
+     "envio": "2026-12-05T18:23:22.200444+00:00",
+     "duracao_s": 0.26829299982637167,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 52,
+     "envio": "2026-12-05T18:23:23.200253+00:00",
+     "duracao_s": 0.2814823999069631,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 53,
+     "envio": "2026-12-05T18:23:24.200795+00:00",
+     "duracao_s": 0.2659838998224586,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 54,
+     "envio": "2026-12-05T18:23:25.200720+00:00",
+     "duracao_s": 0.2761939999181777,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 55,
+     "envio": "2026-12-05T18:23:26.201297+00:00",
+     "duracao_s": 0.26749180001206696,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 56,
+     "envio": "2026-12-05T18:23:27.201109+00:00",
+     "duracao_s": 0.2582218002062291,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 57,
+     "envio": "2026-12-05T18:23:28.201366+00:00",
+     "duracao_s": 0.27560489997267723,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 58,
+     "envio": "2026-12-05T18:23:29.202123+00:00",
+     "duracao_s": 0.27315120003186166,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 59,
+     "envio": "2026-12-05T18:23:30.201934+00:00",
+     "duracao_s": 0.2757770998869091,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 60,
+     "envio": "2026-12-05T18:23:31.202031+00:00",
+     "duracao_s": 0.25987449986860156,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 61,
+     "envio": "2026-12-05T18:23:32.202696+00:00",
+     "duracao_s": 0.2730127000249922,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 62,
+     "envio": "2026-12-05T18:23:33.202251+00:00",
+     "duracao_s": 0.29617260000668466,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 63,
+     "envio": "2026-12-05T18:23:34.202676+00:00",
+     "duracao_s": 0.27013439987786114,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 64,
+     "envio": "2026-12-05T18:23:35.208434+00:00",
+     "duracao_s": 0.27224209997802973,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 65,
+     "envio": "2026-12-05T18:23:36.202896+00:00",
+     "duracao_s": 0.28823460009880364,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 66,
+     "envio": "2026-12-05T18:23:37.201400+00:00",
+     "duracao_s": 0.2784671001136303,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 67,
+     "envio": "2026-12-05T18:23:38.208898+00:00",
+     "duracao_s": 0.27875429997220635,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 68,
+     "envio": "2026-12-05T18:23:39.198813+00:00",
+     "duracao_s": 0.27031849999912083,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 69,
+     "envio": "2026-12-05T18:23:40.197976+00:00",
+     "duracao_s": 0.2985658999532461,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 70,
+     "envio": "2026-12-05T18:23:41.206261+00:00",
+     "duracao_s": 0.29169569979421794,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 71,
+     "envio": "2026-12-05T18:23:42.205030+00:00",
+     "duracao_s": 0.2716108001768589,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 72,
+     "envio": "2026-12-05T18:23:43.204848+00:00",
+     "duracao_s": 0.2765112998895347,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 73,
+     "envio": "2026-12-05T18:23:44.199717+00:00",
+     "duracao_s": 0.2660319001879543,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 74,
+     "envio": "2026-12-05T18:23:45.198836+00:00",
+     "duracao_s": 0.29273159988224506,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 75,
+     "envio": "2026-12-05T18:23:46.200540+00:00",
+     "duracao_s": 0.2779941000044346,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 76,
+     "envio": "2026-12-05T18:23:47.207050+00:00",
+     "duracao_s": 0.27654189988970757,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 77,
+     "envio": "2026-12-05T18:23:48.198445+00:00",
+     "duracao_s": 0.25995169999077916,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 78,
+     "envio": "2026-12-05T18:23:49.199495+00:00",
+     "duracao_s": 0.27581959986127913,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 79,
+     "envio": "2026-12-05T18:23:50.212253+00:00",
+     "duracao_s": 0.2762523000128567,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 80,
+     "envio": "2026-12-05T18:23:51.208759+00:00",
+     "duracao_s": 0.27299119997769594,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 81,
+     "envio": "2026-12-05T18:23:52.206399+00:00",
+     "duracao_s": 0.3154202001169324,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 82,
+     "envio": "2026-12-05T18:23:53.200884+00:00",
+     "duracao_s": 0.27002379996702075,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 83,
+     "envio": "2026-12-05T18:23:54.204221+00:00",
+     "duracao_s": 0.2842188999056816,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 84,
+     "envio": "2026-12-05T18:23:55.205393+00:00",
+     "duracao_s": 0.2737003001384437,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 85,
+     "envio": "2026-12-05T18:23:56.210923+00:00",
+     "duracao_s": 0.27544310013763607,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 86,
+     "envio": "2026-12-05T18:23:57.201350+00:00",
+     "duracao_s": 0.30298010003753006,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 87,
+     "envio": "2026-12-05T18:23:58.204935+00:00",
+     "duracao_s": 0.2710662998724729,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 88,
+     "envio": "2026-12-05T18:23:59.200278+00:00",
+     "duracao_s": 0.26471200003288686,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 89,
+     "envio": "2026-12-05T18:24:00.211134+00:00",
+     "duracao_s": 0.2820098998490721,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 90,
+     "envio": "2026-12-05T18:24:01.196888+00:00",
+     "duracao_s": 0.2766118000727147,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 91,
+     "envio": "2026-12-05T18:24:02.209261+00:00",
+     "duracao_s": 0.2926305001601577,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 92,
+     "envio": "2026-12-05T18:24:03.199578+00:00",
+     "duracao_s": 0.258246700046584,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 93,
+     "envio": "2026-12-05T18:24:04.199942+00:00",
+     "duracao_s": 0.26480799983255565,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 94,
+     "envio": "2026-12-05T18:24:05.203647+00:00",
+     "duracao_s": 0.27377950004301965,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 95,
+     "envio": "2026-12-05T18:24:06.202715+00:00",
+     "duracao_s": 0.2666562001686543,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 96,
+     "envio": "2026-12-05T18:24:07.205192+00:00",
+     "duracao_s": 0.262137999990955,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 97,
+     "envio": "2026-12-05T18:24:08.209522+00:00",
+     "duracao_s": 0.30973559990525246,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 98,
+     "envio": "2026-12-05T18:24:09.211348+00:00",
+     "duracao_s": 0.2683172000106424,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 99,
+     "envio": "2026-12-05T18:24:10.202974+00:00",
+     "duracao_s": 0.2724331999197602,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 100,
+     "envio": "2026-12-05T18:24:11.213356+00:00",
+     "duracao_s": 0.25145299988798797,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 101,
+     "envio": "2026-12-05T18:24:12.206790+00:00",
+     "duracao_s": 0.2577458000741899,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 102,
+     "envio": "2026-12-05T18:24:13.203716+00:00",
+     "duracao_s": 0.26238609990105033,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 103,
+     "envio": "2026-12-05T18:24:14.198589+00:00",
+     "duracao_s": 0.26949640014208853,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 104,
+     "envio": "2026-12-05T18:24:15.209357+00:00",
+     "duracao_s": 0.2570450999774039,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 105,
+     "envio": "2026-12-05T18:24:16.206421+00:00",
+     "duracao_s": 0.28259250009432435,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 106,
+     "envio": "2026-12-05T18:24:17.210584+00:00",
+     "duracao_s": 0.2698862999677658,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 107,
+     "envio": "2026-12-05T18:24:18.199166+00:00",
+     "duracao_s": 0.2684920998290181,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 108,
+     "envio": "2026-12-05T18:24:19.198284+00:00",
+     "duracao_s": 0.2872005000244826,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 109,
+     "envio": "2026-12-05T18:24:20.213487+00:00",
+     "duracao_s": 0.28251519985497,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 110,
+     "envio": "2026-12-05T18:24:21.212650+00:00",
+     "duracao_s": 0.2750974998343736,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 111,
+     "envio": "2026-12-05T18:24:22.211102+00:00",
+     "duracao_s": 0.2719616999384016,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 112,
+     "envio": "2026-12-05T18:24:23.202818+00:00",
+     "duracao_s": 0.2673794000875205,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 113,
+     "envio": "2026-12-05T18:24:24.204664+00:00",
+     "duracao_s": 0.2960836999118328,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 114,
+     "envio": "2026-12-05T18:24:25.208303+00:00",
+     "duracao_s": 0.25589040014892817,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 115,
+     "envio": "2026-12-05T18:24:26.203723+00:00",
+     "duracao_s": 0.2763722001109272,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 116,
+     "envio": "2026-12-05T18:24:27.201775+00:00",
+     "duracao_s": 0.2560728001408279,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 117,
+     "envio": "2026-12-05T18:24:28.201381+00:00",
+     "duracao_s": 0.42712180013768375,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 118,
+     "envio": "2026-12-05T18:24:29.212264+00:00",
+     "duracao_s": 0.295497499871999,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    },
+    {
+     "k": 119,
+     "envio": "2026-12-05T18:24:30.203601+00:00",
+     "duracao_s": 0.27153339982032776,
+     "status": 200,
+     "aceitos": 170,
+     "recusados": 0
+    }
+   ]
+  },
+  {
+   "taxa": 500,
+   "respostas": [
+    {
+     "k": 0,
+     "envio": "2026-12-05T18:25:30.977865+00:00",
+     "duracao_s": 0.7687510999385267,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 1,
+     "envio": "2026-12-05T18:25:31.965935+00:00",
+     "duracao_s": 0.7263607999775559,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 2,
+     "envio": "2026-12-05T18:25:32.966355+00:00",
+     "duracao_s": 0.7693373998627067,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 3,
+     "envio": "2026-12-05T18:25:33.966568+00:00",
+     "duracao_s": 0.7557156002148986,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 4,
+     "envio": "2026-12-05T18:25:34.967217+00:00",
+     "duracao_s": 0.7238926000427455,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 5,
+     "envio": "2026-12-05T18:25:35.968074+00:00",
+     "duracao_s": 0.7685980999376625,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 6,
+     "envio": "2026-12-05T18:25:36.968713+00:00",
+     "duracao_s": 0.7221013000234962,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 7,
+     "envio": "2026-12-05T18:25:37.968811+00:00",
+     "duracao_s": 0.7942075999453664,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 8,
+     "envio": "2026-12-05T18:25:38.969193+00:00",
+     "duracao_s": 0.7557404998224229,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 9,
+     "envio": "2026-12-05T18:25:39.969519+00:00",
+     "duracao_s": 0.7566174999810755,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 10,
+     "envio": "2026-12-05T18:25:40.970579+00:00",
+     "duracao_s": 0.863189399940893,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 11,
+     "envio": "2026-12-05T18:25:41.970452+00:00",
+     "duracao_s": 0.855914399959147,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 12,
+     "envio": "2026-12-05T18:25:42.970579+00:00",
+     "duracao_s": 0.7746252999641001,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 13,
+     "envio": "2026-12-05T18:25:43.971131+00:00",
+     "duracao_s": 0.750016399892047,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 14,
+     "envio": "2026-12-05T18:25:44.972269+00:00",
+     "duracao_s": 0.7750120998825878,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 15,
+     "envio": "2026-12-05T18:25:45.972556+00:00",
+     "duracao_s": 0.765307700028643,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 16,
+     "envio": "2026-12-05T18:25:46.973332+00:00",
+     "duracao_s": 0.7249547000974417,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 17,
+     "envio": "2026-12-05T18:25:47.973316+00:00",
+     "duracao_s": 0.7140963000711054,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 18,
+     "envio": "2026-12-05T18:25:48.973823+00:00",
+     "duracao_s": 0.7535437000915408,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 19,
+     "envio": "2026-12-05T18:25:49.973903+00:00",
+     "duracao_s": 0.7660502998623997,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 20,
+     "envio": "2026-12-05T18:25:50.974639+00:00",
+     "duracao_s": 0.7168703000061214,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 21,
+     "envio": "2026-12-05T18:25:51.974759+00:00",
+     "duracao_s": 0.8362388999667019,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 22,
+     "envio": "2026-12-05T18:25:52.974990+00:00",
+     "duracao_s": 0.7464944999665022,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 23,
+     "envio": "2026-12-05T18:25:53.975365+00:00",
+     "duracao_s": 0.7520608999766409,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 24,
+     "envio": "2026-12-05T18:25:54.976185+00:00",
+     "duracao_s": 0.707801999989897,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 25,
+     "envio": "2026-12-05T18:25:55.976303+00:00",
+     "duracao_s": 0.742547000059858,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 26,
+     "envio": "2026-12-05T18:25:56.977388+00:00",
+     "duracao_s": 0.788317299913615,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 27,
+     "envio": "2026-12-05T18:25:57.977043+00:00",
+     "duracao_s": 0.7618817000184208,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 28,
+     "envio": "2026-12-05T18:25:58.978201+00:00",
+     "duracao_s": 0.7796406999696046,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 29,
+     "envio": "2026-12-05T18:25:59.978004+00:00",
+     "duracao_s": 0.8065866001415998,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 30,
+     "envio": "2026-12-05T18:26:00.978829+00:00",
+     "duracao_s": 0.7648104000836611,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 31,
+     "envio": "2026-12-05T18:26:01.978887+00:00",
+     "duracao_s": 0.8174425000324845,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 32,
+     "envio": "2026-12-05T18:26:02.963434+00:00",
+     "duracao_s": 0.7602097999770194,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 33,
+     "envio": "2026-12-05T18:26:03.964206+00:00",
+     "duracao_s": 0.7923593998420984,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 34,
+     "envio": "2026-12-05T18:26:04.963664+00:00",
+     "duracao_s": 0.7628632998093963,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 35,
+     "envio": "2026-12-05T18:26:05.964618+00:00",
+     "duracao_s": 0.7478384000714868,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 36,
+     "envio": "2026-12-05T18:26:06.964844+00:00",
+     "duracao_s": 0.7755631001200527,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 37,
+     "envio": "2026-12-05T18:26:07.965313+00:00",
+     "duracao_s": 0.833563799969852,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 38,
+     "envio": "2026-12-05T18:26:08.966496+00:00",
+     "duracao_s": 0.8369038999080658,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 39,
+     "envio": "2026-12-05T18:26:09.966491+00:00",
+     "duracao_s": 0.7464216998778284,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 40,
+     "envio": "2026-12-05T18:26:10.966318+00:00",
+     "duracao_s": 0.7729064000304788,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 41,
+     "envio": "2026-12-05T18:26:11.966858+00:00",
+     "duracao_s": 0.7184828999452293,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 42,
+     "envio": "2026-12-05T18:26:12.967137+00:00",
+     "duracao_s": 0.7907600998878479,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 43,
+     "envio": "2026-12-05T18:26:13.968209+00:00",
+     "duracao_s": 0.7462133001536131,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 44,
+     "envio": "2026-12-05T18:26:14.968090+00:00",
+     "duracao_s": 0.7068570000119507,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 45,
+     "envio": "2026-12-05T18:26:15.968677+00:00",
+     "duracao_s": 0.80286920000799,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 46,
+     "envio": "2026-12-05T18:26:16.969060+00:00",
+     "duracao_s": 0.816086099948734,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 47,
+     "envio": "2026-12-05T18:26:17.969657+00:00",
+     "duracao_s": 0.8443008000031114,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 48,
+     "envio": "2026-12-05T18:26:18.969770+00:00",
+     "duracao_s": 0.7556475000455976,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 49,
+     "envio": "2026-12-05T18:26:19.970146+00:00",
+     "duracao_s": 0.7590608999598771,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 50,
+     "envio": "2026-12-05T18:26:20.970510+00:00",
+     "duracao_s": 0.7394390001427382,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 51,
+     "envio": "2026-12-05T18:26:21.971274+00:00",
+     "duracao_s": 0.8185476001817733,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 52,
+     "envio": "2026-12-05T18:26:22.971715+00:00",
+     "duracao_s": 0.7439984998200089,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 53,
+     "envio": "2026-12-05T18:26:23.972365+00:00",
+     "duracao_s": 0.7403253999073058,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 54,
+     "envio": "2026-12-05T18:26:24.972781+00:00",
+     "duracao_s": 0.7361516000237316,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 55,
+     "envio": "2026-12-05T18:26:25.973759+00:00",
+     "duracao_s": 0.7423014000523835,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 56,
+     "envio": "2026-12-05T18:26:26.973740+00:00",
+     "duracao_s": 0.7773335999809206,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 57,
+     "envio": "2026-12-05T18:26:27.974176+00:00",
+     "duracao_s": 0.7480094998609275,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 58,
+     "envio": "2026-12-05T18:26:28.974664+00:00",
+     "duracao_s": 0.7034113998524845,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 59,
+     "envio": "2026-12-05T18:26:29.975723+00:00",
+     "duracao_s": 0.7553580000530928,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 60,
+     "envio": "2026-12-05T18:26:30.976353+00:00",
+     "duracao_s": 0.751612100051716,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 61,
+     "envio": "2026-12-05T18:26:31.976241+00:00",
+     "duracao_s": 0.8040000998880714,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 62,
+     "envio": "2026-12-05T18:26:32.977267+00:00",
+     "duracao_s": 0.7340736000332981,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 63,
+     "envio": "2026-12-05T18:26:33.977663+00:00",
+     "duracao_s": 0.7086843000724912,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 64,
+     "envio": "2026-12-05T18:26:34.967061+00:00",
+     "duracao_s": 0.7157903998158872,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 65,
+     "envio": "2026-12-05T18:26:35.975311+00:00",
+     "duracao_s": 0.7721885999199003,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 66,
+     "envio": "2026-12-05T18:26:36.972749+00:00",
+     "duracao_s": 0.7478521000593901,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 67,
+     "envio": "2026-12-05T18:26:37.974491+00:00",
+     "duracao_s": 0.7354103000834584,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 68,
+     "envio": "2026-12-05T18:26:38.973770+00:00",
+     "duracao_s": 0.7562789998482913,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 69,
+     "envio": "2026-12-05T18:26:39.973712+00:00",
+     "duracao_s": 0.8103902000002563,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 70,
+     "envio": "2026-12-05T18:26:40.973471+00:00",
+     "duracao_s": 0.7915690001100302,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 71,
+     "envio": "2026-12-05T18:26:41.968175+00:00",
+     "duracao_s": 0.7256179999094456,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 72,
+     "envio": "2026-12-05T18:26:42.977206+00:00",
+     "duracao_s": 0.7373256999999285,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 73,
+     "envio": "2026-12-05T18:26:43.977554+00:00",
+     "duracao_s": 0.7668997999280691,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 74,
+     "envio": "2026-12-05T18:26:44.976699+00:00",
+     "duracao_s": 0.7072363998740911,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 75,
+     "envio": "2026-12-05T18:26:45.969539+00:00",
+     "duracao_s": 0.7443520000670105,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 76,
+     "envio": "2026-12-05T18:26:46.966754+00:00",
+     "duracao_s": 0.7660221999976784,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 77,
+     "envio": "2026-12-05T18:26:47.972759+00:00",
+     "duracao_s": 0.7386850998736918,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 78,
+     "envio": "2026-12-05T18:26:48.968369+00:00",
+     "duracao_s": 0.733882499858737,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 79,
+     "envio": "2026-12-05T18:26:49.974370+00:00",
+     "duracao_s": 0.7269698998425156,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 80,
+     "envio": "2026-12-05T18:26:50.965924+00:00",
+     "duracao_s": 0.7722905001137406,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 81,
+     "envio": "2026-12-05T18:26:51.969930+00:00",
+     "duracao_s": 0.779231799999252,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 82,
+     "envio": "2026-12-05T18:26:52.964558+00:00",
+     "duracao_s": 0.7405757999513298,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 83,
+     "envio": "2026-12-05T18:26:53.976663+00:00",
+     "duracao_s": 0.7761023999191821,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 84,
+     "envio": "2026-12-05T18:26:54.974042+00:00",
+     "duracao_s": 0.7388204000890255,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 85,
+     "envio": "2026-12-05T18:26:55.968921+00:00",
+     "duracao_s": 0.8278372001368552,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 86,
+     "envio": "2026-12-05T18:26:56.972885+00:00",
+     "duracao_s": 0.7460252000018954,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 87,
+     "envio": "2026-12-05T18:26:57.963891+00:00",
+     "duracao_s": 0.7590793999843299,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 88,
+     "envio": "2026-12-05T18:26:58.966468+00:00",
+     "duracao_s": 0.7100050998851657,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 89,
+     "envio": "2026-12-05T18:26:59.971131+00:00",
+     "duracao_s": 0.7575491999741644,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 90,
+     "envio": "2026-12-05T18:27:00.970300+00:00",
+     "duracao_s": 0.7575537001248449,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 91,
+     "envio": "2026-12-05T18:27:01.975813+00:00",
+     "duracao_s": 0.7544880001805723,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 92,
+     "envio": "2026-12-05T18:27:02.978485+00:00",
+     "duracao_s": 0.7479524000082165,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 93,
+     "envio": "2026-12-05T18:27:03.974565+00:00",
+     "duracao_s": 0.7452110000886023,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 94,
+     "envio": "2026-12-05T18:27:04.964251+00:00",
+     "duracao_s": 0.7464761999435723,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 95,
+     "envio": "2026-12-05T18:27:05.970358+00:00",
+     "duracao_s": 0.799468900077045,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 96,
+     "envio": "2026-12-05T18:27:06.975883+00:00",
+     "duracao_s": 0.6919956000056118,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 97,
+     "envio": "2026-12-05T18:27:07.977304+00:00",
+     "duracao_s": 0.7757685000542551,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 98,
+     "envio": "2026-12-05T18:27:08.978735+00:00",
+     "duracao_s": 0.7326900998596102,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 99,
+     "envio": "2026-12-05T18:27:09.964395+00:00",
+     "duracao_s": 0.8783352999016643,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 100,
+     "envio": "2026-12-05T18:27:10.977268+00:00",
+     "duracao_s": 0.7378783000167459,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 101,
+     "envio": "2026-12-05T18:27:11.972561+00:00",
+     "duracao_s": 0.7724475001450628,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 102,
+     "envio": "2026-12-05T18:27:12.977699+00:00",
+     "duracao_s": 0.7537866998463869,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 103,
+     "envio": "2026-12-05T18:27:13.965006+00:00",
+     "duracao_s": 0.7343972001690418,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 104,
+     "envio": "2026-12-05T18:27:14.975864+00:00",
+     "duracao_s": 0.7603637001011521,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 105,
+     "envio": "2026-12-05T18:27:15.967999+00:00",
+     "duracao_s": 0.7902534999884665,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 106,
+     "envio": "2026-12-05T18:27:16.978485+00:00",
+     "duracao_s": 0.7106154998764396,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 107,
+     "envio": "2026-12-05T18:27:17.966493+00:00",
+     "duracao_s": 0.7510919999331236,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 108,
+     "envio": "2026-12-05T18:27:18.973389+00:00",
+     "duracao_s": 0.7421605000272393,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 109,
+     "envio": "2026-12-05T18:27:19.976442+00:00",
+     "duracao_s": 0.7443140998948365,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 110,
+     "envio": "2026-12-05T18:27:20.976032+00:00",
+     "duracao_s": 0.7402588999830186,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 111,
+     "envio": "2026-12-05T18:27:21.971697+00:00",
+     "duracao_s": 0.7345350000541657,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 112,
+     "envio": "2026-12-05T18:27:22.977375+00:00",
+     "duracao_s": 0.7631804998964071,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 113,
+     "envio": "2026-12-05T18:27:23.965609+00:00",
+     "duracao_s": 0.719978999812156,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 114,
+     "envio": "2026-12-05T18:27:24.977812+00:00",
+     "duracao_s": 0.7194008000660688,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 115,
+     "envio": "2026-12-05T18:27:25.963303+00:00",
+     "duracao_s": 0.7607629001140594,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 116,
+     "envio": "2026-12-05T18:27:26.967201+00:00",
+     "duracao_s": 0.7670656000263989,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 117,
+     "envio": "2026-12-05T18:27:27.964135+00:00",
+     "duracao_s": 0.8006766999606043,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 118,
+     "envio": "2026-12-05T18:27:28.976755+00:00",
+     "duracao_s": 0.7683250999543816,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    },
+    {
+     "k": 119,
+     "envio": "2026-12-05T18:27:29.967765+00:00",
+     "duracao_s": 0.7143614999949932,
+     "status": 200,
+     "aceitos": 500,
+     "recusados": 0
+    }
+   ]
+  }
+ ],
+ "correcoes": [
+  {
+   "data": "2026-12-05",
+   "campo": "estagios[500].m4_decisoes.fila",
+   "antes": {
+    "esgotou": true,
+    "segundos": 1201.869
+   },
+   "motivo": "erro na deteccao do fim da fila em carga/executar.py (esgotamento): sem intervalo maior que 5 s ate a ultima decisao observada, o programa tomava o fim da lista por esgotamento. A ultima decisao (18:47:34 UTC) coincide com o fim da espera de 20 min, e o maior intervalo entre decisoes depois do ultimo estagio foi de 0,14 s (consulta ao banco iluminacao_carga): a fila nao esgotou. Funcao corrigida no mesmo commit.",
+   "complemento": {
+    "decisoes_desde_o_inicio_da_carga": 69281,
+    "decisoes_apos_o_ultimo_estagio": 43278,
+    "decisoes_por_segundo_apos_o_ultimo_estagio": 35.96,
+    "maior_intervalo_apos_o_ultimo_estagio_s": 0.14,
+    "pontos_por_trecho_em_media": 5.06,
+    "eventos_publicados": 87600
+   }
+  }
+ ]
+}
