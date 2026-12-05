@@ -111,7 +111,8 @@ export default function App() {
     ? (abertos.has("falha_total") ? "falha_total" : "falha")
     : ["sem_comunicacao", "manutencao"].includes(ponto?.estado_operacional)
       ? ponto.estado_operacional
-      : abertos.has("perda_controle") ? "perda_controle" : null;
+      : abertos.has("perda_controle") ? "perda_controle"
+        : abertos.has("sem_confirmacao") ? "sem_confirmacao" : null;
   const selo = tipoSelo ? TIPOS[tipoSelo] : null;
 
   // Envio automatico da frota simulada (so demonstracao): o botao so aparece

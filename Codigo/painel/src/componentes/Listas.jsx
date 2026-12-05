@@ -76,6 +76,7 @@ export function Alertas({ alertas }) {
   const rotulo = {
     falha_total: "falha total: luminária apagada",
     perda_controle: "perda de controle: entrega fora da tolerância",
+    sem_confirmacao: "sem confirmação: comando sem telemetria em 180 s",
   };
   return (
     <Cartao icone={AlertOctagon} titulo="diagnóstico do ponto de luz">
@@ -87,9 +88,13 @@ export function Alertas({ alertas }) {
             <li key={a.id} className="rounded-md bg-falha/10 p-2 text-falha">
               <p className="font-medium">{rotulo[a.tipo] ?? a.tipo}</p>
               <p className="text-suave">
-                {a.ponto} · desde {hora(a.aberto_em)} · razão{" "}
-                {a.razao != null ? a.razao.toFixed(3) : "--"} · tolerância{" "}
-                {a.tolerancia != null ? pct(a.tolerancia) : "--"} · {a.ciclos} ciclos
+                {a.ponto} · desde {hora(a.aberto_em)}
+                {a.tipo === "sem_confirmacao" ? " · último comando sem telemetria" : (
+                  <>
+                    {" "}· razão {a.razao != null ? a.razao.toFixed(3) : "--"} · tolerância{" "}
+                    {a.tolerancia != null ? pct(a.tolerancia) : "--"} · {a.ciclos} ciclos
+                  </>
+                )}
               </p>
             </li>
           ))}

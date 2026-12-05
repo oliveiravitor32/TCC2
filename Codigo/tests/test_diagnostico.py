@@ -13,7 +13,9 @@ import psycopg
 import pytest
 
 from decisao import ciclo, config
-from decisao.diagnostico import Leitura, Limiares, Monitor, classificar, tolerancia_do_ponto
+from decisao.diagnostico import (
+    Leitura, Limiares, Monitor, classificar, tolerancia_do_ponto, verificar_confirmacoes,
+)
 from decisao.inferencia import carregar
 from decisao.previsao import Persistencia
 
@@ -257,3 +259,86 @@ def test_residual_da_sessao_e_descontada(conn, ponto):
 def test_sem_telemetria_nao_ha_diagnostico(conn, ponto):
     d = decidir(conn, ponto, T0)
     assert Monitor().avaliar(conn, d.id) is None
+
+
+# --------------------------------------------------------------------------
+# Ausencia de confirmacao de atuacao (item 6.14 da banca, D-50)
+# --------------------------------------------------------------------------
+PRAZO = config.LATENCIA_MAX_S  # 180 s: prazo do RNF03 (Caderno de Encargos 7.2.1)
+
+
+def _publicada(conn, ponto, agora, lux=None):
+    """Decisao com comando publicado em `agora`; com `lux`, ja confirmada."""
+    d = decidir(conn, ponto, agora)
+    ciclo.marcar_publicada(conn, d.id, agora)
+    if lux is not None:
+        conn.execute(
+            "INSERT INTO telemetria (decisao_id, ponto_de_luz_id, medido_em, duty, lux_medido)"
+            " VALUES (%s, %s, %s, 0.5, %s)", (d.id, ponto.id, agora + timedelta(seconds=1), lux))
+    return d
+
+
+def _abertos(conn):
+    return conn.execute(
+        "SELECT count(*) FROM alerta_diagnostico"
+        " WHERE tipo = 'sem_confirmacao' AND encerrado_em IS NULL").fetchone()[0]
+
+
+def test_prazo_da_confirmacao_e_o_do_rnf03():
+    assert PRAZO == 180
+
+
+def test_comando_sem_telemetria_abre_alerta_so_depois_do_prazo(conn, ponto):
+    _publicada(conn, ponto, T0)
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO), PRAZO)
+    assert _abertos(conn) == 0  # no limite ainda nao
+    r = verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 1), PRAZO)
+    assert r["abertos"] == [ponto.id] and _abertos(conn) == 1
+    # Seguir sem telemetria nao duplica o alerta.
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 120), PRAZO)
+    assert _abertos(conn) == 1
+
+
+def test_comando_confirmado_nao_alerta(conn, ponto):
+    _publicada(conn, ponto, T0, lux=10.0)
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 60), PRAZO)
+    assert _abertos(conn) == 0
+
+
+def test_decisao_nao_publicada_nao_precisa_de_confirmacao(conn, ponto):
+    """Decisao que mantem o alvo nao gera comando nem telemetria (1 : 0..1)."""
+    decidir(conn, ponto, T0)
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 60), PRAZO)
+    assert _abertos(conn) == 0
+
+
+def test_comando_seguinte_confirmado_encerra_o_alerta(conn, ponto):
+    _publicada(conn, ponto, T0)
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 1), PRAZO)
+    assert _abertos(conn) == 1
+    depois = T0 + timedelta(seconds=PRAZO + 30)
+    _publicada(conn, ponto, depois, lux=10.0)
+    r = verificar_confirmacoes(conn, depois + timedelta(seconds=5), PRAZO)
+    assert r["encerrados"] == [ponto.id] and _abertos(conn) == 0
+    # O alerta nao mexe no estado do ponto: so registra.
+    estado = conn.execute("SELECT estado_operacional FROM ponto_de_luz WHERE id = %s",
+                          (ponto.id,)).fetchone()[0]
+    assert estado == "operante"
+
+
+def test_ponto_em_manutencao_nao_alerta(conn, ponto):
+    _publicada(conn, ponto, T0)
+    ciclo.atualizar_estado_ponto(conn, ponto.codigo, online=True, manutencao=True)
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 60), PRAZO)
+    assert _abertos(conn) == 0
+
+
+def test_decisao_de_cenario_nao_alerta(conn, ponto):
+    """Execucoes da suite (relogio virtual, sem no) nao tem telemetria."""
+    d = _publicada(conn, ponto, T0)
+    eid = conn.execute(
+        "INSERT INTO execucao_cenario (cenario) VALUES ('t')"
+        " RETURNING id").fetchone()[0]
+    conn.execute("UPDATE decisao SET execucao_id = %s WHERE id = %s", (eid, d.id))
+    verificar_confirmacoes(conn, T0 + timedelta(seconds=PRAZO + 60), PRAZO)
+    assert _abertos(conn) == 0

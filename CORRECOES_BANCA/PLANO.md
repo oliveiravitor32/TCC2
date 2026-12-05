@@ -91,7 +91,7 @@ Se atrasar, o que **não** pode cair: 4, 7, 11, 26, 27, 28 (enquadramento e conc
 | Item | Tarefa | Já existe (conferir) | Dific. | Estado |
 |---|---|---|---|---|
 | 5 | **Matriz de atendimento aos requisitos de IoT**: os 16 elementos de 5.1–5.16 × componente × funcionalidade × teste × evidência (não há documento da UNIP: usar a lista da própria banca) | nó, firmware, MQTT/TLS, ACL, banco, painel | M | a fazer |
-| 6 | Fluxo completo demonstrado (6.1–6.10) e **falhas validadas** (6.11–6.16): dados indisponíveis, perda de comunicação, falha do dispositivo, sem confirmação, dado inconsistente, decisão indisponível | CT15–CT20, failsafe, last will, 422, diagnóstico | D | a fazer |
+| 6 | Fluxo completo demonstrado (6.1–6.10) e **falhas validadas** (6.11–6.16): dados indisponíveis, perda de comunicação, falha do dispositivo, sem confirmação, dado inconsistente, decisão indisponível | CT15–CT20, failsafe, last will, 422, diagnóstico | D | decidido (D-50) · código e campanha em andamento |
 | 24 | Casos de teste com os 13 campos (24.1–24.13) e as 11 áreas (24.14–24.24) | Quadro 15, 3.12.9, 281 testes | D | a fazer |
 | 15 | Requisitos revisados por tipo + **matriz de rastreabilidade** objetivo → requisito → funcionalidade → caso de uso → teste → evidência, com situação atendido/parcial/não | Quadros 10, 11, 15 | M | a fazer |
 | 19 | Fotometria: instrumentos, posição, distância, ambiente, estabilização, nº de medições, repetibilidade, **incerteza** | 3.4.2–3.4.4, sessões de conferência | M | a fazer |

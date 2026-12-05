@@ -8,8 +8,9 @@ para vencer. Quem desce em rampa e volta ao pleno no vencimento e o
 controlador (decisao.rampa; firmware/no/no.ino).
 
 Uma varredura a cada VARREDURA_S decide de novo so os pontos cujo comando
-esta vencendo (sem volume novo, o alvo vira o pleno) e recalcula a regua dos
-trechos uma vez por dia. Em paralelo, recebe a telemetria e o estado (last
+esta vencendo (sem volume novo, o alvo vira o pleno), abre o alerta
+'sem_confirmacao' para comando sem telemetria em LATENCIA_MAX_S (D-50) e
+recalcula a regua dos trechos uma vez por dia. Em paralelo, recebe a telemetria e o estado (last
 will) dos nos.
 
 Execucao:  python -m decisao.servico [--reativo] [--execucao-id N]
@@ -46,7 +47,7 @@ from .ciclo import (
     registrar_versao_regras,
     ultimo_publicado,
 )
-from .diagnostico import Monitor
+from .diagnostico import Monitor, verificar_confirmacoes
 from .inferencia import carregar
 from .previsao import carregar_previsor
 from .rampa import deve_publicar
@@ -238,6 +239,12 @@ class Servico:
         except psycopg.Error:
             log.exception("falha de banco na varredura")
             return 0
+        try:
+            # Comando sem telemetria no prazo do RNF03 (item 6.14, D-50).
+            with self.db_ciclo.transaction():
+                verificar_confirmacoes(self.db_ciclo, agora, config.LATENCIA_MAX_S)
+        except psycopg.Error:
+            log.exception("falha de banco ao verificar confirmacoes")
         return self.decidir_pontos(alvos, "varredura")
 
     def ao_evento(self, evento_id: int) -> int:

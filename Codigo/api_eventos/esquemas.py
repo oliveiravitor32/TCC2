@@ -174,7 +174,7 @@ class Alerta(BaseModel):
 
     id: int
     ponto: str
-    tipo: Literal["falha_total", "perda_controle"]
+    tipo: Literal["falha_total", "perda_controle", "sem_confirmacao"]
     razao: float | None
     tolerancia: float | None
     ciclos: int | None

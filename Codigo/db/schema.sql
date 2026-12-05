@@ -349,14 +349,17 @@ CREATE TABLE calibracao (
 );
 
 -- ---------------------------------------------------------------------------
--- Alertas de diagnostico (RF11, 3.4.5).
+-- Alertas de diagnostico (RF11, 3.4.5) e de comando sem confirmacao (6.14).
 -- ---------------------------------------------------------------------------
 CREATE TABLE alerta_diagnostico (
     id               BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     ponto_de_luz_id  BIGINT NOT NULL REFERENCES ponto_de_luz (id),
     -- Decisao em que a condicao foi constatada.
     decisao_id       UUID REFERENCES decisao (id),
-    tipo             TEXT NOT NULL CHECK (tipo IN ('falha_total','perda_controle')),
+    -- sem_confirmacao (migracao 012): comando publicado sem telemetria no
+    -- prazo do RNF03; razao, tolerancia e ciclos ficam nulos.
+    tipo             TEXT NOT NULL CONSTRAINT alerta_diagnostico_tipo_check
+                     CHECK (tipo IN ('falha_total','perda_controle','sem_confirmacao')),
     -- Razao entregue/esperado que disparou o alerta e parametros usados.
     razao            NUMERIC(6,3),
     tolerancia       NUMERIC(6,3),

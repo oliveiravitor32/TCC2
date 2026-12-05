@@ -10,6 +10,9 @@ COMANDADO e a iluminancia MEDIDA:
   2. divergencia     - razao entre o entregue e o esperado, a cada ciclo;
   3. perda de controle - divergencia acima da tolerancia por N ciclos.
 
+E um quarto alerta, que nao compara grandezas: 'sem_confirmacao', o comando
+publicado sem telemetria no prazo (verificar_confirmacoes; item 6.14, D-50).
+
 Duas propriedades do arranjo (3.4.4) tornam isso exequivel com a cadeia de
 medicao disponivel:
 
@@ -35,7 +38,8 @@ import psycopg
 
 from . import config
 
-__all__ = ["Limiares", "Leitura", "classificar", "Monitor", "tolerancia_do_ponto"]
+__all__ = ["Limiares", "Leitura", "classificar", "Monitor", "tolerancia_do_ponto",
+           "verificar_confirmacoes"]
 
 log = logging.getLogger(__name__)
 
@@ -250,3 +254,61 @@ class Monitor:
             )
             log.info("ponto %s normalizado; alertas encerrados: %s",
                      ponto_id, [t for (t,) in fechados])
+
+
+def verificar_confirmacoes(conn: psycopg.Connection, agora, prazo_s: float) -> dict[str, list[int]]:
+    """Ausencia de confirmacao de atuacao (item 6.14 da banca; D-50).
+
+    Para cada ponto, olha o ULTIMO comando publicado (fora das execucoes de
+    cenario). Se ele nao tem telemetria e foi publicado ha mais de `prazo_s`,
+    abre o alerta 'sem_confirmacao'; se tem, encerra o alerta aberto. O prazo
+    e o de troca de dados central <-> luminaria do Caderno de Encargos (7.2.1),
+    o mesmo do RNF03 (config.LATENCIA_MAX_S = 180 s): nao e limiar arbitrado.
+
+    Causas tipicas: no fora do ar quando o comando saiu (sem sessao
+    persistente, o comando se perde), sensor sem leitura (o no aplica o nivel e
+    nao responde) ou telemetria recusada. Como os demais alertas, so REGISTRA:
+    quem protege a via e o failsafe do no. Pontos em manutencao ficam de fora
+    (a conferencia descarta os comandos do servico). Devolve os ids dos pontos
+    em que abriu e em que encerrou alerta.
+    """
+    linhas = conn.execute(
+        """
+        SELECT p.id, u.id, u.publicado_em, u.confirmada
+          FROM ponto_de_luz p
+          CROSS JOIN LATERAL (
+                SELECT d.id, d.publicado_em,
+                       EXISTS (SELECT 1 FROM telemetria t WHERE t.decisao_id = d.id) AS confirmada
+                  FROM decisao d
+                 WHERE d.ponto_de_luz_id = p.id
+                   AND d.publicado_em IS NOT NULL
+                   AND d.execucao_id IS NULL
+                 ORDER BY d.criado_em DESC
+                 LIMIT 1) u
+         WHERE p.estado_operacional <> 'manutencao'
+        """
+    ).fetchall()
+    abertos, encerrados = [], []
+    for ponto_id, decisao_id, publicado_em, confirmada in linhas:
+        aberto = conn.execute(
+            "SELECT id FROM alerta_diagnostico WHERE ponto_de_luz_id = %s"
+            " AND tipo = 'sem_confirmacao' AND encerrado_em IS NULL",
+            (ponto_id,),
+        ).fetchone()
+        if confirmada:
+            if aberto:
+                conn.execute("UPDATE alerta_diagnostico SET encerrado_em = %s WHERE id = %s",
+                             (max(agora, publicado_em), aberto[0]))
+                encerrados.append(ponto_id)
+                log.info("ponto %s: comando confirmado; alerta sem_confirmacao encerrado", ponto_id)
+        elif not aberto and (agora - publicado_em).total_seconds() > prazo_s:
+            conn.execute(
+                "INSERT INTO alerta_diagnostico (ponto_de_luz_id, decisao_id, tipo, aberto_em)"
+                " VALUES (%s, %s, 'sem_confirmacao', %s)",
+                (ponto_id, decisao_id, agora),
+            )
+            abertos.append(ponto_id)
+            log.warning("alerta sem_confirmacao no ponto %s: decisao=%s publicada em %s"
+                        " sem telemetria apos %.0f s", ponto_id, decisao_id,
+                        publicado_em.isoformat(), prazo_s)
+    return {"abertos": abertos, "encerrados": encerrados}

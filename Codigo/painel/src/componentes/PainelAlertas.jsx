@@ -14,6 +14,10 @@ export const TIPOS = {
     titulo: "perda de controle", cor: "#facc15", icone: AlertTriangle,
     texto: "luz entregue fora da tolerância por ciclos seguidos",
   },
+  sem_confirmacao: {
+    titulo: "sem confirmação", cor: "#facc15", icone: AlertTriangle,
+    texto: "comando enviado sem telemetria em 180 s (prazo do RNF03): não há prova de que foi executado",
+  },
   falha: {
     titulo: "ponto em falha", cor: "#facc15", icone: AlertTriangle,
     texto: "marcado como em falha no cadastro",
@@ -27,13 +31,15 @@ export const TIPOS = {
     texto: "conferência ou calibração pela serial; o serviço não comanda este ponto",
   },
 };
-const ORDEM = ["sem_comunicacao", "falha_total", "perda_controle", "falha", "manutencao"];
+const ORDEM = ["sem_comunicacao", "falha_total", "perda_controle", "sem_confirmacao", "falha", "manutencao"];
 
 export function listarAlertas(pontos, alertas) {
   const porCodigo = new Map(pontos.map((p) => [p.codigo, p]));
   const itens = alertas.map((a) => ({
     chave: `a${a.id}`, tipo: a.tipo, ponto: porCodigo.get(a.ponto) ?? { codigo: a.ponto }, desde: a.aberto_em,
-    detalhe: `razão ${a.razao != null ? a.razao.toFixed(3) : "--"} · tolerância ${a.tolerancia ?? "--"} · ${a.ciclos ?? "--"} ciclos`,
+    detalhe: a.tipo === "sem_confirmacao"
+      ? "último comando sem telemetria após 180 s"
+      : `razão ${a.razao != null ? a.razao.toFixed(3) : "--"} · tolerância ${a.tolerancia ?? "--"} · ${a.ciclos ?? "--"} ciclos`,
   }));
   // 'falha' vinda de um alerta de falha total ja tem o cartao do alerta.
   const comAlerta = new Set(alertas.map((a) => a.ponto));
