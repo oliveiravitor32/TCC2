@@ -146,6 +146,7 @@ Os autores aprovaram as propostas de `PROPOSTA_FASE3.md` "conforme as recomenda�
 ## Item 5 (Fase 5)
 
 - **D-55 (item 5, 05/12/2026, decisão dos autores: "A, só a matriz")** — Matriz de atendimento aos requisitos de IoT montada só com o que existe (opção A, entre A: só a matriz; B: matriz + segundo nó físico; C: também sinal de vida periódico do nó, propostas pela IA). Subseção nova **5.12 "Atendimento aos requisitos de Internet das Coisas"**, com quadro de 5 colunas (elemento, componente implementado, funcionalidade, casos de teste, evidência) para os 16 elementos 5.1–5.16 (modelo da D-02), e parágrafo que declara os limites: um único dispositivo físico (o segundo ponto do CT20, com credencial própria, e os postes do painel, com credencial de demonstração compartilhada, são simulados) e o enlace por rede sem fio. Remissão de 1.4 [274] completada. Enquadramento de cada elemento proposto pela IA → **REVISAR**.
+  - **Ajuste (05/12/2026, v93, decisão dos autores: "aplica os ajustes mas vamos com o plano A")** — No Quadro 34, a interface de dados urbanos passa a dizer que as publicações são emuladas (linhas de aquisição de dados e de integração), para não sugerir integração com uma plataforma real. A frase sobre a origem dos 16 elementos ("indicados na avaliação do trabalho") fica como está (plano A, entre A: manter; B: "pela banca examinadora"; C: documento da UNIP, a confirmar com o orientador). `ferramentas_docx/rev_v93.py`; lista em `v93_trocas.md`.
 
 ## Item 24 (Fase 5)
 
