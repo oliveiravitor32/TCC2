@@ -49,18 +49,19 @@ def orcamento(sessao: dict, nivel: str) -> dict:
     }
 
 
-def dispersao_series(sessao: dict) -> float:
-    """Maior dispersao relativa entre series na faixa de operacao (piso ao pleno), como em calibrar.py."""
+def dispersao_series(sessao: dict) -> tuple[float, float]:
+    """Maior dispersao relativa entre series nos degraus da faixa de operacao (media no piso ou acima, com folga de
+    meio degrau, como em decisao/diagnostico.py): (amplitude max-min sobre a media, como em 5.1; desvio-padrao sobre
+    a media, a base da tolerancia do diagnostico)."""
     series = list(sessao["series"].values())
-    pior = 0.0
-    for i, (duty, _) in enumerate(series[0]):
-        if not sessao["duty_piso"] <= duty <= sessao["duty_pleno"]:
-            continue
+    amp = dp = 0.0
+    for i in range(len(series[0])):
         v = [s[i][1] for s in series]
         m = st.fmean(v)
-        if m > 0:
-            pior = max(pior, (max(v) - min(v)) / m)
-    return round(pior, 4)
+        if m >= sessao["lux_piso"] * 0.98:
+            amp = max(amp, (max(v) - min(v)) / m)
+            dp = max(dp, st.stdev(v) / m)
+    return round(amp, 4), round(dp, 4)
 
 
 def main() -> None:
@@ -74,7 +75,8 @@ def main() -> None:
             "teto_sobre_classe": s["teto_sobre_classe"],
             "duty_pleno_pct": round(100 * s["duty_pleno"] / 4095, 1),
             "duty_piso_pct": round(100 * s["duty_piso"] / 4095, 1),
-            "dispersao_series_faixa": dispersao_series(s),
+            "dispersao_series_faixa": dispersao_series(s)[0],
+            "desvio_padrao_series_faixa": dispersao_series(s)[1],
             "monotona": s["monotona"],
             "pleno": orcamento(s, "pleno"), "piso": orcamento(s, "piso"),
         }

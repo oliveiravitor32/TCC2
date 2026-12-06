@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T00:49:07.319991-03:00",
+  "gerado_em": "2026-12-06T01:38:34.501907-03:00",
   "lx_por_contagem": 0.1132,
   "exatidao_fabricante": 0.2,
   "k": 2,
@@ -11,6 +11,7 @@
       "duty_pleno_pct": 65.6,
       "duty_piso_pct": 34.0,
       "dispersao_series_faixa": 0.0086,
+      "desvio_padrao_series_faixa": 0.005,
       "monotona": true,
       "pleno": {
         "lux": 9.96,
@@ -64,6 +65,7 @@
       "duty_pleno_pct": 60.1,
       "duty_piso_pct": 31.1,
       "dispersao_series_faixa": 0.0051,
+      "desvio_padrao_series_faixa": 0.003,
       "monotona": true,
       "pleno": {
         "lux": 9.972,
@@ -116,7 +118,8 @@
       "teto_sobre_classe": 1.868,
       "duty_pleno_pct": 54.9,
       "duty_piso_pct": 28.2,
-      "dispersao_series_faixa": 0.013,
+      "dispersao_series_faixa": 0.0218,
+      "desvio_padrao_series_faixa": 0.0111,
       "monotona": true,
       "pleno": {
         "lux": 9.96,
@@ -169,7 +172,8 @@
       "teto_sobre_classe": 1.985,
       "duty_pleno_pct": 51.3,
       "duty_piso_pct": 26.3,
-      "dispersao_series_faixa": 0.0,
+      "dispersao_series_faixa": 0.0054,
+      "desvio_padrao_series_faixa": 0.0027,
       "monotona": true,
       "pleno": {
         "lux": 9.997,
@@ -223,6 +227,7 @@
       "duty_pleno_pct": 57.4,
       "duty_piso_pct": 29.7,
       "dispersao_series_faixa": 0.0146,
+      "desvio_padrao_series_faixa": 0.0074,
       "monotona": true,
       "pleno": {
         "lux": 9.96,
