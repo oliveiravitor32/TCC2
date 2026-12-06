@@ -127,3 +127,13 @@ a ser gravada com precisão total, e um teste automatizado (CT08) confere a reco
   aplicada iguais aos gravados em **todas** as decisões, e ativações iguais com as 4 casas gravadas. Qualquer
   divergência reprova e é reportada.
 - **Registro:** `auditoria/resultados/ct33b_<data>.json`.
+
+## Nota da execução do CT34 (06/12/2026)
+
+O programa `auditoria/regra_alterada.py` apurou o caso como **reprovado** (registro `ct34_20261205_215350.json`,
+commit aeb8454, guardado como saiu). A causa foi um erro na conta do critério (e): o relatório da suíte guarda as
+violações como `{piso, taxa}` e o programa comparava esse conjunto com o número 0, o que é sempre falso. Os dois
+valores gravados são 0. O critério do protocolo não mudou; a conta foi corrigida e reaplicada sobre o registro, sem
+nova execução (`auditoria/apurar_ct34.py`, bloco `apuracao_corrigida` no mesmo arquivo): critérios (a) a (e)
+atendidos. Descritivo: das 324 decisões pareadas por cenário e ordem, 30 tiveram nível diferente, todas com a R7
+ativa e todas mais altas com a base alterada.

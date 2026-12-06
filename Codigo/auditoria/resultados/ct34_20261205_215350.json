@@ -84,5 +84,23 @@
     "e_zero_violacoes": false,
     "situacao": "reprovado"
   },
-  "tempo_s": 88.9
+  "tempo_s": 88.9,
+  "apuracao_corrigida": {
+    "motivo": "criterio (e) comparava o dicionario de violacoes com 0; criterio do protocolo inalterado",
+    "criterio_ct34": {
+      "a_recusa": true,
+      "b_suite_alterada_ate_o_fim": true,
+      "c_todas_com_a_versao_nova": true,
+      "d_mesmo_modelo_e_sem_treino": true,
+      "e_zero_violacoes": true,
+      "situacao": "aprovado"
+    },
+    "descritivo": {
+      "decisoes_pareadas": 324,
+      "nivel_pretendido_diferente": 30,
+      "nivel_emitido_diferente": 30,
+      "diferentes_com_r7_ativa": 30,
+      "mais_alto_com_a_base_alterada": 30
+    }
+  }
 }
