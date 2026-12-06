@@ -114,7 +114,7 @@ Se atrasar, o que **não** pode cair: 4, 7, 11, 26, 27, 28 (enquadramento e conc
 
 | Item | Tarefa | Dific. | Estado |
 |---|---|---|---|
-| 9 | Referências nas seções 1.1, 1.2, 1.4, 1.6, 3.2, 3.7, 3.9, 3.12.6, 3.12.6.4, 3.13.1, 5.2, 5.4; **decisões dos autores identificadas como tais**. Só fonte aberta e conferida | D | a fazer |
+| 9 | Referências nas seções 1.1, 1.2, 1.4, 1.6, 3.2, 3.7, 3.9, 3.12.6, 3.12.6.4, 3.13.1, 5.2, 5.4; **decisões dos autores identificadas como tais**. Só fonte aberta e conferida | D | em análise (`ANALISE_ITEM9.md`, sobre a v99) |
 | 25 | Discussão: comparar com correlatos, causa comprovada × possível explicação | M | a fazer |
 | 26 | **Avaliação individual dos objetivos específicos** (integral/parcial/não) | F | a fazer |
 | 27 | **Síntese conclusiva da avaliação das hipóteses** (sustentada/parcial/não/não testada) | F | a fazer |
