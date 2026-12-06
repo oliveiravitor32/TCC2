@@ -1,0 +1,438 @@
+{
+  "gerado_em": "2026-12-06T00:49:07.319991-03:00",
+  "lx_por_contagem": 0.1132,
+  "exatidao_fabricante": 0.2,
+  "k": 2,
+  "sessoes": {
+    "113": {
+      "gerado_em": "2026-10-10T03:04:44.372841+00:00",
+      "residual_lux": 0.0,
+      "teto_sobre_classe": 1.566,
+      "duty_pleno_pct": 65.6,
+      "duty_piso_pct": 34.0,
+      "dispersao_series_faixa": 0.0086,
+      "monotona": true,
+      "pleno": {
+        "lux": 9.96,
+        "repeticoes": [
+          9.96,
+          9.96,
+          9.96
+        ],
+        "u_repetibilidade_lx": 0.0,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 1.1501,
+        "relativa": {
+          "u_c_lx": 0.0462,
+          "u_c_pct": 0.46,
+          "U_k2_pct": 0.93
+        },
+        "absoluta": {
+          "u_c_lx": 1.151,
+          "u_c_pct": 11.56,
+          "U_k2_pct": 23.11
+        }
+      },
+      "piso": {
+        "lux": 5.017,
+        "repeticoes": [
+          5.017,
+          4.98,
+          5.053
+        ],
+        "u_repetibilidade_lx": 0.0365,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 0.5793,
+        "relativa": {
+          "u_c_lx": 0.0589,
+          "u_c_pct": 1.17,
+          "U_k2_pct": 2.35
+        },
+        "absoluta": {
+          "u_c_lx": 0.5823,
+          "u_c_pct": 11.61,
+          "U_k2_pct": 23.21
+        }
+      }
+    },
+    "115": {
+      "gerado_em": "2026-10-10T19:26:51.755460+00:00",
+      "residual_lux": 0.0,
+      "teto_sobre_classe": 1.709,
+      "duty_pleno_pct": 60.1,
+      "duty_piso_pct": 31.1,
+      "dispersao_series_faixa": 0.0051,
+      "monotona": true,
+      "pleno": {
+        "lux": 9.972,
+        "repeticoes": [
+          9.997,
+          9.96,
+          9.96
+        ],
+        "u_repetibilidade_lx": 0.0214,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 1.1515,
+        "relativa": {
+          "u_c_lx": 0.0509,
+          "u_c_pct": 0.51,
+          "U_k2_pct": 1.02
+        },
+        "absoluta": {
+          "u_c_lx": 1.1526,
+          "u_c_pct": 11.56,
+          "U_k2_pct": 23.12
+        }
+      },
+      "piso": {
+        "lux": 5.053,
+        "repeticoes": [
+          5.09,
+          5.053,
+          5.017
+        ],
+        "u_repetibilidade_lx": 0.0365,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 0.5835,
+        "relativa": {
+          "u_c_lx": 0.0589,
+          "u_c_pct": 1.17,
+          "U_k2_pct": 2.33
+        },
+        "absoluta": {
+          "u_c_lx": 0.5865,
+          "u_c_pct": 11.61,
+          "U_k2_pct": 23.21
+        }
+      }
+    },
+    "120": {
+      "gerado_em": "2026-11-22T04:16:51.117585+00:00",
+      "residual_lux": 0.0,
+      "teto_sobre_classe": 1.868,
+      "duty_pleno_pct": 54.9,
+      "duty_piso_pct": 28.2,
+      "dispersao_series_faixa": 0.013,
+      "monotona": true,
+      "pleno": {
+        "lux": 9.96,
+        "repeticoes": [
+          9.96,
+          9.96,
+          9.96
+        ],
+        "u_repetibilidade_lx": 0.0,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 1.1501,
+        "relativa": {
+          "u_c_lx": 0.0462,
+          "u_c_pct": 0.46,
+          "U_k2_pct": 0.93
+        },
+        "absoluta": {
+          "u_c_lx": 1.151,
+          "u_c_pct": 11.56,
+          "U_k2_pct": 23.11
+        }
+      },
+      "piso": {
+        "lux": 4.992,
+        "repeticoes": [
+          5.017,
+          4.98,
+          4.98
+        ],
+        "u_repetibilidade_lx": 0.0214,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 0.5765,
+        "relativa": {
+          "u_c_lx": 0.0509,
+          "u_c_pct": 1.02,
+          "U_k2_pct": 2.04
+        },
+        "absoluta": {
+          "u_c_lx": 0.5787,
+          "u_c_pct": 11.59,
+          "U_k2_pct": 23.18
+        }
+      }
+    },
+    "124": {
+      "gerado_em": "2026-11-22T04:37:52.468236+00:00",
+      "residual_lux": 0.0,
+      "teto_sobre_classe": 1.985,
+      "duty_pleno_pct": 51.3,
+      "duty_piso_pct": 26.3,
+      "dispersao_series_faixa": 0.0,
+      "monotona": true,
+      "pleno": {
+        "lux": 9.997,
+        "repeticoes": [
+          9.997,
+          9.997,
+          9.997
+        ],
+        "u_repetibilidade_lx": 0.0,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 1.1544,
+        "relativa": {
+          "u_c_lx": 0.0462,
+          "u_c_pct": 0.46,
+          "U_k2_pct": 0.92
+        },
+        "absoluta": {
+          "u_c_lx": 1.1553,
+          "u_c_pct": 11.56,
+          "U_k2_pct": 23.11
+        }
+      },
+      "piso": {
+        "lux": 5.005,
+        "repeticoes": [
+          5.017,
+          4.98,
+          5.017
+        ],
+        "u_repetibilidade_lx": 0.0214,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 0.5779,
+        "relativa": {
+          "u_c_lx": 0.0509,
+          "u_c_pct": 1.02,
+          "U_k2_pct": 2.03
+        },
+        "absoluta": {
+          "u_c_lx": 0.5801,
+          "u_c_pct": 11.59,
+          "U_k2_pct": 23.18
+        }
+      }
+    },
+    "72": {
+      "gerado_em": "2026-09-25T02:46:27.191533+00:00",
+      "residual_lux": 0.0,
+      "teto_sobre_classe": 1.79,
+      "duty_pleno_pct": 57.4,
+      "duty_piso_pct": 29.7,
+      "dispersao_series_faixa": 0.0146,
+      "monotona": true,
+      "pleno": {
+        "lux": 9.96,
+        "repeticoes": [
+          9.96,
+          9.96,
+          9.96
+        ],
+        "u_repetibilidade_lx": 0.0,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 1.1501,
+        "relativa": {
+          "u_c_lx": 0.0462,
+          "u_c_pct": 0.46,
+          "U_k2_pct": 0.93
+        },
+        "absoluta": {
+          "u_c_lx": 1.151,
+          "u_c_pct": 11.56,
+          "U_k2_pct": 23.11
+        }
+      },
+      "piso": {
+        "lux": 4.98,
+        "repeticoes": [
+          4.98,
+          4.98,
+          4.98
+        ],
+        "u_repetibilidade_lx": 0.0,
+        "u_resolucao_lx": 0.0327,
+        "u_residual_lx": 0.0327,
+        "u_exatidao_fabricante_lx": 0.575,
+        "relativa": {
+          "u_c_lx": 0.0462,
+          "u_c_pct": 0.93,
+          "U_k2_pct": 1.86
+        },
+        "absoluta": {
+          "u_c_lx": 0.5769,
+          "u_c_pct": 11.58,
+          "U_k2_pct": 23.17
+        }
+      }
+    }
+  },
+  "conferencias": [
+    {
+      "arquivo": "conferencia_20261004_211601.json",
+      "gerado_em": "2026-10-05T00:16:01.557092+00:00",
+      "tabela_sessao": 72,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        1.0212,
+        1.0267,
+        1.0228
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261010_162137.json",
+      "gerado_em": "2026-10-10T19:21:37.674654+00:00",
+      "tabela_sessao": 113,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        1.098,
+        1.0955,
+        1.11
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261010_162707.json",
+      "gerado_em": "2026-10-10T19:27:07.786664+00:00",
+      "tabela_sessao": 115,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_010103.json",
+      "gerado_em": "2026-11-22T04:01:03.344679+00:00",
+      "tabela_sessao": 115,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        0.5046,
+        0.4987,
+        0.498
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_010727.json",
+      "gerado_em": "2026-11-22T04:07:27.328058+00:00",
+      "tabela_sessao": 115,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        0.181,
+        0.1813,
+        0.182
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_011137.json",
+      "gerado_em": "2026-11-22T04:11:37.021354+00:00",
+      "tabela_sessao": 115,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        1.109,
+        1.1173,
+        1.1276
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_011706.json",
+      "gerado_em": "2026-11-22T04:17:06.993442+00:00",
+      "tabela_sessao": 120,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_012534.json",
+      "gerado_em": "2026-11-22T04:25:34.807408+00:00",
+      "tabela_sessao": 120,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        1.381,
+        1.388,
+        1.404
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_013238.json",
+      "gerado_em": "2026-11-22T04:32:38.392784+00:00",
+      "tabela_sessao": 120,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": false,
+      "razoes": [
+        1.075,
+        1.072,
+        1.086
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261122_013808.json",
+      "gerado_em": "2026-11-22T04:38:08.498209+00:00",
+      "tabela_sessao": 124,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        0.996,
+        0.996,
+        1.0004
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261124_010923.json",
+      "gerado_em": "2026-11-24T04:09:23.387998+00:00",
+      "tabela_sessao": 124,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    },
+    {
+      "arquivo": "conferencia_20261205_132657.json",
+      "gerado_em": "2026-12-05T16:26:57.369679+00:00",
+      "tabela_sessao": 124,
+      "residual": 0.0,
+      "tolerancia": 0.0339,
+      "aprovada": true,
+      "razoes": [
+        0.985,
+        0.9813,
+        0.996
+      ]
+    }
+  ],
+  "resumo_conferencias": {
+    "total": 12,
+    "aprovadas": 6,
+    "razao_min_aprovadas": 0.9813,
+    "razao_max_aprovadas": 1.0267,
+    "residual_max": 0.0
+  }
+}
