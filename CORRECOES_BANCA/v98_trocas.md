@@ -31,8 +31,8 @@ Fase 5, item 19 (D-60). Parágrafos `[n]` e quadros do 'antes' pela **v97**. Par
 
 ### 4.4.2 [696] (D-60, medida explicitada)
 
-- **Antes:** três vezes a maior dispersão relativa entre séries
-- **Depois:** três vezes o maior desvio-padrão relativo entre séries
+- **Antes:** três vezes a maior dispersão relativa entre séries, apurada na sessão de calibração mais recente e restrita
+- **Depois:** três vezes o maior desvio-padrão relativo entre séries, apurado na sessão de calibração mais recente e restrito
 
 ### 5.1 (parágrafos e tabelas novos, D-60)
 
