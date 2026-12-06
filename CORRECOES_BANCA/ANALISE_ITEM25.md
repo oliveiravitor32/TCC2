@@ -174,6 +174,8 @@ A conferência de A1 e A2 foi feita por comandos avulsos. Se os autores aprovare
 - 25.5 a 25.8: título 6.2.5 com remissões, sem repetir a 6.3 nem o [975].
 - Última frase da banca (economia, eficiência, segurança, implantação): "economia" → "redução estimada"; 6.4 corrigida; nenhuma afirmação de segurança urbana no capítulo.
 
+> **Nota (06/12/2026, adendo à D-64):** a redação desta análise sobre a H3 ("o teste mediu o custo da contenção", limitação nova em 6.3) foi substituída a pedido dos autores. Na v102: a H3 foi formulada antes da implementação; a exigência de concordância entre observação e previsão para atenuar foi decisão de projeto durante o desenvolvimento (proteção contra o erro de contagem, 4.7); a hipótese foi avaliada como formulada e rejeitada; sem parágrafo novo em 6.3. Ver DECISOES, adendo à D-64.
+
 ## 7. O que isto muda nos itens 26, 27 e 28 (para decidir lá, não agora)
 
 - **H3 (item 27):** com A1, a hipótese, **na forma testada**, não se sustenta, mas a premissa que a motivou (antecipar a descida) não foi testada. As duas leituras possíveis no vocabulário da banca: "não sustentada" (27.3), com a justificativa de A1; ou "avaliada de maneira inconclusiva" (27.4), por o teste não poder dar resultado oposto. A IA tende à primeira, com a ressalva escrita: o resultado é claro para o sistema construído.
