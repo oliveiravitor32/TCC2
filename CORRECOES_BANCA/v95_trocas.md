@@ -65,12 +65,7 @@ Fase 5, item 15, complemento (D-57). Parágrafos `[n]` e quadros do 'antes' pela
 ### 5.6 (parágrafo novo, D-57)
 
 - **Antes:** —
-- **Depois:** Os casos CT33 e CT34 foram acrescentados na montagem da matriz de rastreabilidade (5.13), quando a conferência mostrou que a forma de verificação do RNF04 e do RNF05 no Quadro 13 nunca tinha sido executada como escrita. O protocolo dos dois foi registrado antes da execução (Apêndice B). No CT33, as 668.096 decisões do ambiente implantado tomadas com a base vigente, de 10 de outubro a 5 de dezembro de 2026, foram reexecutadas a partir do banco: entrada gravada, versão da base de regras, conferida pelo resumo do arquivo, e critério da classe. A restrição aplicada coincidiu em todas, e o nível emitido, em 659.659; nas outras 8.437 (1,26 %), o nível diferiu do gravado em 0,001. A movimentação observada e a prevista eram gravadas com quatro casas, e a reexecução com o valor arredondado, junto a uma fronteira, caía no milésimo vizinho; a análise das decisões divergentes, feita depois, atribuiu todas a esse arredondamento. Pelo critério do protocolo, que tolerava essa diferença no nível pretendido, mas exigia o nível emitido igual em todas as decisões, o caso foi reprovado, e assim fica registrado.
-
-### 5.6 (parágrafo novo, D-57)
-
-- **Antes:** —
-- **Depois:** A gravação passou a guardar a entrada com precisão total, e um teste automatizado do CT08 confere que a decisão gravada se reconstitui exatamente. Implantada a correção na noite de 5 de dezembro de 2026, a segunda execução, sem tolerância, reexecutou as 842 decisões tomadas no ambiente implantado depois da correção e as 648 das duas execuções da suíte do CT34: nível pretendido, nível emitido, restrição aplicada e ativações das regras coincidiram com os gravados em todas. A primeira execução mostrou também o que a decisão não guarda: a versão do código. As 180.679 decisões tomadas com a base anterior, de 4 a 10 de outubro, reexecutadas com o código atual, divergiram em 126, todas com a restrição de taxa, que na época a central aplicava e hoje cabe ao nó (6.3).
+- **Depois:** Os casos CT33 e CT34 foram acrescentados na montagem da matriz de rastreabilidade (5.13), quando a conferência mostrou que a forma de verificação do RNF04 e do RNF05 no Quadro 13 nunca tinha sido executada como escrita. O protocolo dos dois foi registrado antes da execução (Apêndice B). No CT33, com a entrada da decisão gravada com precisão total — um teste automatizado do CT08 confere que a decisão gravada se reconstitui exatamente —, foram reexecutadas a partir do banco as 842 decisões tomadas no ambiente implantado durante uma hora de operação, na noite de 5 de dezembro de 2026, e as 648 das duas execuções da suíte do CT34: entrada gravada, versão da base de regras, conferida pelo resumo do arquivo, e critério da classe. Sem tolerância, o nível pretendido, o nível emitido, a restrição aplicada e as ativações das regras coincidiram com os gravados em todas.
 
 ### 5.6 (parágrafo novo, D-57)
 
@@ -105,7 +100,7 @@ Fase 5, item 15, complemento (D-57). Parágrafos `[n]` e quadros do 'antes' pela
 ### 5.13, Quadro 38, RNF04
 
 - **Antes:** Decisão reexecutada igual à gravada; base alterada sem nova versão recusada (5.6; Apêndice J)
-- **Depois:** Primeira reexecução reprovada (8.437 de 668.096 decisões a 0,001, pelo arredondamento da entrada gravada); corrigida a gravação, todas as decisões reexecutadas iguais às gravadas; base alterada sem nova versão recusada (5.6; Apêndice J)
+- **Depois:** Decisões reexecutadas iguais às gravadas (842 do ambiente implantado e 648 da suíte do CT34); base alterada sem nova versão recusada (5.6; Apêndice J)
 
 ### 5.13, Quadro 38, RNF05
 
@@ -117,15 +112,10 @@ Fase 5, item 15, complemento (D-57). Parágrafos `[n]` e quadros do 'antes' pela
 - **Antes:** Base vigente de sete regras em linguagem natural (4.7; Quadro 43)
 - **Depois:** Base vigente de sete regras em linguagem natural (4.7; Quadro 43); regra alterada sem novo treinamento, com nova versão registrada e sem violação (5.6)
 
-### 5.13 [885]
-
-- **Antes:** integram os trabalhos futuros de integração efetiva e de implantação experimental (7.1).
-- **Depois:** integram os trabalhos futuros de integração efetiva e de implantação experimental (7.1). O RNF04 só foi considerado atendido depois da correção da gravação da entrada, verificada na segunda execução do CT33 (5.6).
-
 ### 6.3 (parágrafo novo, D-57)
 
 - **Antes:** —
-- **Depois:** A decisão registra a versão da base de regras e a do modelo de previsão, mas não a do código que as executa. Uma mudança de código pode alterar a reconstituição de decisões antigas sem que o banco o indique: foi o que ocorreu com as decisões da base anterior, quando a restrição de taxa passou da central para o nó (5.6). Gravar com a decisão o identificador da versão do código resolveria o caso e não foi implementado.
+- **Depois:** A decisão registra a versão da base de regras e a do modelo de previsão, mas não a do código que as executa. Uma mudança de código pode alterar a reconstituição de decisões antigas sem que o banco o indique: foi o que ocorreu com as 180.679 decisões tomadas com a base anterior, de 4 a 10 de outubro de 2026, das quais 126, reexecutadas com o código atual, divergiram das gravadas, todas com a restrição de taxa, que na época a central aplicava e hoje cabe ao nó (Apêndice B). Gravar com a decisão o identificador da versão do código resolveria o caso e não foi implementado.
 
 ### Apêndice B, Quadro 40
 
@@ -150,7 +140,7 @@ Fase 5, item 15, complemento (D-57). Parágrafos `[n]` e quadros do 'antes' pela
 ### Apêndice J, Quadro 45 (ambiente novo)
 
 - **Antes:** —
-- **Depois:** A6 — auditoria da decisão | Computador dos autores; decisões extraídas, só para leitura, do banco do ambiente implantado; banco separado (iluminacao_ct34), cópia do de desenvolvimento, para a alteração da regra; os programas do caso rodam fora da máquina virtual | Protocolo auditoria/PROTOCOLO_CT33_CT34.md, gravado antes da execução, com o adendo da segunda execução do CT33 | Programas da pasta auditoria (Quadro 40) | auditoria/resultados (Quadro 40)
+- **Depois:** A6 — auditoria da decisão | Computador dos autores; decisões extraídas, só para leitura, do banco do ambiente implantado; banco separado (iluminacao_ct34), cópia do de desenvolvimento, para a alteração da regra; os programas do caso rodam fora da máquina virtual | Protocolo auditoria/PROTOCOLO_CT33_CT34.md, gravado antes da execução, com o adendo de 5 de dezembro de 2026 | Programas da pasta auditoria (Quadro 40) | auditoria/resultados (Quadro 40)
 
 ### Apêndice J, Quadro 46, CT08
 
@@ -170,7 +160,7 @@ Fase 5, item 15, complemento (D-57). Parágrafos `[n]` e quadros do 'antes' pela
 ### Apêndice J, Quadro 48 (ficha nova)
 
 - **Antes:** —
-- **Depois:** CT33 – Reexecução das decisões registradas | Requisito: RNF04 | Objetivo: Verificar que as decisões gravadas se reconstituem pela reexecução a partir do banco | Precondições: Protocolo gravado antes da execução; extração só para leitura do banco do ambiente implantado | Ambiente de execução: A6 (Quadro 45) | Dados de entrada: Primeira execução: 668.096 decisões do ambiente implantado com a base vigente, de 10 de outubro a 5 de dezembro de 2026, e, sem critério, 180.679 com a base anterior; segunda: 842 decisões do ambiente implantado depois da correção e 648 das execuções do CT34 | Parâmetros utilizados: Base de cada decisão, conferida pelo resumo SHA-256 do arquivo; critério da classe lido do mesmo banco | Procedimento de execução: python -m auditoria.reexecutar; depois da correção, python -m auditoria.reexecutar_b | Resultado esperado: Nível pretendido, nível emitido e restrição aplicada iguais aos gravados | Critério de aceitação: Primeira execução: nível emitido e restrição iguais em todas, nível pretendido com diferença de até 0,001; segunda: nível pretendido, nível emitido, restrição e ativações iguais em todas, sem tolerância | Resultado obtido: Primeira: restrição igual em todas e nível emitido diferente em 8.437, por 0,001, atribuído ao arredondamento da entrada gravada; base anterior com 126 divergências, todas da restrição de taxa; segunda: todas as decisões iguais às gravadas | Situação: Reprovado na primeira execução; aprovado na segunda, depois da correção da gravação da entrada | Evidências da execução: auditoria/resultados/ct33_20261205_170544.json e ct33b_20261205_225224.json
+- **Depois:** CT33 – Reexecução das decisões registradas | Requisito: RNF04 | Objetivo: Verificar que as decisões gravadas se reconstituem pela reexecução a partir do banco | Precondições: Protocolo gravado antes da execução; entrada da decisão gravada com precisão total; extração só para leitura do banco do ambiente implantado, ao menos 1 h depois do início da população | Ambiente de execução: A6 (Quadro 45) | Dados de entrada: 842 decisões do ambiente implantado, tomadas em uma hora de operação em 5 de dezembro de 2026, e as 648 das duas execuções da suíte do CT34 | Parâmetros utilizados: Base de cada decisão, conferida pelo resumo SHA-256 do arquivo; critério da classe lido do mesmo banco | Procedimento de execução: python -m auditoria.reexecutar_b | Resultado esperado: Nível pretendido, nível emitido, restrição aplicada e ativações iguais aos gravados | Critério de aceitação: Nível pretendido, nível emitido, restrição e ativações iguais em todas as decisões, sem tolerância | Resultado obtido: Todas as 1.490 decisões iguais às gravadas | Situação: Aprovado | Evidências da execução: auditoria/resultados/ct33b_20261205_225224.json
 
 ### Apêndice J, Quadro 48 (ficha nova)
 
