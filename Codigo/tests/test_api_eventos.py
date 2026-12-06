@@ -612,6 +612,20 @@ def test_log_de_validacao_registra_o_motivo(cliente, linhas_de_log):
     assert any("recusado" in l and "pessoas_media" in l for l in linhas_de_log)
 
 
+@pytest.mark.parametrize("ip, rede", [
+    ("200.150.10.77", "200.150.10.0/24"),
+    ("2804:14c:5b41:8000:1234:5678:9abc:def0", "2804:14c:5b41::/48"),
+    ("::ffff:200.150.10.77", "200.150.10.0/24"),
+    ("nao-e-ip", "-"),
+])
+def test_log_guarda_so_a_rede_e_nao_o_ip(cliente, com_chave, linhas_de_log, ip, rede):
+    """O IP pode ser dado pessoal (LGPD, item 23): o log leva so a rede de quem chamou."""
+    r = cliente.post("/eventos", json=MOV, headers={"X-Chave-Api": "tentativa-123", "X-Forwarded-For": ip})
+    assert r.status_code == 401
+    assert linhas_de_log and all(f"ip={rede}" in l for l in linhas_de_log if "ip=" in l)
+    assert not any(ip in l for l in linhas_de_log if ip != "nao-e-ip")
+
+
 def test_consulta_get_bem_sucedida_nao_gera_log(cliente, linhas_de_log):
     assert cliente.get("/trechos").status_code == 200
     assert linhas_de_log == []

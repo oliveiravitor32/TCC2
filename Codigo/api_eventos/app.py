@@ -16,6 +16,7 @@ com a chave publica, qualquer pessoa gravaria uma calibracao falsa.
 
 from __future__ import annotations
 
+import ipaddress
 import logging
 import os
 import time as _relogio
@@ -102,12 +103,27 @@ if not log.handlers:
     log.propagate = False
 
 
+def _rede(ip: str) -> str:
+    """Rede do endereco, sem o endereco completo: /24 no IPv4, /48 no IPv6.
+
+    O IP pode ser dado pessoal (LGPD); o log guarda so a rede, o bastante para
+    ver de onde vem uma tentativa sem chave (item 23 da banca, D-59).
+    """
+    try:
+        a = ipaddress.ip_address(ip)
+    except ValueError:
+        return "-"
+    if a.version == 6 and a.ipv4_mapped:
+        a = a.ipv4_mapped
+    return str(ipaddress.ip_network(f"{a}/{24 if a.version == 4 else 48}", strict=False))
+
+
 def _cliente(request: Request) -> str:
-    """IP de quem chamou; atras do Caddy, o primeiro de X-Forwarded-For."""
+    """Rede de quem chamou (ver _rede); atras do Caddy, o primeiro de X-Forwarded-For."""
     encaminhado = request.headers.get("x-forwarded-for")
     if encaminhado:
-        return encaminhado.split(",")[0].strip()
-    return request.client.host if request.client else "-"
+        return _rede(encaminhado.split(",")[0].strip())
+    return _rede(request.client.host) if request.client else "-"
 
 
 @asynccontextmanager
