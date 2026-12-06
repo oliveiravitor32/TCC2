@@ -1,0 +1,1122 @@
+{
+  "teste": "perda",
+  "criterio": "Em cada uma das 3 repeticoes, com parte da luz da fita bloqueada por papel e a fita acesa: (a) as leituras ficam fora da tolerancia do diagnostico, mas acima de 10 % da esperada (divergencia, e nao falha total); (b) o alerta 'perda_controle' abre na 12a leitura divergente consecutiva (ciclos = 12), e nao antes, sem alerta 'falha_total' no periodo; (c) retirado o papel, a primeira leitura volta a tolerancia e o alerta e encerrado ao processa-la (ate 15 s depois da chegada da telemetria). O ensaio e aprovado se as 3 repeticoes forem aprovadas.",
+  "aprovado": true,
+  "ponto": "BANCADA-01",
+  "tolerancia": 0.0339,
+  "ciclos_falha_total": 3,
+  "ciclos_perda_controle": 12,
+  "intervalo_s": 10.0,
+  "desvio_relogio_vm_s": -1.247,
+  "serial": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\bancada\\resultados\\diagnostico_serial_20261206_144227.log",
+  "repeticoes": [
+    {
+      "repeticao": 1,
+      "referencia": {
+        "ciclo": 1,
+        "decisao": "cd15bae3-3a22-49f4-b330-825ccd1ec954",
+        "nivel_emitido": 1.0,
+        "telemetria": {
+          "decisao_id": "cd15bae3-3a22-49f4-b330-825ccd1ec954",
+          "ponto": "BANCADA-01",
+          "medido_em": "2026-12-06T17:54:51Z",
+          "recebido_em": "2026-12-06T17:54:51.473582Z",
+          "duty": 0.5353,
+          "lux_medido": 9.96,
+          "nivel_aplicado": 1.0,
+          "nivel_antes": 0.984,
+          "lux_antes": 9.85
+        },
+        "razao": 0.996,
+        "classe": "normal",
+        "recebido_em": "2026-12-06T17:54:51.473582Z"
+      },
+      "ciclos_ate_alerta": [
+        {
+          "ciclo": 1,
+          "decisao": "391718a1-e0bc-4db9-8df5-97f54a4d6521",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "391718a1-e0bc-4db9-8df5-97f54a4d6521",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:56:27Z",
+            "recebido_em": "2026-12-06T17:56:28.040988Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:56:28.040988Z"
+        },
+        {
+          "ciclo": 2,
+          "decisao": "14d7099c-4ef1-44d6-bbc9-7419fad9fd1a",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "14d7099c-4ef1-44d6-bbc9-7419fad9fd1a",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:56:38Z",
+            "recebido_em": "2026-12-06T17:56:38.740803Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:56:38.740803Z"
+        },
+        {
+          "ciclo": 3,
+          "decisao": "85b04bac-eaa3-489b-8110-74de8ca14901",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "85b04bac-eaa3-489b-8110-74de8ca14901",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:56:47Z",
+            "recebido_em": "2026-12-06T17:56:48.050852Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:56:48.050852Z"
+        },
+        {
+          "ciclo": 4,
+          "decisao": "66fbf8ef-0fc9-4b18-899f-a89696e09661",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "66fbf8ef-0fc9-4b18-899f-a89696e09661",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:09Z",
+            "recebido_em": "2026-12-06T17:57:09.929027Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.968,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:09.929027Z"
+        },
+        {
+          "ciclo": 5,
+          "decisao": "90d4219a-bea5-42a2-a7ad-f7e5779c4c12",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "90d4219a-bea5-42a2-a7ad-f7e5779c4c12",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:14Z",
+            "recebido_em": "2026-12-06T17:57:14.801918Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:14.801918Z"
+        },
+        {
+          "ciclo": 6,
+          "decisao": "5ea1f182-0235-437e-a96a-7a24b3293d04",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "5ea1f182-0235-437e-a96a-7a24b3293d04",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:25Z",
+            "recebido_em": "2026-12-06T17:57:25.921717Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:25.921717Z"
+        },
+        {
+          "ciclo": 7,
+          "decisao": "b5415d69-dba9-433e-8823-619a717bda89",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "b5415d69-dba9-433e-8823-619a717bda89",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:35Z",
+            "recebido_em": "2026-12-06T17:57:35.285019Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:35.285019Z"
+        },
+        {
+          "ciclo": 8,
+          "decisao": "c7148c8f-a5ab-4a49-b5a2-89381af6c27e",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "c7148c8f-a5ab-4a49-b5a2-89381af6c27e",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:47Z",
+            "recebido_em": "2026-12-06T17:57:48.169913Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:48.169913Z"
+        },
+        {
+          "ciclo": 9,
+          "decisao": "20ef20df-26d2-4b3a-9ba6-b211e2639420",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "20ef20df-26d2-4b3a-9ba6-b211e2639420",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:57:55Z",
+            "recebido_em": "2026-12-06T17:57:55.399959Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:57:55.399959Z"
+        },
+        {
+          "ciclo": 10,
+          "decisao": "b89921e3-5174-4cd3-a025-a77721bc1566",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "b89921e3-5174-4cd3-a025-a77721bc1566",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:58:06Z",
+            "recebido_em": "2026-12-06T17:58:06.409650Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:58:06.409650Z"
+        },
+        {
+          "ciclo": 11,
+          "decisao": "6a7c86e2-9442-4fe7-98c7-38750fc7b995",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "6a7c86e2-9442-4fe7-98c7-38750fc7b995",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:58:15Z",
+            "recebido_em": "2026-12-06T17:58:15.511672Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:58:15.511672Z"
+        },
+        {
+          "ciclo": 12,
+          "decisao": "a8f093b7-79b3-4831-8e6f-531616972a4e",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "a8f093b7-79b3-4831-8e6f-531616972a4e",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:58:26Z",
+            "recebido_em": "2026-12-06T17:58:26.879708Z",
+            "duty": 0.5353,
+            "lux_medido": 1.36,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.36
+          },
+          "razao": 0.136,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T17:58:26.879708Z"
+        }
+      ],
+      "leituras_consecutivas_da_classe": 12,
+      "alerta": {
+        "id": 34,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.136,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T17:58:26.882383Z",
+        "encerrado_em": null
+      },
+      "ciclos_apos_restabelecer": [
+        {
+          "ciclo": 1,
+          "decisao": "1c84f058-4bea-4f57-a851-f02d32be951f",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "1c84f058-4bea-4f57-a851-f02d32be951f",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T17:59:42Z",
+            "recebido_em": "2026-12-06T17:59:42.547836Z",
+            "duty": 0.5353,
+            "lux_medido": 9.96,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 9.96
+          },
+          "razao": 0.996,
+          "classe": "normal",
+          "recebido_em": "2026-12-06T17:59:42.547836Z"
+        }
+      ],
+      "alerta_encerrado": {
+        "id": 34,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.136,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T17:58:26.882383Z",
+        "encerrado_em": "2026-12-06T17:59:42.550416Z"
+      },
+      "encerramento_apos_telemetria_s": 0.0,
+      "falha_total_no_periodo": null,
+      "como_o_papel_foi_colocado": "uma folha",
+      "tentativas_descartadas": [
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "1e149cea-052f-496d-bcac-00396f55e9d1",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "1e149cea-052f-496d-bcac-00396f55e9d1",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:50:26Z",
+                "recebido_em": "2026-12-06T17:50:27.120600Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:50:27.120600Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "ed0a54c6-4dad-40fe-be34-3e5bdcac3fd5",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "ed0a54c6-4dad-40fe-be34-3e5bdcac3fd5",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:51:15Z",
+                "recebido_em": "2026-12-06T17:51:16.106733Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:51:16.106733Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "08354fe6-0185-4906-9fa5-e56b6e305aff",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "08354fe6-0185-4906-9fa5-e56b6e305aff",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:51:50Z",
+                "recebido_em": "2026-12-06T17:51:50.771201Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:51:50.771201Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "d0dda5fd-3877-4498-afb7-a42a62af24d3",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "d0dda5fd-3877-4498-afb7-a42a62af24d3",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:52:27Z",
+                "recebido_em": "2026-12-06T17:52:28.150925Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:52:28.150925Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "c1c942ec-ccc2-4935-aa2a-586f25d0fbd8",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "c1c942ec-ccc2-4935-aa2a-586f25d0fbd8",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:53:03Z",
+                "recebido_em": "2026-12-06T17:53:03.393402Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:53:03.393402Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "f59cc17a-dd47-4539-87c0-1bf7dd9b7f42",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "f59cc17a-dd47-4539-87c0-1bf7dd9b7f42",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:53:33Z",
+                "recebido_em": "2026-12-06T17:53:34.084819Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:53:34.084819Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "7bad5c8d-d61b-468a-bcc1-3fb8feeda4c5",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "7bad5c8d-d61b-468a-bcc1-3fb8feeda4c5",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:54:05Z",
+                "recebido_em": "2026-12-06T17:54:05.647723Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:54:05.647723Z"
+            }
+          ]
+        },
+        {
+          "motivo": "o papel bloqueou DEMAIS (leitura abaixo de 10 % do esperado)",
+          "ciclos": [
+            {
+              "ciclo": 1,
+              "decisao": "f191e09c-41cd-4dc0-af9c-fa3b567efae6",
+              "nivel_emitido": 0.625,
+              "telemetria": {
+                "decisao_id": "f191e09c-41cd-4dc0-af9c-fa3b567efae6",
+                "ponto": "BANCADA-01",
+                "medido_em": "2026-12-06T17:54:37Z",
+                "recebido_em": "2026-12-06T17:54:38.132982Z",
+                "duty": 0.5353,
+                "lux_medido": 0.0,
+                "nivel_aplicado": 1.0,
+                "nivel_antes": 1.0,
+                "lux_antes": 0.0
+              },
+              "razao": 0.0,
+              "classe": "falha_total",
+              "recebido_em": "2026-12-06T17:54:38.132982Z"
+            }
+          ]
+        }
+      ],
+      "criterios": {
+        "a_leituras_da_classe": true,
+        "b_alerta_no_ciclo_previsto": true,
+        "c_primeira_leitura_normal_e_encerrado": true,
+        "b2_sem_falha_total_no_periodo": true
+      },
+      "aprovada": true
+    },
+    {
+      "repeticao": 2,
+      "referencia": {
+        "ciclo": 1,
+        "decisao": "d08c5831-dfcd-4114-9aec-7c04cdfb9bba",
+        "nivel_emitido": 1.0,
+        "telemetria": {
+          "decisao_id": "d08c5831-dfcd-4114-9aec-7c04cdfb9bba",
+          "ponto": "BANCADA-01",
+          "medido_em": "2026-12-06T18:00:41Z",
+          "recebido_em": "2026-12-06T18:00:41.315020Z",
+          "duty": 0.5353,
+          "lux_medido": 9.96,
+          "nivel_aplicado": 1.0,
+          "nivel_antes": 0.912,
+          "lux_antes": 9.17
+        },
+        "razao": 0.996,
+        "classe": "normal",
+        "recebido_em": "2026-12-06T18:00:41.315020Z"
+      },
+      "ciclos_ate_alerta": [
+        {
+          "ciclo": 1,
+          "decisao": "44f8b406-5d80-4c93-a635-d024547017cc",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "44f8b406-5d80-4c93-a635-d024547017cc",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:01:06Z",
+            "recebido_em": "2026-12-06T18:01:07.116478Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:01:07.116478Z"
+        },
+        {
+          "ciclo": 2,
+          "decisao": "51dd21cb-543c-4674-b744-4d214a3a4f2d",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "51dd21cb-543c-4674-b744-4d214a3a4f2d",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:01:17Z",
+            "recebido_em": "2026-12-06T18:01:18.249671Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:01:18.249671Z"
+        },
+        {
+          "ciclo": 3,
+          "decisao": "742132e0-1446-44f4-ae2e-eff4bda10ecb",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "742132e0-1446-44f4-ae2e-eff4bda10ecb",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:01:27Z",
+            "recebido_em": "2026-12-06T18:01:27.590794Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:01:27.590794Z"
+        },
+        {
+          "ciclo": 4,
+          "decisao": "db536e98-4dac-4a60-b309-c1b3ae7dc979",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "db536e98-4dac-4a60-b309-c1b3ae7dc979",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:01:38Z",
+            "recebido_em": "2026-12-06T18:01:38.699866Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:01:38.699866Z"
+        },
+        {
+          "ciclo": 5,
+          "decisao": "d0735cbd-54f5-42fc-81bf-5deefaa1fbe7",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "d0735cbd-54f5-42fc-81bf-5deefaa1fbe7",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:01:47Z",
+            "recebido_em": "2026-12-06T18:01:47.626772Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:01:47.626772Z"
+        },
+        {
+          "ciclo": 6,
+          "decisao": "a6a736db-54c5-41e1-956b-060904ab6bdd",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "a6a736db-54c5-41e1-956b-060904ab6bdd",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:02:13Z",
+            "recebido_em": "2026-12-06T18:02:13.875839Z",
+            "duty": 0.5353,
+            "lux_medido": 1.58,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.96,
+            "lux_antes": 1.47
+          },
+          "razao": 0.158,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:02:13.875839Z"
+        },
+        {
+          "ciclo": 7,
+          "decisao": "d8e7fc82-c202-457e-a3f1-6daa2e241757",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "d8e7fc82-c202-457e-a3f1-6daa2e241757",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:02:20Z",
+            "recebido_em": "2026-12-06T18:02:20.517726Z",
+            "duty": 0.5353,
+            "lux_medido": 1.58,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.158,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:02:20.517726Z"
+        },
+        {
+          "ciclo": 8,
+          "decisao": "e803911d-c2a8-4c96-ba86-367abfbd9874",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "e803911d-c2a8-4c96-ba86-367abfbd9874",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:02:31Z",
+            "recebido_em": "2026-12-06T18:02:31.685676Z",
+            "duty": 0.5353,
+            "lux_medido": 1.58,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.158,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:02:31.685676Z"
+        },
+        {
+          "ciclo": 9,
+          "decisao": "5e50b84d-de30-444a-bf11-5ad7ace0146a",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "5e50b84d-de30-444a-bf11-5ad7ace0146a",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:02:40Z",
+            "recebido_em": "2026-12-06T18:02:40.687674Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:02:40.687674Z"
+        },
+        {
+          "ciclo": 10,
+          "decisao": "2ba1fabe-34e6-42c4-94ef-5ad682eb48fa",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "2ba1fabe-34e6-42c4-94ef-5ad682eb48fa",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:02:51Z",
+            "recebido_em": "2026-12-06T18:02:51.713558Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:02:51.713558Z"
+        },
+        {
+          "ciclo": 11,
+          "decisao": "d7965708-161a-41aa-be17-ed85d8b0c154",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "d7965708-161a-41aa-be17-ed85d8b0c154",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:03:00Z",
+            "recebido_em": "2026-12-06T18:03:00.757849Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:03:00.757849Z"
+        },
+        {
+          "ciclo": 12,
+          "decisao": "c906644b-945b-4e5f-b98a-f61831ded7c3",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "c906644b-945b-4e5f-b98a-f61831ded7c3",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:03:11Z",
+            "recebido_em": "2026-12-06T18:03:11.741199Z",
+            "duty": 0.5353,
+            "lux_medido": 1.58,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.158,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:03:11.741199Z"
+        }
+      ],
+      "leituras_consecutivas_da_classe": 12,
+      "alerta": {
+        "id": 35,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.158,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T18:03:11.743654Z",
+        "encerrado_em": null
+      },
+      "ciclos_apos_restabelecer": [
+        {
+          "ciclo": 1,
+          "decisao": "d19172fe-4020-4a1f-b177-97baa91069cd",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "d19172fe-4020-4a1f-b177-97baa91069cd",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:04:20Z",
+            "recebido_em": "2026-12-06T18:04:20.839618Z",
+            "duty": 0.5353,
+            "lux_medido": 9.96,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 9.96
+          },
+          "razao": 0.996,
+          "classe": "normal",
+          "recebido_em": "2026-12-06T18:04:20.839618Z"
+        }
+      ],
+      "alerta_encerrado": {
+        "id": 35,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.158,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T18:03:11.743654Z",
+        "encerrado_em": "2026-12-06T18:04:20.842306Z"
+      },
+      "encerramento_apos_telemetria_s": 0.0,
+      "falha_total_no_periodo": null,
+      "como_o_papel_foi_colocado": "uma folha",
+      "tentativas_descartadas": [],
+      "criterios": {
+        "a_leituras_da_classe": true,
+        "b_alerta_no_ciclo_previsto": true,
+        "c_primeira_leitura_normal_e_encerrado": true,
+        "b2_sem_falha_total_no_periodo": true
+      },
+      "aprovada": true
+    },
+    {
+      "repeticao": 3,
+      "referencia": {
+        "ciclo": 1,
+        "decisao": "111d0b18-4c86-4aed-a568-aa6d7b120bef",
+        "nivel_emitido": 1.0,
+        "telemetria": {
+          "decisao_id": "111d0b18-4c86-4aed-a568-aa6d7b120bef",
+          "ponto": "BANCADA-01",
+          "medido_em": "2026-12-06T18:04:47Z",
+          "recebido_em": "2026-12-06T18:04:47.424700Z",
+          "duty": 0.5353,
+          "lux_medido": 9.96,
+          "nivel_aplicado": 1.0,
+          "nivel_antes": 0.96,
+          "lux_antes": 9.62
+        },
+        "razao": 0.996,
+        "classe": "normal",
+        "recebido_em": "2026-12-06T18:04:47.424700Z"
+      },
+      "ciclos_ate_alerta": [
+        {
+          "ciclo": 1,
+          "decisao": "8a739fdf-348a-4d6b-9cad-c80dd111644e",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "8a739fdf-348a-4d6b-9cad-c80dd111644e",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:05:29Z",
+            "recebido_em": "2026-12-06T18:05:29.679157Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:05:29.679157Z"
+        },
+        {
+          "ciclo": 2,
+          "decisao": "19708a1c-d978-49ec-a54d-cf639b7e33a1",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "19708a1c-d978-49ec-a54d-cf639b7e33a1",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:05:40Z",
+            "recebido_em": "2026-12-06T18:05:40.828546Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.992,
+            "lux_antes": 1.36
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:05:40.828546Z"
+        },
+        {
+          "ciclo": 3,
+          "decisao": "e9db0477-32d0-4812-be50-b8707d7480c7",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "e9db0477-32d0-4812-be50-b8707d7480c7",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:05:49Z",
+            "recebido_em": "2026-12-06T18:05:49.798960Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:05:49.798960Z"
+        },
+        {
+          "ciclo": 4,
+          "decisao": "9f452b8e-7872-4deb-a6b0-825483ce1fa5",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "9f452b8e-7872-4deb-a6b0-825483ce1fa5",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:00Z",
+            "recebido_em": "2026-12-06T18:06:00.815468Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:00.815468Z"
+        },
+        {
+          "ciclo": 5,
+          "decisao": "d9ac52d9-77b3-4385-8367-f82d7b224a65",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "d9ac52d9-77b3-4385-8367-f82d7b224a65",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:09Z",
+            "recebido_em": "2026-12-06T18:06:10.198015Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:10.198015Z"
+        },
+        {
+          "ciclo": 6,
+          "decisao": "ac691b7d-2684-4822-bf45-999a37aa2671",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "ac691b7d-2684-4822-bf45-999a37aa2671",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:20Z",
+            "recebido_em": "2026-12-06T18:06:20.878384Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.992,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:20.878384Z"
+        },
+        {
+          "ciclo": 7,
+          "decisao": "236b6b47-e2ac-40bd-940b-93c03aad9dcc",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "236b6b47-e2ac-40bd-940b-93c03aad9dcc",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:29Z",
+            "recebido_em": "2026-12-06T18:06:29.857697Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:29.857697Z"
+        },
+        {
+          "ciclo": 8,
+          "decisao": "99eded4c-a2d3-4296-b907-8b78822545e5",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "99eded4c-a2d3-4296-b907-8b78822545e5",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:40Z",
+            "recebido_em": "2026-12-06T18:06:40.906746Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:40.906746Z"
+        },
+        {
+          "ciclo": 9,
+          "decisao": "aaf2d4b7-2561-45bb-9bbf-1a12f905a01a",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "aaf2d4b7-2561-45bb-9bbf-1a12f905a01a",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:06:49Z",
+            "recebido_em": "2026-12-06T18:06:50.223459Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:06:50.223459Z"
+        },
+        {
+          "ciclo": 10,
+          "decisao": "28d09f80-7473-4f68-8190-90b29763aab8",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "28d09f80-7473-4f68-8190-90b29763aab8",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:07:11Z",
+            "recebido_em": "2026-12-06T18:07:11.607832Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.968,
+            "lux_antes": 1.36
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:07:11.607832Z"
+        },
+        {
+          "ciclo": 11,
+          "decisao": "1cf5b507-bc70-4b50-bf21-ef1b4f330f04",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "1cf5b507-bc70-4b50-bf21-ef1b4f330f04",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:07:16Z",
+            "recebido_em": "2026-12-06T18:07:16.976582Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:07:16.976582Z"
+        },
+        {
+          "ciclo": 12,
+          "decisao": "ac6ad168-3325-4b5f-b60f-0cde3e75c44c",
+          "nivel_emitido": 1.0,
+          "telemetria": {
+            "decisao_id": "ac6ad168-3325-4b5f-b60f-0cde3e75c44c",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:07:27Z",
+            "recebido_em": "2026-12-06T18:07:28.067621Z",
+            "duty": 0.5353,
+            "lux_medido": 1.47,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 0.984,
+            "lux_antes": 1.47
+          },
+          "razao": 0.147,
+          "classe": "divergente",
+          "recebido_em": "2026-12-06T18:07:28.067621Z"
+        }
+      ],
+      "leituras_consecutivas_da_classe": 12,
+      "alerta": {
+        "id": 36,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.147,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T18:07:28.069997Z",
+        "encerrado_em": null
+      },
+      "ciclos_apos_restabelecer": [
+        {
+          "ciclo": 1,
+          "decisao": "4548e1bf-92e4-4195-9b3e-459d89510c5f",
+          "nivel_emitido": 0.625,
+          "telemetria": {
+            "decisao_id": "4548e1bf-92e4-4195-9b3e-459d89510c5f",
+            "ponto": "BANCADA-01",
+            "medido_em": "2026-12-06T18:07:53Z",
+            "recebido_em": "2026-12-06T18:07:54.065442Z",
+            "duty": 0.5353,
+            "lux_medido": 10.07,
+            "nivel_aplicado": 1.0,
+            "nivel_antes": 1.0,
+            "lux_antes": 10.07
+          },
+          "razao": 1.007,
+          "classe": "normal",
+          "recebido_em": "2026-12-06T18:07:54.065442Z"
+        }
+      ],
+      "alerta_encerrado": {
+        "id": 36,
+        "ponto": "BANCADA-01",
+        "tipo": "perda_controle",
+        "razao": 0.147,
+        "tolerancia": 0.034,
+        "ciclos": 12,
+        "aberto_em": "2026-12-06T18:07:28.069997Z",
+        "encerrado_em": "2026-12-06T18:07:54.068792Z"
+      },
+      "encerramento_apos_telemetria_s": 0.0,
+      "falha_total_no_periodo": null,
+      "como_o_papel_foi_colocado": "uma folha",
+      "tentativas_descartadas": [],
+      "criterios": {
+        "a_leituras_da_classe": true,
+        "b_alerta_no_ciclo_previsto": true,
+        "c_primeira_leitura_normal_e_encerrado": true,
+        "b2_sem_falha_total_no_periodo": true
+      },
+      "aprovada": true
+    }
+  ]
+}
