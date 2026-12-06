@@ -100,7 +100,7 @@ Item 9 da devolutiva (D-62): fontes, decisões e critérios dos autores identifi
 ### 4.7 [784] (9.6)
 
 - **Antes:** O restabelecimento do fluxo não está sujeito a essa limitação, o que é coerente com a função de segurança da iluminação.
-- **Depois:** A norma limita a taxa de decréscimo; não limitar o restabelecimento do fluxo é decisão de projeto dos autores, coerente com a função de segurança da iluminação.
+- **Depois:** A norma limita apenas a taxa de decréscimo (Associação Brasileira de Normas Técnicas, 2024, 6.10.2): o restabelecimento do fluxo não está sujeito a limite, o que é coerente com a função de segurança da iluminação.
 
 ### 4.7 [784] (9.6)
 
