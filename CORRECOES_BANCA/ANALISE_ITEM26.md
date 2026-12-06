@@ -1,6 +1,8 @@
 # Análise do item 26 — Avaliação individual do cumprimento dos objetivos específicos
 
 > **Decidido (D-65, 06/12/2026):** os autores aprovaram as recomendações 1 a 6 (i) parcial; b), e) e f) integrais; 7.1 nova com o Quadro 44 na v103; seis colunas; troca no Quadro 27). Aplicado na v103 (`ferramentas_docx/rev_v103.py`). Na v103, a limitação de i) diz "numa única falha induzida", sem "uma vez": os registros da bancada têm alerta de falha total também na sessão de 04/10/2026, que o texto não reporta.
+>
+> **Atualização (D-66, v104):** ensaio novo do diagnóstico na bancada aprovado (falha total 5/5, perda de controle 3/3); i) passa a **integralmente atendido** na v104.
 
 Versão de partida: **v102** (gerada, ainda não salva pelos autores). Numeração da v102.
 
