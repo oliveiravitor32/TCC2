@@ -101,3 +101,29 @@ tiveram a R7 ativa.
 
 `auditoria/resultados/ct34_<data>.json` e os relatórios das duas execuções da suíte. Programa:
 `python -m auditoria.regra_alterada`.
+
+## Adendo (05/12/2026, depois da primeira execução do CT33 e antes da segunda)
+
+Primeira execução (commit 8d84660): **reprovada** pelo critério acima. Na população principal, 8.437 das 668.096
+decisões (1,26 %) tiveram o nível reexecutado diferente do gravado em 0,001; restrição igual em todas. O diagnóstico
+(`auditoria/diagnostico_ct33.py`, feito depois) atribuiu as 8.437 ao arredondamento da observada e da prevista,
+gravadas com 4 casas. Na população secundária (v4-volume), 126 decisões divergiram, todas com a restrição de taxa,
+que na época era aplicada pela central. O resultado da primeira execução fica registrado como veio.
+
+Decisão dos autores (opção A): corrigir a gravação e verificar de novo. Correção no commit d8baee5: a entrada passa
+a ser gravada com precisão total, e um teste automatizado (CT08) confere a reconstituição exata.
+
+### Segunda execução (CT33)
+
+- **Implantação da correção:** só o arquivo `decisao/ciclo.py` do commit d8baee5 é levado à VM (o restante do código
+  da VM é o do commit 4a16569c, que difere do d8baee5 só nesse arquivo, no serviço de decisão), com o serviço de
+  decisão reconstruído e reiniciado. O instante do reinício é registrado.
+- **População 1:** todas as decisões da VM com a base `v6-zurique` gravadas depois do reinício, até a extração, feita
+  ao menos 1 h depois do reinício.
+- **População 2:** todas as decisões das duas execuções da suíte do CT34 (base vigente e base alterada), gravadas
+  no banco `iluminacao_ct34` com o código corrigido.
+- **Procedimento:** o mesmo da primeira execução, com a base de cada decisão (`v6-zurique` ou `v6-zurique-ct34`).
+- **Critério de aceitação, sem tolerância:** nas duas populações, nível pretendido, nível emitido e restrição
+  aplicada iguais aos gravados em **todas** as decisões, e ativações iguais com as 4 casas gravadas. Qualquer
+  divergência reprova e é reportada.
+- **Registro:** `auditoria/resultados/ct33b_<data>.json`.
