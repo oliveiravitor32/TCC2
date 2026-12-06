@@ -1,0 +1,168 @@
+{
+  "descricao": "Conferencia posterior aos resultados, sem criterio previo e sem nova execucao (item 25, D-64)",
+  "h3": {
+    "noites_zurique": {
+      "antecipado": "avaliacao_ia_zurique_antecipado.json",
+      "reativo": "avaliacao_ia_zurique_reativo.json",
+      "base_regras": "v6-zurique",
+      "passos": 69120,
+      "entradas_diferentes": 0,
+      "passos_antecipado_abaixo_do_reativo": 0,
+      "maior_diferenca_negativa": 0.0,
+      "ciclos_em_janela_baixa": 45900,
+      "fracao_em_transicao_antecipado": 0.279,
+      "fracao_em_transicao_reativo": 0.2331
+    },
+    "suite": {
+      "antecipado": "suite_antecipado.json",
+      "reativo": "suite_reativo.json",
+      "base_regras": "v6-zurique",
+      "passos": 13440,
+      "entradas_diferentes": 0,
+      "passos_antecipado_abaixo_do_reativo": 0,
+      "maior_diferenca_negativa": 0.0,
+      "ciclos_em_janela_baixa": 5460,
+      "fracao_em_transicao_antecipado": 0.4718,
+      "fracao_em_transicao_reativo": 0.4044
+    },
+    "noites_zurique_tabela": {
+      "antecipado": "avaliacao_ia_zurique_antecipado_degraus.json",
+      "reativo": "avaliacao_ia_zurique_reativo_degraus.json",
+      "base_regras": "v6-zurique-degraus",
+      "passos": 69120,
+      "entradas_diferentes": 0,
+      "passos_antecipado_abaixo_do_reativo": 0,
+      "maior_diferenca_negativa": 0.0,
+      "ciclos_em_janela_baixa": 45900,
+      "fracao_em_transicao_antecipado": 0.223,
+      "fracao_em_transicao_reativo": 0.1607
+    },
+    "suite_tabela": {
+      "antecipado": "suite_antecipado_degraus.json",
+      "reativo": "suite_reativo_degraus.json",
+      "base_regras": "v6-zurique-degraus",
+      "passos": 13440,
+      "entradas_diferentes": 0,
+      "passos_antecipado_abaixo_do_reativo": 0,
+      "maior_diferenca_negativa": 0.0,
+      "ciclos_em_janela_baixa": 5460,
+      "fracao_em_transicao_antecipado": 0.2967,
+      "fracao_em_transicao_reativo": 0.2908
+    }
+  },
+  "verificacao": {
+    "total": {
+      "decisoes": 667200,
+      "nenhuma": 656997,
+      "piso": 0,
+      "taxa": 10203,
+      "violacoes_piso": 0,
+      "violacoes_taxa": 0,
+      "fracao_taxa": 0.0153
+    },
+    "por_arquivo": {
+      "suite_antecipado": {
+        "decisoes": 13440,
+        "nenhuma": 12899,
+        "piso": 0,
+        "taxa": 541
+      },
+      "suite_reativo": {
+        "decisoes": 13440,
+        "nenhuma": 12900,
+        "piso": 0,
+        "taxa": 540
+      },
+      "suite_antecipado_degraus": {
+        "decisoes": 13440,
+        "nenhuma": 12938,
+        "piso": 0,
+        "taxa": 502
+      },
+      "suite_reativo_degraus": {
+        "decisoes": 13440,
+        "nenhuma": 12907,
+        "piso": 0,
+        "taxa": 533
+      },
+      "avaliacao_ia_zurique_antecipado": {
+        "decisoes": 69120,
+        "nenhuma": 68380,
+        "piso": 0,
+        "taxa": 740
+      },
+      "avaliacao_ia_zurique_reativo": {
+        "decisoes": 69120,
+        "nenhuma": 68301,
+        "piso": 0,
+        "taxa": 819
+      },
+      "avaliacao_ia_zurique_antecipado_degraus": {
+        "decisoes": 69120,
+        "nenhuma": 68428,
+        "piso": 0,
+        "taxa": 692
+      },
+      "avaliacao_ia_zurique_reativo_degraus": {
+        "decisoes": 69120,
+        "nenhuma": 68291,
+        "piso": 0,
+        "taxa": 829
+      },
+      "avaliacao_ia_zurique_antecipado_media_sazonal": {
+        "decisoes": 69120,
+        "nenhuma": 68404,
+        "piso": 0,
+        "taxa": 716
+      },
+      "avaliacao_ia_suavidade_antecipado": {
+        "decisoes": 69120,
+        "nenhuma": 68560,
+        "piso": 0,
+        "taxa": 560
+      },
+      "avaliacao_ia_suavidade_antecipado_degraus": {
+        "decisoes": 69120,
+        "nenhuma": 68505,
+        "piso": 0,
+        "taxa": 615
+      },
+      "avaliacao_ia_suavidade_antecipado_degraus_histerese": {
+        "decisoes": 69120,
+        "nenhuma": 68613,
+        "piso": 0,
+        "taxa": 507
+      },
+      "avaliacao_ia_camera_antecipado": {
+        "decisoes": 11520,
+        "nenhuma": 11422,
+        "piso": 0,
+        "taxa": 98
+      },
+      "avaliacao_ia_camera_reativo": {
+        "decisoes": 11520,
+        "nenhuma": 11422,
+        "piso": 0,
+        "taxa": 98
+      },
+      "avaliacao_ia_camera_antecipado_media_sazonal": {
+        "decisoes": 11520,
+        "nenhuma": 11461,
+        "piso": 0,
+        "taxa": 59
+      },
+      "avaliacao_ia_ruido_antecipado": {
+        "decisoes": 12960,
+        "nenhuma": 11885,
+        "piso": 0,
+        "taxa": 1075
+      },
+      "avaliacao_ia_ruido_antecipado_degraus": {
+        "decisoes": 12960,
+        "nenhuma": 11681,
+        "piso": 0,
+        "taxa": 1279
+      }
+    }
+  }
+}
