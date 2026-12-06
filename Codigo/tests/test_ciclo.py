@@ -159,6 +159,28 @@ def test_volume_alto_fica_na_classe_da_via(conn, ponto):
     assert d.nivel_emitido == Decimal("1.000") and d.degrau == pytest.approx(0.0)
 
 
+@pytest.mark.parametrize("media", [0.26003, 0.43301, 1.38877, 1.47371, 1.55559])
+def test_decisao_gravada_e_reconstituida_exatamente(conn, ponto, media):
+    """RNF04 (CT33): a entrada gravada reproduz o nivel, a restricao e as ativacoes, inclusive nas rampas das
+    funcoes de pertinencia (observada = media / 5, perto das fronteiras 0,0693 e 0,2946)."""
+    from decisao.inferencia import Entrada, inferir
+    from decisao.verificacao import verificar
+
+    volume(conn, em=T0, media=media)
+    d = decidir(conn, ponto, T0 + timedelta(seconds=1))
+    entrada, pret, emit, restr, ativ, classe = conn.execute(
+        "SELECT entrada, nivel_pretendido, nivel_emitido, restricao_aplicada, ativacoes, classe_codigo"
+        " FROM decisao WHERE id = %s", (d.id,)).fetchone()
+    assert entrada["observada"] == d.observada  # sem arredondar
+    momento = datetime(2026, 1, 1, 18) + timedelta(minutes=round(entrada["horas_desde_18h"] * 60))
+    r = inferir(BASE, Entrada(observada=entrada["observada"], prevista=entrada["prevista"],
+                              ocorrencia=entrada["ocorrencia"], momento=momento),
+                tuple(Decimal(str(x)) for x in entrada["niveis_classe"]))
+    v = verificar(r.nivel_pretendido, ciclo.criterio(conn, classe))
+    assert (r.nivel_pretendido, v.nivel_emitido, v.restricao_aplicada) == (pret, emit, restr)
+    assert {k: round(x, 4) for k, x in r.ativacoes.items()} == ativ
+
+
 def test_central_manda_o_alvo_e_a_rampa_fica_no_controlador(conn, ponto):
     # Item 71: a central verifica so o piso do alvo; a taxa de descida e
     # garantida pelo controlador (test_rampa.py), pela mesma regra.

@@ -634,12 +634,14 @@ def _avaliar(
         degrau = resultado.degrau
         ativacoes = {k: round(v, 4) for k, v in resultado.ativacoes.items()}
 
-    # O porque da decisao, gravado junto dela (painel e RNF04).
+    # O porque da decisao, gravado junto dela (painel e RNF04). Observada e
+    # prevista vao com precisao total: com 4 casas, a reexecucao do CT33 errava
+    # o nivel em 0,001 em 1,26 % das decisoes (auditoria/PROTOCOLO_CT33_CT34.md).
     entrada = {
         "ocorrencia": estado.ocorrencia,
         "pessoas_media_por_trecho": {str(k): v for k, v in estado.volumes.items()},
-        "observada": None if obs is None else round(obs, 4),
-        "prevista": None if previsao is None else round(previsao, 4),
+        "observada": obs,
+        "prevista": previsao,
         "horas_desde_18h": horas_desde_18h(local),
         "modo": "reativo" if reativo else "antecipado",
         "sem_dado": estado.sem_dado,

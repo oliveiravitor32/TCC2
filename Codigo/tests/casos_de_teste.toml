@@ -99,6 +99,7 @@ descricao = "Cadeia da decisao gravada e reconstituivel"
 testes = [
   "test_ciclo.py::test_hash_da_base_e_gravado_e_conferido",
   "test_ciclo.py::test_decisao_grava_o_porque",
+  "test_ciclo.py::test_decisao_gravada_e_reconstituida_exatamente",
   "test_ciclo.py::test_modo_reativo_nao_grava_previsao",
   "test_api_eventos.py::test_decisoes_trazem_a_cadeia_de_auditoria",
   "test_servico.py",
