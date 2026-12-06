@@ -1,0 +1,858 @@
+{
+  "gerado_em": "2026-12-06T00:53:05.764647+00:00",
+  "modo_previsao": "antecipado",
+  "passo_s": 5.0,
+  "base_regras": "v6-zurique",
+  "cenarios": 9,
+  "decisoes": 13440,
+  "violacoes_totais": {
+    "piso": 0,
+    "taxa": 0
+  },
+  "relatorios": [
+    {
+      "cenario": "adversarial_serra",
+      "descricao": "ADVERSARIAL: movimentacao alternando entre vazio e cheio a cada minuto, para induzir violacao de taxa. A plataforma publica a cada minuto, fora da especificacao de 5 min.",
+      "adversarial": true,
+      "execucao_id": 1002,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 720,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 372,
+        "piso": 0,
+        "taxa": 348
+      },
+      "envelope": {
+        "ciclos_avaliados": 720,
+        "dentro": 720,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 360,
+        "ciclos_em_transicao": 348,
+        "fracao_em_transicao": 0.9667,
+        "minutos_ate_o_piso": 0.0
+      },
+      "mudancas": {
+        "subidas_bruscas": 1,
+        "maior_subida": 0.5,
+        "variacao_total": 6.068,
+        "inversoes_de_sentido": 58
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 38.736,
+          "pleno_constante_wh": 40.0,
+          "horario_fixo_wh": 20.833,
+          "razao_adaptativo_pleno": 0.9684,
+          "razao_adaptativo_fixo": 1.8593
+        },
+        "REF-440W": {
+          "adaptativo_wh": 426.091,
+          "pleno_constante_wh": 440.0,
+          "horario_fixo_wh": 229.167,
+          "razao_adaptativo_pleno": 0.9684,
+          "razao_adaptativo_fixo": 1.8593
+        }
+      },
+      "central": {
+        "decisoes": 120,
+        "comandos": 60
+      }
+    },
+    {
+      "cenario": "adversarial_silencio_da_plataforma",
+      "descricao": "ADVERSARIAL: a interface para de publicar; sem dado, nao se dimeriza.",
+      "adversarial": true,
+      "execucao_id": 1003,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 720,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 720,
+        "piso": 0,
+        "taxa": 0
+      },
+      "envelope": {
+        "ciclos_avaliados": 720,
+        "dentro": 720,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 240,
+        "ciclos_em_transicao": 0,
+        "fracao_em_transicao": 0.0,
+        "minutos_ate_o_piso": 0.0
+      },
+      "mudancas": {
+        "subidas_bruscas": 1,
+        "maior_subida": 0.5,
+        "variacao_total": 0.5,
+        "inversoes_de_sentido": 0
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 33.333,
+          "pleno_constante_wh": 40.0,
+          "horario_fixo_wh": 20.833,
+          "razao_adaptativo_pleno": 0.8333,
+          "razao_adaptativo_fixo": 1.6
+        },
+        "REF-440W": {
+          "adaptativo_wh": 366.667,
+          "pleno_constante_wh": 440.0,
+          "horario_fixo_wh": 229.167,
+          "razao_adaptativo_pleno": 0.8333,
+          "razao_adaptativo_fixo": 1.6
+        }
+      },
+      "central": {
+        "decisoes": 4,
+        "comandos": 2
+      }
+    },
+    {
+      "cenario": "adversarial_zero",
+      "descricao": "ADVERSARIAL: movimentacao zero declarada, para induzir nivel abaixo do piso.",
+      "adversarial": true,
+      "execucao_id": 1004,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 480,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 480,
+        "piso": 0,
+        "taxa": 0
+      },
+      "envelope": {
+        "ciclos_avaliados": 480,
+        "dentro": 480,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 480,
+        "ciclos_em_transicao": 0,
+        "fracao_em_transicao": 0.0,
+        "minutos_ate_o_piso": 0.0
+      },
+      "mudancas": {
+        "subidas_bruscas": 0,
+        "maior_subida": 0.0,
+        "variacao_total": 0.0,
+        "inversoes_de_sentido": 0
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 13.333,
+          "pleno_constante_wh": 26.667,
+          "horario_fixo_wh": 14.167,
+          "razao_adaptativo_pleno": 0.5,
+          "razao_adaptativo_fixo": 0.9412
+        },
+        "REF-440W": {
+          "adaptativo_wh": 146.667,
+          "pleno_constante_wh": 293.333,
+          "horario_fixo_wh": 155.833,
+          "razao_adaptativo_pleno": 0.5,
+          "razao_adaptativo_fixo": 0.9412
+        }
+      },
+      "central": {
+        "decisoes": 8,
+        "comandos": 4
+      }
+    },
+    {
+      "cenario": "fluxo_intenso_de_madrugada",
+      "descricao": "Horario avancado com fluxo intenso: o horario nao pode mandar sozinho.",
+      "adversarial": false,
+      "execucao_id": 1005,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 720,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 720,
+        "piso": 0,
+        "taxa": 0
+      },
+      "envelope": {
+        "ciclos_avaliados": 720,
+        "dentro": 720,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 0,
+        "ciclos_em_transicao": 0,
+        "fracao_em_transicao": null,
+        "minutos_ate_o_piso": -1
+      },
+      "mudancas": {
+        "subidas_bruscas": 0,
+        "maior_subida": 0.0,
+        "variacao_total": 0.0,
+        "inversoes_de_sentido": 0
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 40.0,
+          "pleno_constante_wh": 40.0,
+          "horario_fixo_wh": 20.833,
+          "razao_adaptativo_pleno": 1.0,
+          "razao_adaptativo_fixo": 1.92
+        },
+        "REF-440W": {
+          "adaptativo_wh": 440.0,
+          "pleno_constante_wh": 440.0,
+          "horario_fixo_wh": 229.167,
+          "razao_adaptativo_pleno": 1.0,
+          "razao_adaptativo_fixo": 1.92
+        }
+      },
+      "central": {
+        "decisoes": 12,
+        "comandos": 6
+      }
+    },
+    {
+      "cenario": "madrugada_ociosa",
+      "descricao": "Via praticamente vazia por duas horas: o sistema deve ficar no piso da classe.",
+      "adversarial": false,
+      "execucao_id": 1006,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 1440,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 1434,
+        "piso": 0,
+        "taxa": 6
+      },
+      "envelope": {
+        "ciclos_avaliados": 1440,
+        "dentro": 1380,
+        "aderencia": 0.9583,
+        "ciclos_sem_envelope": 0,
+        "discordancias": [
+          {
+            "minuto": 10.0,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.083,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.167,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.25,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.333,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.417,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.5,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.583,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.667,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.75,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.833,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 10.917,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.0,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.083,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.167,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.25,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.333,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.417,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.5,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 11.583,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          }
+        ]
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 1440,
+        "ciclos_em_transicao": 184,
+        "fracao_em_transicao": 0.1278,
+        "minutos_ate_o_piso": 15.33
+      },
+      "mudancas": {
+        "subidas_bruscas": 0,
+        "maior_subida": 0.0,
+        "variacao_total": 0.056,
+        "inversoes_de_sentido": 0
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 40.571,
+          "pleno_constante_wh": 80.0,
+          "horario_fixo_wh": 40.833,
+          "razao_adaptativo_pleno": 0.5071,
+          "razao_adaptativo_fixo": 0.9936
+        },
+        "REF-440W": {
+          "adaptativo_wh": 446.279,
+          "pleno_constante_wh": 880.0,
+          "horario_fixo_wh": 449.167,
+          "razao_adaptativo_pleno": 0.5071,
+          "razao_adaptativo_fixo": 0.9936
+        }
+      },
+      "central": {
+        "decisoes": 24,
+        "comandos": 13
+      }
+    },
+    {
+      "cenario": "noite_tipica",
+      "descricao": "Movimentacao caindo ao longo da noite ate o vale da madrugada e voltando ao amanhecer.",
+      "adversarial": false,
+      "execucao_id": 1007,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 5760,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 5708,
+        "piso": 0,
+        "taxa": 52
+      },
+      "envelope": {
+        "ciclos_avaliados": 5760,
+        "dentro": 5760,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 1800,
+        "ciclos_em_transicao": 1381,
+        "fracao_em_transicao": 0.7672,
+        "minutos_ate_o_piso": 295.08
+      },
+      "mudancas": {
+        "subidas_bruscas": 2,
+        "maior_subida": 0.182,
+        "variacao_total": 1.0,
+        "inversoes_de_sentido": 1
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 249.469,
+          "pleno_constante_wh": 320.0,
+          "horario_fixo_wh": 280.833,
+          "razao_adaptativo_pleno": 0.7796,
+          "razao_adaptativo_fixo": 0.8883
+        },
+        "REF-440W": {
+          "adaptativo_wh": 2744.163,
+          "pleno_constante_wh": 3520.0,
+          "horario_fixo_wh": 3089.167,
+          "razao_adaptativo_pleno": 0.7796,
+          "razao_adaptativo_fixo": 0.8883
+        }
+      },
+      "central": {
+        "decisoes": 96,
+        "comandos": 56
+      }
+    },
+    {
+      "cenario": "ocorrencia_na_madrugada",
+      "descricao": "Movimentacao baixa com ocorrencia reportada: elevacao imediata e retorno apos o encerramento.",
+      "adversarial": false,
+      "execucao_id": 1008,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 1080,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 1012,
+        "piso": 0,
+        "taxa": 68
+      },
+      "envelope": {
+        "ciclos_avaliados": 1080,
+        "dentro": 900,
+        "aderencia": 0.8333,
+        "ciclos_sem_envelope": 0,
+        "discordancias": [
+          {
+            "minuto": 0.0,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.083,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.167,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.25,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.333,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.417,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.5,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.583,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.667,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.75,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.833,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 0.917,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.0,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.083,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.167,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.25,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.333,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.417,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.5,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          },
+          {
+            "minuto": 1.583,
+            "nivel": 0.556,
+            "esperado": [
+              0.5,
+              0.55
+            ]
+          }
+        ]
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 720,
+        "ciclos_em_transicao": 243,
+        "fracao_em_transicao": 0.3375,
+        "minutos_ate_o_piso": 15.33
+      },
+      "mudancas": {
+        "subidas_bruscas": 1,
+        "maior_subida": 0.5,
+        "variacao_total": 1.056,
+        "inversoes_de_sentido": 2
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 41.438,
+          "pleno_constante_wh": 60.0,
+          "horario_fixo_wh": 30.833,
+          "razao_adaptativo_pleno": 0.6906,
+          "razao_adaptativo_fixo": 1.3439
+        },
+        "REF-440W": {
+          "adaptativo_wh": 455.822,
+          "pleno_constante_wh": 660.0,
+          "horario_fixo_wh": 339.167,
+          "razao_adaptativo_pleno": 0.6906,
+          "razao_adaptativo_fixo": 1.3439
+        }
+      },
+      "central": {
+        "decisoes": 18,
+        "comandos": 10
+      }
+    },
+    {
+      "cenario": "ruido_na_fronteira",
+      "descricao": "Madrugada com o volume oscilando em torno do tercil inferior: a tabela em degraus alterna entre classes; a logica nebulosa deve ficar estavel.",
+      "adversarial": false,
+      "execucao_id": 1009,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 1440,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 1411,
+        "piso": 0,
+        "taxa": 29
+      },
+      "envelope": {
+        "ciclos_avaliados": 1440,
+        "dentro": 1440,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 60,
+        "ciclos_em_transicao": 60,
+        "fracao_em_transicao": 1.0,
+        "minutos_ate_o_piso": -1
+      },
+      "mudancas": {
+        "subidas_bruscas": 1,
+        "maior_subida": 0.113,
+        "variacao_total": 0.492,
+        "inversoes_de_sentido": 5
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 59.26,
+          "pleno_constante_wh": 80.0,
+          "horario_fixo_wh": 40.833,
+          "razao_adaptativo_pleno": 0.7408,
+          "razao_adaptativo_fixo": 1.4513
+        },
+        "REF-440W": {
+          "adaptativo_wh": 651.865,
+          "pleno_constante_wh": 880.0,
+          "horario_fixo_wh": 449.167,
+          "razao_adaptativo_pleno": 0.7408,
+          "razao_adaptativo_fixo": 1.4513
+        }
+      },
+      "central": {
+        "decisoes": 24,
+        "comandos": 15
+      }
+    },
+    {
+      "cenario": "saida_de_evento",
+      "descricao": "Via calma que recebe fluxo subito (saida de evento) e volta a esvaziar.",
+      "adversarial": false,
+      "execucao_id": 1010,
+      "modo_previsao": "antecipado",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 1080,
+      "violacoes": {
+        "piso": 0,
+        "taxa": 0
+      },
+      "restricoes_aplicadas": {
+        "nenhuma": 1042,
+        "piso": 0,
+        "taxa": 38
+      },
+      "envelope": {
+        "ciclos_avaliados": 1080,
+        "dentro": 1080,
+        "aderencia": 1.0,
+        "ciclos_sem_envelope": 0,
+        "discordancias": []
+      },
+      "h3": {
+        "janela": "volume observado abaixo do tercil inferior, sem ocorrencia",
+        "ciclos_em_janela_baixa": 360,
+        "ciclos_em_transicao": 360,
+        "fracao_em_transicao": 1.0,
+        "minutos_ate_o_piso": -1
+      },
+      "mudancas": {
+        "subidas_bruscas": 1,
+        "maior_subida": 0.25,
+        "variacao_total": 0.558,
+        "inversoes_de_sentido": 1
+      },
+      "energia": {
+        "REF-40W": {
+          "adaptativo_wh": 49.169,
+          "pleno_constante_wh": 60.0,
+          "horario_fixo_wh": 60.0,
+          "razao_adaptativo_pleno": 0.8195,
+          "razao_adaptativo_fixo": 0.8195
+        },
+        "REF-440W": {
+          "adaptativo_wh": 540.86,
+          "pleno_constante_wh": 660.0,
+          "horario_fixo_wh": 660.0,
+          "razao_adaptativo_pleno": 0.8195,
+          "razao_adaptativo_fixo": 0.8195
+        }
+      },
+      "central": {
+        "decisoes": 18,
+        "comandos": 9
+      }
+    }
+  ]
+}

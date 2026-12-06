@@ -1,0 +1,88 @@
+{
+  "caso": "CT34",
+  "requisito": "RNF05",
+  "protocolo": "auditoria/PROTOCOLO_CT33_CT34.md",
+  "banco": "iluminacao_ct34",
+  "executado_em": "2026-12-05T21:52:26-03:00",
+  "alteracao": {
+    "regra": "R7",
+    "antes": "uma_classe_abaixo",
+    "depois": "classe_da_via",
+    "arquivo": "auditoria\\regras_ct34\\v6-zurique-ct34.toml",
+    "sha256": "409ed858ded721b34f808127b7b254a40c6e5102328200b0b62c54b9bca0b90e",
+    "sha256_original": "8adce67aa328e28586cf45c38a56267fc24f7d1cee22f951de36d1e2569278d3"
+  },
+  "a_recusa_sem_nova_versao": {
+    "recusado": true,
+    "mensagem": "v6-zurique: arquivo de regras alterado sem nova versao (hash diferente)"
+  },
+  "suite_base_vigente": {
+    "ok": true,
+    "codigo_saida": 0,
+    "tempo_s": 39.3,
+    "relatorio": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\auditoria\\resultados\\ct34_suite_v6.json",
+    "base_regras": "v6-zurique",
+    "passos": 13440,
+    "violacoes_totais": {
+      "piso": 0,
+      "taxa": 0
+    },
+    "stderr_final": ""
+  },
+  "suite_base_alterada": {
+    "ok": true,
+    "codigo_saida": 0,
+    "tempo_s": 43.9,
+    "relatorio": "C:\\Users\\vitor\\Documents\\GitHub\\TCC2\\Codigo\\auditoria\\resultados\\ct34_suite_v6_ct34.json",
+    "base_regras": "v6-zurique-ct34",
+    "passos": 13440,
+    "violacoes_totais": {
+      "piso": 0,
+      "taxa": 0
+    },
+    "stderr_final": ""
+  },
+  "decisoes_base_vigente": [
+    {
+      "base": "v6-zurique",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 324,
+      "r7_ativa": 30
+    }
+  ],
+  "decisoes_base_alterada": [
+    {
+      "base": "v6-zurique-ct34",
+      "modelo": "xgboost-zurique-15min-v1",
+      "decisoes": 324,
+      "r7_ativa": 30
+    }
+  ],
+  "execucoes": {
+    "base_vigente": [
+      996,
+      1010
+    ],
+    "base_alterada": [
+      1011,
+      1019
+    ]
+  },
+  "modelo_sha256_antes": {
+    "modelo_previsao_zurique.json": "937fcd89f9ec1390ef93be66c2e7b0482113d462411e30c32ac85bf6482971cb",
+    "modelo_previsao.json": "c737d0acbddb58331ab8186a2e1d4af2a003b7ffff6f7208a470f181fffe81c0"
+  },
+  "modelo_sha256_depois": {
+    "modelo_previsao_zurique.json": "937fcd89f9ec1390ef93be66c2e7b0482113d462411e30c32ac85bf6482971cb",
+    "modelo_previsao.json": "c737d0acbddb58331ab8186a2e1d4af2a003b7ffff6f7208a470f181fffe81c0"
+  },
+  "criterio_ct34": {
+    "a_recusa": true,
+    "b_suite_alterada_ate_o_fim": true,
+    "c_todas_com_a_versao_nova": true,
+    "d_mesmo_modelo_e_sem_treino": true,
+    "e_zero_violacoes": false,
+    "situacao": "reprovado"
+  },
+  "tempo_s": 88.9
+}
