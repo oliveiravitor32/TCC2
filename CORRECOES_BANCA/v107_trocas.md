@@ -1452,3 +1452,43 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 65 de PENDENTES_v107.md). Pará
 - **Antes:** parágrafo vazio antes de LISTA DE QUADROS
 - **Depois:** retirado; LISTA DE QUADROS com quebra de página antes
 
+### 2.10 [419] (D-78)
+
+- **Antes:** Aqui, a percepção é uma infraestrutura já contratada e em operação, produzida
+- **Depois:** Aqui, a percepção é uma infraestrutura já contratada — seus analíticos são exigidos em contrato —, produzida
+
+### 2.11 [430] (D-78)
+
+- **Antes:** consome a saída já existente e já custeada de uma plataforma municipal
+- **Depois:** consome a saída exigida em contrato e já custeada de uma plataforma municipal
+
+### 4.3 [715] (D-78)
+
+- **Antes:** A controladora alojada na tomada normalizada reúne os quatro atributos
+- **Depois:** A controladora alojada na tomada normalizada, tal como exigida pelo Caderno de Encargos, reúne os quatro atributos
+
+### 4.3 [715] (D-78)
+
+- **Antes:** — e opera no mesmo laço fechado, recebendo comando e reportando resultado.
+- **Depois:** — e operaria no mesmo laço fechado, recebendo comando e reportando resultado.
+
+### 4.3 [716] (D-78)
+
+- **Antes:** o sistema de telegestão contratado pelo município de São Paulo a satisfaz para cada luminária.
+- **Depois:** o sistema de telegestão contratado pelo município de São Paulo a satisfaz para cada luminária, pelo que exige o Caderno de Encargos (2.4), o que não foi verificado em operação.
+
+### 4.3 [716] (D-78)
+
+- **Antes:** com perda de granularidade e sem alteração alguma na camada de decisão —
+- **Depois:** com perda de granularidade e sem alteração prevista na camada de decisão, o que não foi ensaiado —
+
+### 4.4 [741] (D-78)
+
+- **Antes:** Registrar isso é o que permite afirmar que o mecanismo demonstrado é transponível ao equipamento efetivamente instalado.
+- **Depois:** Registrar isso é o que permite afirmar que o mecanismo é transponível, em princípio, ao acionamento exigido em contrato; a conversão não foi montada nem ensaiada, e o equipamento instalado não foi verificado.
+
+### 4.4 [745] (D-78)
+
+- **Antes:** Os três diagnósticos transpõem-se:
+- **Depois:** Os três diagnósticos transpor-se-iam:
+
