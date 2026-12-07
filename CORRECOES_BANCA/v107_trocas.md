@@ -1492,3 +1492,123 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 65 de PENDENTES_v107.md). Pará
 - **Antes:** Os três diagnósticos transpõem-se:
 - **Depois:** Os três diagnósticos transpor-se-iam:
 
+### Resumo (D-79)
+
+- **Antes:** São Paulo já dispõe de câmeras que observam o uso das vias e de luminárias de intensidade regulável a distância,
+- **Depois:** São Paulo já dispõe de câmeras que observam o uso das vias e já contratou luminárias de intensidade regulável a distância,
+
+### Abstract (D-79)
+
+- **Antes:** São Paulo already has cameras that observe street use and remotely dimmable streetlights,
+- **Depois:** São Paulo already has cameras that observe street use and has contracted remotely dimmable streetlights,
+
+### Abstract (D-79, página)
+
+- **Antes:** but the two infrastructures do not communicate
+- **Depois:** but the two systems do not communicate
+
+### Abstract (D-79, página)
+
+- **Antes:** through a REST interface
+- **Depois:** via a REST interface
+
+### Abstract (D-79, página)
+
+- **Antes:** Documentary analysis indicates that the integration
+- **Depois:** Documentary analysis indicates the integration
+
+### 1.1 [279] (D-79)
+
+- **Antes:** a partir de dados urbanos que o município de São Paulo já produz.
+- **Depois:** a partir de dados urbanos cuja produção o município de São Paulo já contratou.
+
+### 1.1 [280] (D-79)
+
+- **Antes:** São Paulo dispõe hoje das duas pontas
+- **Depois:** São Paulo já contratou as duas pontas
+
+### 1.2 [284] (D-79)
+
+- **Antes:** A cidade já dispõe de câmeras que observam o uso das vias e de luminárias cuja intensidade pode ser regulada,
+- **Depois:** A cidade já dispõe de câmeras que observam o uso das vias e já contratou luminárias cuja intensidade pode ser regulada,
+
+### 1.2 [284] (D-79)
+
+- **Antes:** aproveitar essa infraestrutura já instalada
+- **Depois:** aproveitar essa infraestrutura já contratada
+
+### 1.2 [285] (D-79)
+
+- **Antes:** Em São Paulo, ambas já existem e estão documentadas
+- **Depois:** Em São Paulo, ambas estão contratadas e documentadas
+
+### 1.2 [285] (D-79)
+
+- **Antes:** e a capacidade de agir sobre a luz existe em outro, e nada, em operação, liga os dois.
+- **Depois:** e a capacidade de agir sobre a luz está contratada em outro, e não há registro público de que algo, em operação, ligue os dois.
+
+### 1.2 [287] (D-79)
+
+- **Antes:** a partir dos dados urbanos já produzidos no município
+- **Depois:** a partir dos dados urbanos cuja produção o município já contratou
+
+### 7.1 [1048] (D-79)
+
+- **Antes:** a partir dos dados urbanos já produzidos no município
+- **Depois:** a partir dos dados urbanos cuja produção o município já contratou
+
+### 1.4 [298] (D-79)
+
+- **Antes:** situada na infraestrutura efetivamente instalada no município de São Paulo
+- **Depois:** referida à infraestrutura contratada pelo município de São Paulo
+
+### 2.2 [356] (D-79)
+
+- **Antes:** passou a ser infraestrutura instalada e contratada
+- **Depois:** passou a ser infraestrutura contratada, em implantação
+
+### 2.2 [356] (D-79)
+
+- **Antes:** Trata-se de propor um uso para o que já existe.
+- **Depois:** Trata-se de propor um uso para o que já está contratado.
+
+### 2.4 [379] (D-79)
+
+- **Antes:** mas produz, por obrigação contratual, o descritor
+- **Depois:** mas deve produzir, por obrigação contratual, o descritor
+
+### 2.4 [382] (D-79)
+
+- **Antes:** A medição fina que este trabalho pressupõe não é hipótese técnica: é pressuposto de um ato regulatório vigente.
+- **Depois:** A medição no ponto de luz que a telegestão pressupõe está prevista em ato regulatório vigente.
+
+### 2.4 [384] (D-79)
+
+- **Antes:** Isso não enfraquece o argumento: reforça-o.
+- **Depois:** Isso não invalida o argumento, mas o limita ao que está contratado.
+
+### 2.6 (D-79, varredura)
+
+- **Antes:** que a plataforma municipal de monitoramento produz, por obrigação contratual,
+- **Depois:** que a plataforma municipal de monitoramento deve produzir, por obrigação contratual,
+
+### 2.10 [421] (D-79)
+
+- **Antes:** a fonte do dado, que vem de plataforma municipal já existente,
+- **Depois:** a fonte do dado, que viria de plataforma municipal já existente, aqui emulada,
+
+### 4.3 [722] (D-79)
+
+- **Antes:** A leitura do quadro responde à objeção mais provável a um trabalho desta natureza, a de que a demonstração em bancada não estabeleceria a aplicabilidade em campo.
+- **Depois:** A leitura do quadro delimita, sem afastar, a objeção mais provável a um trabalho desta natureza: a de que a demonstração em bancada não estabelece a aplicabilidade em campo.
+
+### 4.3 [723] (D-79)
+
+- **Antes:** essas divergências figuram entre as limitações e nenhuma delas incide sobre a camada avaliada
+- **Depois:** essas divergências figuram entre as limitações (6.3 e 7.10), e seu efeito sobre a camada avaliada não foi verificado
+
+### 4.7, quadro das variáveis (D-79)
+
+- **Antes:** Corresponde ao alerta automático que a plataforma municipal já produz
+- **Depois:** Corresponderia ao alerta automático previsto para a plataforma municipal (2.4)
+
