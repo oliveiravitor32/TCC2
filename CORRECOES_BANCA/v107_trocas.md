@@ -632,3 +632,803 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 65 de PENDENTES_v107.md). Pará
 - **Antes:** Programas, dados e versões que reproduzem
 - **Depois:** Programas e dados que reproduzem
 
+### Resumo (34)
+
+- **Antes:** a camada que as liga,
+- **Depois:** a camada que as ligaria,
+
+### Resumo (18)
+
+- **Antes:** uma camada de verificação que impõe o piso e a taxa máxima de redução da ABNT NBR 5101 antes de qualquer comando.
+- **Depois:** uma camada de verificação que impõe o piso da ABNT NBR 5101 antes de qualquer comando e envia ao nó a taxa máxima de redução, que ele aplica a cada passo da rampa.
+
+### Resumo (30)
+
+- **Antes:** O sistema foi avaliado numa suíte de cenários, em noites reais de contagem de pedestres e na bancada,
+- **Depois:** Sem integração com os sistemas do município e com dados urbanos emulados, o sistema foi avaliado numa suíte de cenários sintéticos, em oito noites reais de contagem de pedestres de Zurique e na bancada,
+
+### Resumo (31, 35)
+
+- **Antes:** não houve violação da norma, e a latência entre o evento e a medição foi de 1,03 s a 1,47 s.
+- **Depois:** não houve violação do piso nem da taxa de redução, e a latência entre o evento e a medição foi de 1,03 s a 1,47 s nas trinta repetições com um evento por vez.
+
+### Resumo (32, 36)
+
+- **Antes:** 37,6 % menor nas noites reais, sem nunca deixar a via 2 lux ou mais abaixo do nível pedido (déficit médio de 0,8 lux)
+- **Depois:** 37,6 % menor nas noites reais; ante a programação horária, foi 6,7 % maior na suíte e 21,4 % menor nas noites reais. O regime adaptativo nunca deixou a via 2 lux ou mais abaixo do nível pedido pelo critério dos autores (déficit médio de 0,8 lux)
+
+### Resumo (33)
+
+- **Antes:** Das três hipóteses, uma foi sustentada, uma parcialmente sustentada e a da antecipação pela previsão não foi sustentada.
+- **Depois:** Das três hipóteses, a da verificação normativa foi sustentada, a da coerência das decisões, parcialmente sustentada, e a da antecipação pela previsão não foi sustentada.
+
+### Abstract (34)
+
+- **Antes:** the layer that connects them,
+- **Depois:** the layer that would connect them,
+
+### Abstract (18)
+
+- **Antes:** a verification layer that enforces the minimum level and the maximum dimming rate of the Brazilian standard ABNT NBR 5101 before any command is issued.
+- **Depois:** a verification layer that enforces the minimum level of the Brazilian standard ABNT NBR 5101 before any command is issued and sends the maximum dimming rate to the node, which applies it at every step of the ramp.
+
+### Abstract (30)
+
+- **Antes:** The system was evaluated on a scenario suite, on real nights of pedestrian counts and on the bench,
+- **Depois:** Without integration with the city's systems and with emulated urban data, the system was evaluated on a suite of synthetic scenarios, on eight real nights of pedestrian counts from Zurich and on the bench,
+
+### Abstract (31, 35)
+
+- **Antes:** there was no violation of the standard, and the latency from event to measurement ranged from 1.03 s to 1.47 s.
+- **Depois:** there was no violation of the minimum level or of the dimming rate, and the latency from event to measurement ranged from 1.03 s to 1.47 s over thirty repetitions with one event at a time.
+
+### Abstract (32, 36)
+
+- **Antes:** 37.6% lower on real nights, without ever leaving the street 2 lux or more below the requested level (mean deficit of 0.8 lux)
+- **Depois:** 37.6% lower on real nights; compared with the fixed schedule, it was 6.7% higher in the suite and 21.4% lower on real nights. The adaptive regime never left the street 2 lux or more below the level requested by the authors' criterion (mean deficit of 0.8 lux)
+
+### Abstract (33)
+
+- **Antes:** Of the three hypotheses, one was supported, one was partially supported, and the one on anticipation by forecasting was not supported.
+- **Depois:** Of the three hypotheses, the one on normative verification was supported, the one on the coherence of decisions was partially supported, and the one on anticipation by forecasting was not supported.
+
+### 1.1 [283] (38)
+
+- **Antes:** O trabalho constrói essa ligação e a demonstra
+- **Depois:** O trabalho constrói a camada que faria essa ligação e a demonstra
+
+### 1.2 [286] (39)
+
+- **Antes:** para obter mais segurança que a atenuação por horário fixo e menos consumo que o fluxo pleno.
+- **Depois:** para obter luz mais aderente ao uso da via que a atenuação por horário fixo, sem transgredir a norma, e menos consumo que o fluxo pleno.
+
+### 1.3 [292] (37)
+
+- **Antes:** alimentada por dados urbanos emulados no formato que a plataforma municipal de monitoramento já é obrigada a produzir, consegue
+- **Depois:** alimentada por dados urbanos emulados, derivados do descritor que a plataforma municipal de monitoramento já é obrigada a produzir, no formato especificado neste trabalho, consegue
+
+### 1.4 [301] (40)
+
+- **Antes:** é auditável decisão a decisão e não pode transgredir os limites da ABNT NBR 5101, porque
+- **Depois:** é auditável decisão a decisão e não transgrediu os limites de dimerização da ABNT NBR 5101 em nenhuma decisão avaliada (5.4), porque
+
+### 1.4 [302] (38)
+
+- **Antes:** constrói a camada de decisão que a realiza
+- **Depois:** constrói a camada de decisão que a realizaria
+
+### 1.4 [303] (66)
+
+- **Antes:** Delimita-se o tema a um nó único,
+- **Depois:** Delimita-se o tema a um nó físico único,
+
+### 1.4 [303] (66)
+
+- **Antes:** controle coordenado de múltiplas luminárias,
+- **Depois:** controle coordenado entre pontos de luz vizinhos,
+
+### Quadro 1, técnica experimental (41)
+
+- **Antes:** Fluxo completo em bancada; 667.200 passos verificados sem violação; latência de 1,03 s a 1,47 s; diagnóstico; retorno ao pleno na falta de comando; MQTT com TLS
+- **Depois:** Fluxo completo em bancada; verificação normativa em todas as decisões (5.4); latência do percurso (5.5); diagnóstico; retorno ao pleno na falta de comando; MQTT com TLS (5.6 e 5.11)
+
+### Quadro 1, escala municipal (41)
+
+- **Antes:** Arquitetura de referência (4.10); cerca de 170 mensagens por segundo, por cálculo; cadeia de implantação (Quadro 24)
+- **Depois:** Arquitetura de referência (4.10), dimensionada por cálculo; teste de carga em que o serviço de decisão não acompanhou o ritmo das publicações (5.6); cadeia de implantação (Quadro 24)
+
+### 1.5.1 [312] (37)
+
+- **Antes:** a partir de dados urbanos emulados no formato que a plataforma municipal de monitoramento já é obrigada a produzir, comanda
+- **Depois:** a partir de dados urbanos emulados, derivados do descritor que a plataforma municipal de monitoramento já é obrigada a produzir, no formato especificado neste trabalho, comanda
+
+### 2.7 [404] (62)
+
+- **Antes:** cada regra terá origem declarada — prescrição normativa ou critério de projeto dos autores.
+- **Depois:** cada regra terá origem declarada — prescrição normativa, literatura de previsão de demanda ou critério de projeto dos autores.
+
+### 2.7 [405] (18)
+
+- **Antes:** a taxa de variação do fluxo é garantida pela camada de verificação, e não pela continuidade da inferência
+- **Depois:** a taxa de variação do fluxo é garantida pela rampa que o nó executa com os parâmetros enviados pela camada de verificação, e não pela continuidade da inferência
+
+### 2.7 [405] (15)
+
+- **Antes:** é confrontada com essa alternativa em 4.7 e em 5.9,
+- **Depois:** é confrontada com essa alternativa em 5.9 e em 6.2.4,
+
+### 3.2 [438] (14)
+
+- **Antes:** adotada em 4.6 (3.6).
+- **Depois:** adotada em 3.3 (3.6).
+
+### 3.2.1 [446] (19)
+
+- **Antes:** e empregado na demonstração do painel e, no caso de teste CT20, como segundo ponto de luz, sem compor nenhum resultado numérico;
+- **Depois:** e empregado na demonstração do painel e nos casos de teste CT20, como segundo ponto de luz, CT31, como pontos de luz do teste de carga, e CT33, nas decisões reexecutadas, sem compor nenhum resultado de iluminação, de energia ou de previsão;
+
+### Quadro 4 (19, 67)
+
+- **Antes:** linha da demonstração sem o CT31 e o CT33; sem linha das publicações dos ensaios
+- **Depois:** demonstração com CT20, CT31 e CT33; linha nova: Publicações dos ensaios e do teste de carga (CT17, CT21 a CT26 e CT31) | Sintético; de emulação | Latência, campanha de falhas e teste de carga | 5.5, 5.6 e 5.11
+
+### 3.2.4 [459] (G1-6)
+
+- **Antes:** não é publicada (2.4 e 3.3). Avalia-se
+- **Depois:** não é publicada (2.4 e 3.3). Não se formalizou pedido de acesso a esses dados à Prefeitura. Avalia-se
+
+### 3.2.4 [460] (59)
+
+- **Antes:** Da série de outra cidade transfere-se a estrutura, e não o patamar: a forma do ciclo diário e semanal e a dependência temporal entre blocos de 15 min, que o modelo aprende sobre o nível normalizado pelo percentil 99 de cada ponto (3.3).
+- **Depois:** Da série de outra cidade aproveita-se a estrutura temporal, e não o patamar: o modelo aprende, sobre o nível normalizado pelo percentil 99 de cada ponto (3.3), a forma do ciclo diário e semanal e a dependência temporal entre blocos de 15 min da cidade de origem; se essa forma vale para uma via paulistana não foi verificado, como se expõe a seguir.
+
+### 3.2.4 [461] (59)
+
+- **Antes:** e o trabalho não supõe que coincidam com as de Zurique.
+- **Depois:** e o trabalho não supõe que coincidam com as de Zurique. Também não foram comparados o tipo de via e o uso do solo em torno dos pontos de contagem com as ruas do recorte, a duração da noite, que muda com a latitude e a estação, nem os hábitos noturnos das duas cidades.
+
+### 3.3 [465] (53, 68)
+
+- **Antes:** (Stadt Zürich, 2026): a vantagem do modelo sobre a melhor referência simples aparece na resolução de 15 min e desaparece com os mesmos dados somados por hora (5.9, Tabela 6).
+- **Depois:** (Stadt Zürich, 2026); o resultado, apresentado em 5.9 (Tabela 6), foi que a vantagem do modelo sobre a melhor referência simples aparece na resolução de 15 min e fica abaixo do critério fixado com os mesmos dados somados por hora.
+
+### 3.3 [465] (59)
+
+- **Antes:** A série mede o mesmo fenômeno que a classe P da ABNT NBR 5101 disciplina: a circulação de pedestres em via urbana.
+- **Depois:** A série registra a circulação de pedestres em via urbana, fenômeno que a classe P da ABNT NBR 5101 disciplina, medida por passagem num ponto (3.2.4).
+
+### 3.3 [469] (68)
+
+- **Antes:** Numa conferência feita depois dos resultados, com os mesmos dados e o teto elevado a 5.000 árvores, a parada atuou na iteração 2.542, e o erro absoluto médio no ano de teste caiu 0,3 %, de 0,04164 para 0,04151, e o acerto da faixa à noite passou de 91,42 % para 91,44 %; o modelo em operação foi mantido.
+- **Depois:** Uma conferência com teto maior, feita depois dos resultados, é relatada em 5.3.
+
+### Quadro 5, estratégia de treinamento (68)
+
+- **Antes:** melhor iteração 1.999 de 2.000 (teto atingido); com teto de 5.000, parada na iteração 2.542 e erro 0,3 % menor
+- **Depois:** melhor iteração 1.999 de 2.000 (teto atingido; conferência com teto de 5.000 em 5.3)
+
+### 3.5.1 [489] (27)
+
+- **Antes:** antes de expor os procedimentos das três subseções seguintes,
+- **Depois:** antes de expor os procedimentos desta e das duas subseções seguintes,
+
+### 3.5.2 [506] (G1-4)
+
+- **Antes:** os dois são centralizados na largura da parede e alinhados entre si, de modo que o conjunto do segmento com o difusor cobre aproximadamente a altura do sensor.
+- **Depois:** os dois são centralizados na largura da parede, e o conjunto do segmento com o difusor cobre aproximadamente a altura do sensor.
+
+### Quadro 9, posicionamento do sensor (G1-4)
+
+- **Antes:** centralizado, alinhado com o segmento e voltado para ele,
+- **Depois:** centralizado e voltado para o segmento,
+
+### 3.6 [536] (44)
+
+- **Antes:** Os limiares de 0,02 no déficit e de 0,1 na subida são critérios dos autores.
+- **Depois:** Os limiares de 0,02 no déficit e de 0,1 na subida são critérios dos autores; o déficit é reportado também na parcela de 2 lux ou mais, 0,2 do pleno na classe P3, limiar fixado em protocolo antes das execuções.
+
+### 3.8 [548] (51)
+
+- **Antes:** A projeção é legítima pela propriedade
+- **Depois:** A transposição para a luminária de referência é legítima pela propriedade
+
+### 3.8 [561] (51)
+
+- **Antes:** os menores valores absolutos de economia
+- **Depois:** os menores valores absolutos de redução estimada
+
+### 3.8 [562] (56)
+
+- **Antes:** e o mecanismo proposto, com a inferência nebulosa e a previsão (Tabela 4).
+- **Depois:** e o mecanismo proposto, com a inferência nebulosa e a previsão (Tabela 4); a tabela usa a mesma base de regras e a mesma previsão do mecanismo proposto, e a comparação isola só a pertinência parcial.
+
+### Quadro 11 (50)
+
+- **Antes:** Fundamentada na bancada; adotada na referência
+- **Depois:** Coerente com a calibração na bancada, sem medição da potência; adotada na referência
+
+### Quadro 12, RF04 (18)
+
+- **Antes:** Confrontar o nível pretendido com as restrições rígidas da ABNT NBR 5101 e corrigi-lo quando necessário
+- **Depois:** Confrontar o nível pretendido com o piso da ABNT NBR 5101, corrigi-lo quando necessário e enviar ao nó a taxa máxima de decréscimo
+
+### Quadro 14, RNF01 (48)
+
+- **Antes:** Nenhum comando emitido pode resultar em iluminância inferior ao piso da classe atribuída ao ponto de luz
+- **Depois:** Nenhum comando emitido pode levar o nível do ponto de luz abaixo da fração do fluxo pleno correspondente ao piso da classe atribuída
+
+### 4.2.2 [645] (57)
+
+- **Antes:** É o componente que emula a plataforma municipal e a única parte da arquitetura que não corresponde a sistema existente, condição registrada entre as limitações.
+- **Depois:** É o componente que emula a plataforma municipal: ocupa o lugar de um sistema municipal existente, condição registrada entre as limitações.
+
+### 4.2.2 [650] (28)
+
+- **Antes:** distinta dela (4.2.2) —
+- **Depois:** distinta dela —
+
+### Quadro 22, volumes (20)
+
+- **Antes:** Sintéticos, na suíte e na avaliação; simulados, na demonstração
+- **Depois:** Sintéticos, na suíte; de outra localidade (Zurique) e sintéticos, na avaliação dos componentes; simulados, na demonstração
+
+### Quadro 22, demais pontos (19)
+
+- **Antes:** Nós em software, apenas para demonstração; não entram em resultado
+- **Depois:** Nós em software, para a demonstração e para os casos CT20 e CT31; não entram em resultado de iluminação nem de energia
+
+### 4.5 [761] (G1-8)
+
+- **Antes:** a até 25 m de sua posição, distância medida no sistema de coordenadas plano da base cartográfica.
+- **Depois:** a até 25 m de sua posição, distância medida no sistema de coordenadas plano da base cartográfica; o raio é critério dos autores, escolhido para que o poste de esquina se associe aos trechos que ilumina, e a sensibilidade dos resultados a ele não foi avaliada.
+
+### 4.7 [772] (G1-7)
+
+- **Antes:** no período noturno, em que o sistema decide, 56 % dos blocos do treino ficam na faixa baixa.
+- **Depois:** no período noturno, das 18 h às 6 h, em que o sistema decide, 56 % dos blocos do treino ficam na faixa baixa.
+
+### 4.7 [774] (69)
+
+- **Antes:** Na versão que primeiro adotou os tercis de Zurique, a rampa ficou com valor fixo de 0,05, herdado da série anterior, e o volume de via vazia passou a cair dentro dela; a regra foi restabelecida depois de observado esse efeito, e a ordem é declarada.
+- **Depois:** Com os tercis de Zurique, uma versão intermediária da base usou meia largura fixa de 0,05, herdada da série anterior, que punha o volume de via vazia dentro da rampa; a base vigente retoma a regra de um quarto da faixa mais estreita.
+
+### 4.7 [775] (63)
+
+- **Antes:** condicionada à movimentação observada baixa e à ausência de ocorrência.
+- **Depois:** condicionada à movimentação observada baixa e à ausência de ocorrência; os conjuntos de madrugada e de pré-amanhecer são definidos, mas não figuram em regra da base vigente.
+
+### 4.7 [780] (62)
+
+- **Antes:** tem duas origens: as prescrições da ABNT NBR 5101 quanto aos casos em que a atenuação é vedada ou limitada, e critérios de projeto dos autores.
+- **Depois:** tem três origens: as prescrições da ABNT NBR 5101 quanto aos casos em que a atenuação é vedada ou limitada, a literatura de previsão de demanda e critérios de projeto dos autores.
+
+### 4.7 [781] (63)
+
+- **Antes:**  A faixa horária é medida em horas desde as 18 h e dividida em início da noite, madrugada e pré-amanhecer.
+- **Depois:** 
+
+### Quadro 29 (62)
+
+- **Antes:** na norma, na literatura ou no domínio
+- **Depois:** na norma, na literatura ou em critério dos autores
+
+### 4.8 [801] (21)
+
+- **Antes:** 99,8 % delas sintéticas,
+- **Depois:** 99,8 % delas simuladas,
+
+### 4.9 [808] (49)
+
+- **Antes:** e que a conformidade normativa pode ser comprovada decisão a decisão.
+- **Depois:** e que a conformidade com o piso pode ser comprovada decisão a decisão pelo registro; a da taxa, aplicada pelo nó, é comprovada pela regra de cálculo comum ao serviço e ao nó e, na bancada, pela saída da porta serial.
+
+### 4.9.1 [811] (70)
+
+- **Antes:** O Quadro 31 discrimina as entidades do banco de dados e a função de cada uma no sistema.
+- **Depois:** O Quadro 31 discrimina as entidades do banco de dados e a função de cada uma no sistema. As entidades são nomeadas pelo nome da tabela que as implementa, para rastreabilidade com o esquema.
+
+### Quadro 31, ponto_de_luz (19)
+
+- **Antes:** outros 33 postes do recorte, marcados como simulados, que não entram em resultado
+- **Depois:** outros 33 postes do recorte, marcados como simulados, que não entram em resultado de iluminação nem de energia
+
+### 5 [856] (19)
+
+- **Antes:** Nenhum resultado se apoia nos dados simulados da demonstração.
+- **Depois:** Nenhum resultado de iluminação, de energia ou de previsão se apoia nos dados simulados da demonstração; eles entram só nos casos CT20, CT31 e CT33, que verificam o funcionamento do sistema.
+
+### 5.1 [860] (26)
+
+- **Antes:** as três repetições do pleno deram a mesma leitura, e as do piso diferiram em 0,73 %.
+- **Depois:** as três repetições do pleno deram a mesma leitura, e as do piso diferiram em 0,73 %. Em todas as calibrações, a iluminância cresceu monotonamente com o ciclo de trabalho nos 33 degraus das três séries.
+
+### 5.1 [861] (G1-3)
+
+- **Antes:** Depois da sessão adotada, a calibração da caixa atual foi refeita três vezes, e a Tabela 1 reúne as cinco calibrações e as conferências feitas com cada uma. Das doze conferências, seis foram aprovadas, com razão entre a iluminância medida e a esperada de 0,981 a 1,027, e seis reprovadas, com razões de 0,18 a 1,40, uma em 10 de outubro e cinco em 22 de novembro de 2026.
+- **Depois:** Depois da sessão adotada, a calibração da caixa atual foi refeita quatro vezes, e a Tabela 1 reúne as seis calibrações e as conferências feitas com cada uma. Das quinze conferências, sete foram aprovadas, com razão entre a iluminância medida e a esperada de 0,981 a 1,027, e oito reprovadas, com razões de 0,18 a 1,40, uma em 10 de outubro, cinco em 22 de novembro e duas em 6 de dezembro de 2026. A conferência da sessão adotada para os casos CT15 a CT20 foi feita depois deles, na tarde de 10 de outubro.
+
+### 5.1 [861] (G1-3)
+
+- **Antes:** A calibração vigente desde 22 de novembro, usada
+- **Depois:** A calibração de 22 de novembro, usada
+
+### 5.1 [861] (G1-3)
+
+- **Antes:** contra 19,85 lux na calibração: o arranjo não se deslocou nesse intervalo.
+- **Depois:** contra 19,85 lux na calibração; na tarde do mesmo dia, antes do ensaio do diagnóstico (5.5), duas conferências foram reprovadas e a calibração foi refeita.
+
+### Tabela 1 (G1-3)
+
+- **Antes:** 124: 3 aprovadas (0,981 a 1,000); sem a calibração 130
+- **Depois:** 124: 3 aprovadas (0,981 a 1,000); 2 reprovadas (0,95 a 0,96); linha nova: 130 (06/12/2026) | Atual | 1,90 | 53,5; 27,5 | 1,92 | 1 aprovada (0,996 a 1,009)
+
+### Tabela 1, fonte (67)
+
+- **Antes:** Fonte: Elaborado pelos autores (2026), com os registros das sessões de calibração e de conferência.
+- **Depois:** Fonte: Elaborado pelos autores (2026), com dados coletados pelo protótipo (registros das sessões de calibração e de conferência).
+
+### 5.1 [866] (G1-3)
+
+- **Antes:** para a calibração vigente.
+- **Depois:** para a calibração de 22 de novembro de 2026, usada na campanha de 5 de dezembro.
+
+### 5.1 [866] (G1-3)
+
+- **Antes:** Nas cinco calibrações,
+- **Depois:** Nas seis calibrações,
+
+### 5.1 [866] (G1-3)
+
+- **Antes:** entre 1,9 % e 2,4 % no piso
+- **Depois:** entre 1,9 % e 2,5 % no piso
+
+### Tabela 2, título (G1-3)
+
+- **Antes:** Incerteza das leituras de iluminância na calibração vigente
+- **Depois:** Incerteza das leituras de iluminância na calibração de 22 de novembro de 2026, usada na campanha de 5 de dezembro
+
+### Tabela 2, fonte (67)
+
+- **Antes:** com os registros da calibração de 22 de novembro de 2026 e a ficha técnica do sensor
+- **Depois:** com dados coletados pelo protótipo (registros da calibração de 22 de novembro de 2026) e a ficha técnica do sensor
+
+### 5.2 [871] (70)
+
+- **Antes:** Recortou-se do GeoSampa um quarteirão do Jardim Helena, na zona leste, com 16 trechos e 36 postes.
+- **Depois:** Extraiu-se do GeoSampa um recorte de cerca de 210 m por 210 m do Jardim Helena, na zona leste, com 16 trechos e 36 registros de postes.
+
+### 5.2 [871] (16)
+
+- **Antes:** de 30 m a 100 m,
+- **Depois:** de 25 m a 178 m, metade com menos de 70 m,
+
+### Quadro 34, limitações (8, 16, 70)
+
+- **Antes:** Raio definido pelos autores; recorte de um único quarteirão; segmentos curtos, de 30 m a 100 m,
+- **Depois:** Raio definido pelos autores, sem avaliação da sensibilidade a ele; um único recorte, de cerca de 210 m por 210 m; segmentos curtos, de 25 m a 178 m, metade com menos de 70 m,
+
+### Quadro 34, datas (67)
+
+- **Antes:** carga dos postes no cadastro em 14/07/2026, conforme a data registrada no próprio cadastro
+- **Depois:** carga dos postes no cadastro em 14/07/2026, conforme a data registrada no próprio cadastro; a camada de trechos não informa data de atualização
+
+### 5.3 [878] (64)
+
+- **Antes:** O modelo supera as três referências, com erro absoluto médio 40 % menor que o da média sazonal, e menor em todos os 12 pontos.
+- **Depois:** O modelo supera as três referências, com erro absoluto médio 40 % menor que o da média sazonal, e menor em todos os 12 pontos. À noite, o erro absoluto médio do modelo foi de 0,023, contra 0,036 da semana anterior, 0,039 da média sazonal e 0,047 da persistência.
+
+### 5.3 [879] (58)
+
+- **Antes:** 87,2 % do mesmo horário na semana anterior e 84,3 % da média sazonal.
+- **Depois:** 87,2 % do mesmo horário na semana anterior e 84,3 % da média sazonal: no acerto da faixa, que é o que as regras leem, o modelo e a floresta aleatória são equivalentes.
+
+### 5.3 [879] (68)
+
+- **Antes:** O treino levou 118 s, contra 63 s da floresta aleatória.
+- **Depois:** O treino levou 118 s, contra 63 s da floresta aleatória. Como a melhor iteração ficou junto ao teto de 2.000 árvores (3.3), uma conferência feita depois dos resultados, com os mesmos dados e o teto elevado a 5.000, levou a parada a atuar na iteração 2.542: o erro absoluto médio no ano de teste caiu 0,3 %, de 0,04164 para 0,04151, e o acerto da faixa à noite passou de 91,42 % para 91,44 %; o modelo em operação foi mantido.
+
+### 5.3 [882] (G1-7)
+
+- **Antes:** A faixa baixa passou de 62,35 % para 68,31 % dos blocos,
+- **Depois:** A faixa baixa passou de 62,35 % para 68,31 % dos blocos noturnos do ano de teste, contra 56 % no treino (4.7),
+
+### 5.6 [892] (69)
+
+- **Antes:** Uma primeira reexecução no mesmo dia acusou quatro falhas, devidas ao isolamento dos testes, e não ao sistema; corrigido o isolamento, todos foram aprovados.
+- **Depois:** A execução reportada é a última do dia; nas anteriores, quatro testes falharam por falta de isolamento entre eles, e não por defeito do sistema.
+
+### 5.6 [897] (69)
+
+- **Antes:** quando a conferência mostrou que a forma de verificação do RNF04 e do RNF05 no Quadro 14 nunca tinha sido executada como escrita.
+- **Depois:** para executar a forma de verificação do RNF04 e do RNF05 prevista no Quadro 14.
+
+### 5.6 [898] (69)
+
+- **Antes:** A apuração foi refeita sobre o registro, depois de corrigido um erro na conta do critério de zero violações, sem nova execução e sem mudança do critério.
+- **Depois:** O critério de zero violações foi apurado sobre o registro da execução, com a conta corrigida depois de um erro, sem nova execução e sem mudança do critério.
+
+### 5.8 [920] (50)
+
+- **Antes:** A proporcionalidade entre luz e ciclo de trabalho adotada em 3.8 é sustentada na bancada pela calibração:
+- **Depois:** A proporcionalidade entre luz e ciclo de trabalho adotada em 3.8 é coerente, na bancada, com a calibração:
+
+### 5.8 [920] (50)
+
+- **Antes:** correspondem a 15,2 e a 14,7 lux por unidade de ciclo, diferença de 3,5 %.
+- **Depois:** correspondem a 15,2 e a 14,7 lux por unidade de ciclo, diferença de 3,5 %; a proporcionalidade entre ciclo e potência decorre da modulação e não foi medida.
+
+### Tabela 4, linha da tabela em degraus (56)
+
+- **Antes:** Adaptativo, com tabela em degraus e previsão
+- **Depois:** Adaptativo, com a mesma base em tabela de degraus e a mesma previsão
+
+### 5.9 [931] (25)
+
+- **Antes:** com 0,776 contra 0,733.
+- **Depois:** com 0,776 contra 0,733 do modelo retreinado na conferência (0,728 na Tabela 6).
+
+### 5.11 [941] (G1-5)
+
+- **Antes:** a seguinte, já com os três trechos nulos, é a rastreada.
+- **Depois:** a seguinte, já com os três trechos nulos, é a rastreada. O serviço tratou as três publicações em sequência, cada uma com a decisão de todos os pontos de luz associados ao trecho, e a rastreada foi gravada 1,5 s depois da primeira publicação; por isso a telemetria chegou 2,6 s depois da gravação do evento, acima do intervalo de 5.5, medido com um evento por repetição.
+
+### 5.11 [941] (61)
+
+- **Antes:** O ensaio foi feito à tarde, quando o relógio do serviço trata o horário como início da noite, e
+- **Depois:** O ensaio foi feito à tarde, quando o relógio do serviço trata o horário como início da noite — de dia, a faixa horária é levada ao extremo mais próximo do período noturno (4.7), e em campo a luminária estaria apagada —, e
+
+### 5.11 [941] (61)
+
+- **Antes:** e por isso é comparada ao nível então aplicado, o pleno;
+- **Depois:** e por isso é comparada ao nível então aplicado, o pleno: na descida, ela confirma o recebimento do comando e o ponto de partida, e o ponto em que a rampa termina fica registrado na telemetria do comando seguinte, como estado anterior (5.6);
+
+### Quadro 38, determinação do nível (18)
+
+- **Antes:** a camada de verificação, com piso de 0,5 e taxa de 0,1 por minuto, não corrigiu;
+- **Depois:** a camada de verificação, com piso de 0,5, não corrigiu, e a taxa de 0,1 por minuto seguiu com o comando;
+
+### Quadro 38, medição (61)
+
+- **Antes:** razão de 0,985 ao esperado, dentro da tolerância de 3,4 %
+- **Depois:** razão de 0,985 ao esperado, dentro da tolerância de 3,4 %; o fim da rampa fica registrado, como estado anterior, na telemetria do comando seguinte (5.6)
+
+### Quadro 38, fonte (67)
+
+- **Antes:** Fonte: Elaborado pelos autores (2026), com os registros da campanha de 5 de dezembro de 2026.
+- **Depois:** Fonte: Elaborado pelos autores (2026), com dados coletados pelo protótipo e dados de emulação (registros da campanha de 5 de dezembro de 2026).
+
+### Quadro 39, fonte (67)
+
+- **Antes:** Fonte: Elaborado pelos autores (2026), com os registros da campanha de 5 de dezembro de 2026 e da sessão de 10 de outubro de 2026.
+- **Depois:** Fonte: Elaborado pelos autores (2026), com dados coletados pelo protótipo e dados de emulação (registros da campanha de 5 de dezembro de 2026 e da sessão de 10 de outubro de 2026).
+
+### Quadro 41, RF04 (18)
+
+- **Antes:** Camada de verificação: piso e taxa lidos da tabela de classes
+- **Depois:** Camada de verificação: piso lido da tabela de classes; taxa enviada ao nó
+
+### Quadro 41, RNF01 (48)
+
+- **Antes:** Zero violações de piso em 667.200 passos (5.4)
+- **Depois:** Nenhum nível emitido abaixo do piso, em fração do fluxo pleno, em 667.200 passos (5.4)
+
+### Quadro 41, RNF03 (G1-5)
+
+- **Antes:** Latência de 1,03 s a 1,47 s nas trinta repetições, contra 180 s (5.5)
+- **Depois:** Latência de 1,03 s a 1,47 s nas trinta repetições, com um evento por vez, contra 180 s (5.5)
+
+### Quadro 41, RI02 (G1-5)
+
+- **Antes:** Latência máxima de 1,47 s, contra 180 s (5.5)
+- **Depois:** Latência máxima de 1,47 s nas trinta repetições, com um evento por vez, contra 180 s (5.5)
+
+### 6.1 [969] (17)
+
+- **Antes:** de 27,9 % com a previsão e de 23,3 % no modo reativo (5.9):
+- **Depois:** de 27,9 % com a previsão e de 23,3 % no modo reativo (5.9), e na suíte de cenários, de 47,2 % e 40,4 %, apurados depois, sobre os registros (Apêndice B):
+
+### 6.1 [969] (46)
+
+- **Antes:** e reduz a luz perdida quando a contagem falha no início da noite.
+- **Depois:** e reduz ligeiramente a luz perdida quando a contagem falha no início da noite (0,318 contra 0,343 do pleno, em pares sintéticos).
+
+### 6.2.1 [973] (43)
+
+- **Antes:** o regime adaptativo consome 78,6 % do horário fixo.
+- **Depois:** o regime adaptativo consome 78,6 % do horário fixo e fica mais tempo ligeiramente abaixo do nível pedido, 195 min contra 87 min, sempre a menos de 2 lux, enquanto 85 dos 87 min do horário fixo ficam 2 lux ou mais abaixo.
+
+### Quadro 42, Pasolini (24)
+
+- **Antes:** iguala a inferência nebulosa em segurança, aderência e energia (5.9)
+- **Depois:** iguala a inferência nebulosa em segurança e energia, com aderência equivalente (5.9)
+
+### 6.2.2 [980] (22)
+
+- **Antes:** a decisão foi comandada por dado que o município já produz, e não por sensoriamento próprio a implantar.
+- **Depois:** a decisão foi comandada por dado emulado, derivado do descritor que a plataforma municipal já é obrigada a produzir, e não por sensoriamento próprio a implantar.
+
+### 6.2.3 [982] (46, 55)
+
+- **Antes:** Considera-se causa comprovada experimentalmente aquela cujo fator foi isolado, por comparação controlada, em que as mesmas entradas são processadas com um único componente trocado, ou por decorrer da construção do sistema e ter sido conferida em todos os passos registrados.
+- **Depois:** Considera-se causa comprovada aquela cujo fator foi isolado por comparação controlada, em que as mesmas entradas são processadas com um único componente trocado, ou, quando decorre da construção do sistema, conferida em todos os passos registrados.
+
+### 6.2.3 [982] (46)
+
+- **Antes:** indica o que isolaria cada fator ainda não isolado.
+- **Depois:** indica o que falta verificar em cada um.
+
+### Quadro 43, cabeçalho (46)
+
+- **Antes:** O que a isolaria
+- **Depois:** O que falta verificar
+
+### Quadro 43, aderência (24)
+
+- **Antes:** com a mesma base operada como tabela, a aderência é a mesma (Tabela 4)
+- **Depois:** com a mesma base operada como tabela, a aderência é equivalente, 98,2 % com a inferência nebulosa e 100 % com a tabela (Tabela 4)
+
+### 6.2.4 [989] (45)
+
+- **Antes:** Não apresentou: reduziu a variação total e os saltos bruscos, e inverteu o sentido mais vezes (5.9).
+- **Depois:** Não apresentou: reduziu a variação total, de 19,6 para 17,4, e os saltos bruscos só de 44 para 43, e inverteu o sentido mais vezes (5.9); nas noites reais, teve mais variação total e mais inversões que a tabela.
+
+### 6.2.4 [989] (45)
+
+- **Antes:** com efeito medido na suavidade da resposta,
+- **Depois:** com efeito medido só na suavidade da resposta nos cenários de ruído,
+
+### 6.2.4 [990] (53)
+
+- **Antes:** e sua vantagem sobre as referências simples desaparece com a série horária (Tabela 6).
+- **Depois:** e sua vantagem sobre as referências simples fica abaixo do critério fixado com a série horária (Tabela 6).
+
+### 6.3 [1007] (29)
+
+- **Antes:** que o ensaio de 5.1 indica ser de cerca de catorze minutos;
+- **Depois:** que o ensaio de estabilização da caixa atual indica ser de cerca de catorze minutos (5.1);
+
+### 6.3 [1014] (51)
+
+- **Antes:** A projeção para o parque adota luminária de referência derivada dos parâmetros contratuais,
+- **Depois:** A estimativa em luminária de referência emprega luminária derivada dos parâmetros contratuais,
+
+### 6.3 [1022] (23)
+
+- **Antes:** O pior caso é luz a mais, porque
+- **Depois:** O pior caso é a atenuação indevida até a classe mínima, ou o encerramento indevido de uma ocorrência, sempre limitados pelo piso, porque
+
+### 6.3 [1022] (G1-1)
+
+- **Antes:** e é revogada após a apresentação do trabalho.
+- **Depois:** e é revogada após a apresentação do trabalho. Para a demonstração ao vivo, o painel dispõe de um modo de teste, a ser desligado após a avaliação, em que o comando leva o nó ao alvo sem a rampa; o piso continua imposto, e nenhuma decisão desse modo compõe os resultados do Capítulo 5.
+
+### 6.3 [1033] (G1-2)
+
+- **Antes:** Gravar com a decisão o identificador da versão do código resolveria o caso e não foi implementado.
+- **Depois:** Gravar com a decisão o identificador da versão do código resolveria o caso e não foi implementado. Até 5 de dezembro de 2026, a entrada da decisão era gravada com quatro casas decimais, e a reexecução dessas decisões pode diferir da gravada em 0,001 no nível; a reconstituição exata vale para as decisões gravadas depois que a entrada passou a ter precisão total (5.6).
+
+### 6.3 [1034] (53)
+
+- **Antes:** aparece em 15 min e desaparece quando a série é somada por hora (5.9, Tabela 6);
+- **Depois:** aparece em 15 min e fica abaixo do critério fixado quando a série é somada por hora (5.9, Tabela 6);
+
+### 6.3 [1036] (45)
+
+- **Antes:** O que se mediu a seu favor foi a forma da resposta junto às fronteiras, com menor variação total e menos saltos, ao lado de mais inversões de pequena amplitude, cujo efeito sobre a percepção não foi avaliado.
+- **Depois:** O que se mediu a seu favor, só nos cenários de ruído em torno das fronteiras, foi menor variação total, 17,4 contra 19,6, e um salto brusco a menos, 43 contra 44, ao lado de mais inversões de pequena amplitude, cujo efeito sobre a percepção não foi avaliado; nas noites reais, teve mais variação total e mais inversões que a tabela (Tabela 5).
+
+### 6.3 [1038] (44, 47)
+
+- **Antes:** e em pares sintéticos de falha de contagem. O déficit em relação ao nível pedido adota o critério dos tercis, que é dos autores.
+- **Depois:** e em pares sintéticos de falha de contagem. As comparações nessas noites e nesses pares não têm intervalo de confiança nem teste de significância, e diferenças pequenas entre eles não permitem afirmar efeito. O déficit em relação ao nível pedido adota o critério dos tercis, que é dos autores; o nível pedido é definido pelas mesmas classes que as regras empregam, e o déficit mede, por isso, a distância ao critério do próprio sistema adaptativo, e não a um padrão externo.
+
+### 6.4 [1044] (43, 52)
+
+- **Antes:** apareceu em todas as avaliações — 24,3 % na suíte de cenários, 37,6 % nas noites reais e 24,1 % na descida registrada em bancada —, sem violação da norma e sem deixar a via 2 lux ou mais abaixo do nível que a situação pede.
+- **Depois:** apareceu nas duas avaliações — 24,3 % na suíte de cenários e 37,6 % nas noites reais —, sem violação do piso nem da taxa e sem deixar a via 2 lux ou mais abaixo do nível que a situação pede; nas noites reais, o regime adaptativo ficou mais tempo ligeiramente abaixo desse nível que o horário fixo.
+
+### 7.2 [1052] (54)
+
+- **Antes:** A resposta é afirmativa nas condições a que a pergunta se restringe, com uma qualificação:
+- **Depois:** A resposta é afirmativa quanto à norma e à latência, e em parte quanto à coerência com o uso observado, nas condições a que a pergunta se restringe:
+
+### 7.2 [1056] (G1-5, 70)
+
+- **Antes:** P4 — A latência do percurso completo variou de 1,03 s a 1,47 s, com mediana de 1,25 s, contra o prazo de 180 s (5.5).
+- **Depois:** P4 — Nas trinta repetições, com um evento por vez, a latência do percurso completo variou de 1,03 s a 1,47 s, com mediana de 1,25 s, contra o prazo de 180 s do RNF03, tirado do Caderno de Encargos (4.1; 5.5).
+
+### 7.3 [1058] (70)
+
+- **Antes:** O objetivo geral (1.5.1) foi atingido na prova de conceito,
+- **Depois:** O objetivo geral (1.5.1) foi integralmente atendido no escopo da prova de conceito,
+
+### 7.3 [1058] (37)
+
+- **Antes:** dados urbanos emulados no formato que a plataforma de monitoramento já é obrigada a produzir foram convertidos,
+- **Depois:** dados urbanos emulados, derivados do descritor que a plataforma de monitoramento já é obrigada a produzir, no formato especificado neste trabalho, foram convertidos,
+
+### Quadro 44 c) (12)
+
+- **Antes:** 16 trechos e 35 postes associados;
+- **Depois:** 16 trechos e 34 dos 35 postes associados;
+
+### Quadro 44 f) (13)
+
+- **Antes:** cada falha provocada uma vez;
+- **Depois:** cada falha com uma execução reportada;
+
+### Quadro 44 g) (18)
+
+- **Antes:** piso e taxa lidos da tabela de classes pela camada de verificação (4.7 e 5.10)
+- **Depois:** piso lido da tabela de classes pela camada de verificação e taxa enviada ao nó (4.7 e 5.10)
+
+### Quadro 44 h) (G1-5)
+
+- **Antes:** Latência de 1,03 s a 1,47 s, com mediana de 1,25 s, contra o prazo de 180 s
+- **Depois:** Latência de 1,03 s a 1,47 s nas trinta repetições, com um evento por vez, e mediana de 1,25 s, contra o prazo de 180 s
+
+### Quadro 44 i) (70)
+
+- **Antes:** Tolerância de 3,4 % pela resolução do sensor sobre o piso
+- **Depois:** Tolerância de 3,4 %, derivada do instrumento, que na sessão adotada é dada pela resolução do sensor sobre o piso (4.4.2)
+
+### 7.4 [1064] (53)
+
+- **Antes:** a previsão superou as referências simples, mas
+- **Depois:** a previsão superou as referências simples com a série de 15 min, mas
+
+### Quadro 45, H1 (71)
+
+- **Antes:** contra 58,0 % do fluxo pleno e 72,2 % do horário fixo. A sustentação é parcial
+- **Depois:** contra 58,0 % do fluxo pleno e 72,2 % do horário fixo; o critério comparativo foi explicitado depois da execução (3.7). A sustentação é parcial
+
+### Quadro 45, H2 (42)
+
+- **Antes:** e não depende dos dados nem da técnica de decisão
+- **Depois:** e não depende dos dados nem da técnica de decisão. Os limites verificados são os de dimerização, piso e taxa; a iluminância média e a uniformidade dependem da instalação (RI01), e a aplicação da taxa pelo controlador de campo é condição de implantação
+
+### Quadro 45, H3 (17)
+
+- **Antes:** foi de 27,9 % com a previsão e de 23,3 % no modo reativo. A hipótese
+- **Depois:** foi de 27,9 % com a previsão e de 23,3 % no modo reativo; na suíte de cenários, de 47,2 % e 40,4 %, apurados depois, sobre os registros (Apêndice B). A hipótese
+
+### 7.5 [1070] (42)
+
+- **Antes:** e sim da posição da verificação no caminho do comando; ainda assim,
+- **Depois:** e sim da posição da verificação no caminho do comando; os limites que ela cobre são os de dimerização, piso e taxa, e não a iluminância média e a uniformidade, que dependem da instalação (RI01); ainda assim,
+
+### 7.6 [1072] (18)
+
+- **Antes:** nenhuma violação do piso ou da taxa em 667.200 passos verificados, por construção, com a verificação no caminho do comando (5.4).
+- **Depois:** nenhuma violação do piso ou da taxa em 667.200 passos verificados, por construção, com a verificação do piso no caminho do comando e a taxa aplicada pelo nó a cada passo da rampa (5.4).
+
+### 7.6 [1072] (G1-5)
+
+- **Antes:** com latência de 1,03 s a 1,47 s, com o nó
+- **Depois:** com latência de 1,03 s a 1,47 s nas trinta repetições, com um evento por vez, com o nó
+
+### 7.6 [1072] (43)
+
+- **Antes:** em 343 min da suíte e em 85 min das noites reais; o sistema adaptativo, em nenhum (5.9).
+- **Depois:** em 343 min da suíte e em 85 min das noites reais; o sistema adaptativo, em nenhum, embora nas noites reais tenha ficado ligeiramente abaixo dele por mais tempo, 195 min contra 87 min, sempre a menos de 2 lux (5.9).
+
+### 7.7 [1074] (22)
+
+- **Antes:** a camada de decisão que consome o dado de uma plataforma urbana concebida para outra finalidade,
+- **Depois:** a camada de decisão que consome dado no formato especificado para uma plataforma urbana concebida para outra finalidade, aqui emulada,
+
+### 7.7 [1074] (11)
+
+- **Antes:** a previsão e a pertinência parcial mostraram-se substituíveis por alternativas mais simples,
+- **Depois:** a pertinência parcial mostrou-se substituível por tabela, a previsão só se distinguiu das referências simples com série de 15 min,
+
+### 7.10 [1080] (60)
+
+- **Antes:** O diagnóstico usa sensor de iluminância, que o ponto de luz de campo não tem.
+- **Depois:** O diagnóstico usa sensor de iluminância, que o ponto de luz de campo não tem. O firmware, a tabela de calibração e o certificado da autoridade certificadora são gravados no nó por acesso físico; atualização remota, troca e revogação de credenciais e provisionamento em escala não foram implementados nem avaliados.
+
+### 7.11 [1082] (65)
+
+- **Antes:** em trechos autorizados, com grupo de controle (7.12).
+- **Depois:** em trechos autorizados, com trechos de comparação operados no regime vigente (7.12).
+
+### 7.12 [1084] (70)
+
+- **Antes:** acesso autorizado às plataformas, integração, ampliação
+- **Depois:** acesso autorizado às plataformas, integração e ajuste contratual, ampliação
+
+### 7.12 [1098] (65)
+
+- **Antes:** com grupo de controle operado no regime vigente,
+- **Depois:** com trechos de comparação operados no regime vigente,
+
+### Apêndice B [1231] (70)
+
+- **Antes:** o banco de dados e o broker iniciados
+- **Depois:** o banco de dados e o intermediário de mensagens iniciados
+
+### Quadro 47, incerteza (G1-3)
+
+- **Antes:** aquecimento_20261206_010823.csv e incerteza_20261206_013834.json.
+- **Depois:** aquecimento_20261206_010823.csv e incerteza_20261207_191617.json.
+
+### Quadro 47, conferência da H3 (17)
+
+- **Antes:** 5.4, 6.2.3 e 6.2.4 — conferência da H3
+- **Depois:** 5.4, 6.1, 6.2.3, 6.2.4 e 7.5 — conferência da H3
+
+### Quadro 49, R1 (62)
+
+- **Antes:** Domínio: a ocorrência reportada
+- **Depois:** Critério dos autores: a ocorrência reportada
+
+### Quadro 49, R7 (62)
+
+- **Antes:** Domínio: faixa horária como evidência
+- **Depois:** Critério dos autores: faixa horária como evidência
+
+### Apêndice H, Conjunto 4 (67)
+
+- **Antes:** Repositório do trabalho, pasta Codigo/bancada/resultados (Apêndice B)
+- **Depois:** Repositório público do trabalho (endereço no Apêndice B), pasta Codigo/bancada/resultados
+
+### Apêndice H, Conjunto 5 (67)
+
+- **Antes:** Cenários e envelopes fixados antes da execução; resultados no repositório público (Apêndice B)
+- **Depois:** Executada em 09/10/2026, com cenários e envelopes fixados antes da execução; resultados no repositório público (Apêndice B)
+
+### Apêndice H, Conjunto 6 (67)
+
+- **Antes:** Protocolos fixados antes de cada execução (Quadro 47)
+- **Depois:** Executados em 09/10/2026, com protocolos fixados antes de cada execução (Quadro 47)
+
+### Apêndice H, Conjunto 7 (67)
+
+- **Antes:** Geradas a cada execução, com semente fixa; execução de 18/10/2026
+- **Depois:** Geradas a cada execução, com semente fixa; reexecução de 05/12/2026
+
+### Apêndice H, Conjunto 8, critérios (19)
+
+- **Antes:** Não se aplica: não há seleção, e nenhum resultado numérico se apoia nesses dados
+- **Depois:** Não se aplica: não há seleção; nenhum resultado de iluminação, de energia ou de previsão se apoia nesses dados
+
+### Apêndice H, Conjunto 8, finalidade (19)
+
+- **Antes:** segundo ponto de luz do caso CT20 (5.6)
+- **Depois:** segundo ponto de luz do caso CT20, pontos de luz do teste de carga (CT31) e decisões reexecutadas no CT33 (5.6)
+
+### Apêndice H, Conjunto 8, limitações (19)
+
+- **Antes:** Dados inventados: nenhum resultado numérico se apoia neles, e a iluminância
+- **Depois:** Dados inventados: entram só nos casos CT20, CT31 e CT33, que verificam o funcionamento do sistema, e a iluminância
+
+### Apêndice H, Quadro 50 (67)
+
+- **Antes:** sem conjunto das publicações dos ensaios e do teste de carga
+- **Depois:** Conjunto 10 – Publicações dos ensaios e do teste de carga (CT17, CT21 a CT26 e CT31), sintético e de emulação
+
+### Quadro 43, conferências (G1-3)
+
+- **Antes:** Seis das doze conferências de bancada reprovadas (5.1)
+- **Depois:** Oito das quinze conferências de bancada reprovadas (5.1)
+
+### 4.4 [736] (66)
+
+- **Antes:** O controle coordenado de múltiplas luminárias é registrado
+- **Depois:** O controle coordenado entre pontos de luz vizinhos é registrado
+
+### 7.12 [1091] (66)
+
+- **Antes:** Estender a avaliação ao controle coordenado de múltiplas luminárias em rede (4.4 e 6.3).
+- **Depois:** Estender a avaliação ao controle coordenado entre pontos de luz vizinhos, em rede (4.4 e 6.3).
+
+### 7.6 [1072] (52)
+
+- **Antes:** com redução estimada do consumo ante o fluxo pleno em todas as avaliações (5.7 a 5.9).
+- **Depois:** com redução estimada do consumo ante o fluxo pleno na suíte e nas noites reais (5.7 a 5.9).
+
+### 6.2.4 [990] (18)
+
+- **Antes:** A camada de verificação sustenta o resultado mais robusto:
+- **Depois:** A camada de verificação, com a rampa executada pelo nó, sustenta o resultado mais robusto:
+
