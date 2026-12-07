@@ -1,6 +1,6 @@
 # Trocas da v107 (gerado por ferramentas_docx/rev_v107.py)
 
-Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 31 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
+Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 35 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
 
 ### 3.7 [542] (C69 b)
 
@@ -186,4 +186,39 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 31 de PENDENTES_v107.md). Pará
 
 - **Antes:** com redução estimada do consumo ante o fluxo pleno em todas as avaliações e sem deixar a via 2 lux ou mais abaixo do nível pedido (5.7 a 5.9).
 - **Depois:** com redução estimada do consumo ante o fluxo pleno em todas as avaliações (5.7 a 5.9).
+
+### 3.5, Quadro 8 (verificação do documento)
+
+- **Antes:** Classe P3, Tabela 7
+- **Depois:** Classe P3, Tabela 7 da ABNT NBR 5101
+
+### 4.5 [759] (verificação do documento)
+
+- **Antes:** ao piso da classe (6.10.2).
+- **Depois:** ao piso da classe, na subseção 6.10.2.
+
+### 4.7 [773] (verificação do documento)
+
+- **Antes:** imediatamente inferiores (6.10.2) —
+- **Depois:** imediatamente inferiores (ABNT NBR 5101, 6.10.2) —
+
+### 5.7, quadro (verificação do documento)
+
+- **Antes:** do pleno ao piso (6.10.2)
+- **Depois:** do pleno ao piso (ABNT NBR 5101, 6.10.2)
+
+### 6.3 [1026] (verificação do documento)
+
+- **Antes:** que a norma admite para um ponto de luz (6.10.2).
+- **Depois:** que a norma admite para um ponto de luz (ABNT NBR 5101, 6.10.2).
+
+### 4.7, Quadro 29 (verificação do documento)
+
+- **Antes:** Justificativa da escolha da lógica fuzzy
+- **Depois:** Justificativa da escolha da lógica nebulosa
+
+### Lista de siglas (verificação do documento)
+
+- **Antes:** ABCIP — Associação Brasileira das Concessionárias de Iluminação Pública
+- **Depois:** retirada (o texto usa o nome por extenso; a sigla só aparece nas referências)
 

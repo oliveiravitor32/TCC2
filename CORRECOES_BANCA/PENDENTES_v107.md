@@ -54,3 +54,15 @@ Colisões entre as trocas acima, achadas na releitura da v107; aplicadas na mesm
 29. 7.6 [1074], terceiro resultado (colide com o item 25): sai "e sem deixar a via 2 lux ou mais abaixo do nível pedido" (a frase final de 7.6 já traz isso, com os números do horário fixo).
 30. REBUTTAL, item 26 (como o item 23): "que corresponde à rejeição da hipótese H3" → "que corresponde à hipótese H3, não sustentada".
 31. 3.3 [467] (item 9): começo "Nas versões anteriores do trabalho, a camada foi treinada com a série horária" → "Na falta de série municipal, as versões anteriores do trabalho treinaram a camada com a série horária" (devolve a ligação com o parágrafo anterior, que dizia que São Paulo não publica a série).
+
+## Verificação automática do documento inteiro (06/12/2026, aprovada pelo autor: "sim"; REVISAR C105)
+
+Aplicadas na mesma v107, gerada de novo antes de os autores a abrirem no Word.
+
+32. 3.5, Quadro 8, coluna "Correspondência normativa": "Classe P3, Tabela 7" → "Classe P3, Tabela 7 da ABNT NBR 5101" (o trabalho só tem as Tabelas 1 a 6).
+33. "(6.10.2)" sem o nome da norma, que parecia remissão a seção do trabalho: 4.5 [759] "ao piso da classe (6.10.2)." → "ao piso da classe, na subseção 6.10.2." (a frase já nomeia a norma); 4.7 [773], quadro de 5.7 e 6.3 [1026] → "(ABNT NBR 5101, 6.10.2)".
+34. 4.7, Quadro 29: "Justificativa da escolha da lógica fuzzy" → "Justificativa da escolha da lógica nebulosa" (o resto do texto diz "nebulosa").
+35. Lista de siglas: ABCIP retirada (só aparece nas referências; o texto usa o nome por extenso).
+36. REBUTTAL, itens 7, 8 e 11: avisos de pendência de trabalho já feito (itens 15, 26 e 27) trocados pela remissão ao que foi feito — linhas da matriz com Quadros 41, 44 e 45 e seções 5.13, 7.2, 7.4 e 7.5; parágrafos dos itens 8 e 11 com uma frase cada sobre 7.4 (Quadro 44) e 7.5 (Quadro 45).
+37. REBUTTAL: números de subitens da devolutiva, que pareciam seções do trabalho, escritos como "(subitens 1.7 a 1.9)", com nota antes da matriz; no parágrafo do item 14, "(subitens 14.1 a 14.16 da devolutiva)"; na tabela do item 7, "Problema (subitem 7.1)" etc.
+
