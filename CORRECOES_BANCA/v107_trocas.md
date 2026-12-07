@@ -1,6 +1,6 @@
 # Trocas da v107 (gerado por ferramentas_docx/rev_v107.py)
 
-Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 35 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
+Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 63 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
 
 ### 3.7 [542] (C69 b)
 
@@ -221,4 +221,254 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 35 de PENDENTES_v107.md). Pará
 
 - **Antes:** ABCIP — Associação Brasileira das Concessionárias de Iluminação Pública
 - **Depois:** retirada (o texto usa o nome por extenso; a sigla só aparece nas referências)
+
+### Numeração de páginas (A1, verificação final)
+
+- **Antes:** começa em 14
+- **Depois:** começa em 17 (a partir da folha de rosto, sem capa e ficha)
+
+### Estilos de título 1 a 4 (A2, verificação final)
+
+- **Antes:** sem 'Manter com o próximo'
+- **Depois:** com 'Manter com o próximo'
+
+### 2.4, quadro (A3, verificação final)
+
+- **Antes:** Não publicam contagem de pedestres por via (4.6)
+- **Depois:** Não publicam contagem de pedestres por via (3.3)
+
+### 2.8 [410] (A3, verificação final)
+
+- **Antes:** sobre os próprios dados do trabalho (4.6 e 5.3)
+- **Depois:** sobre os próprios dados do trabalho (3.3 e 5.3)
+
+### 3.2 [439] (A3, verificação final)
+
+- **Antes:** por trecho de via no município (4.6)
+- **Depois:** por trecho de via no município (3.3)
+
+### 3.6 [535] (A3, verificação final)
+
+- **Antes:** é empregar a média sazonal de 4.6
+- **Depois:** é empregar a média sazonal de 3.3
+
+### 3.6 [537] (A3, verificação final)
+
+- **Antes:** da série de 15 min de Zurique (4.6)
+- **Depois:** da série de 15 min de Zurique (3.3)
+
+### 4.7 [781] (A3, verificação final)
+
+- **Antes:** a troca da série de treino (4.6)
+- **Depois:** a troca da série de treino (3.3)
+
+### 4.10 [848] (A3, verificação final)
+
+- **Antes:** contra as referências de 4.6
+- **Depois:** contra as referências de 3.3
+
+### 5.3 [879] (A3, verificação final)
+
+- **Antes:** Pelo critério de 4.6
+- **Depois:** Pelo critério de 3.3
+
+### 5.9 [922] (A3, verificação final)
+
+- **Antes:** do experimento complementar de 4.6
+- **Depois:** do experimento complementar de 3.3
+
+### 5.9 [927] (A3, verificação final)
+
+- **Antes:** o experimento que motivou a troca da série (4.6)
+- **Depois:** o experimento que motivou a troca da série (3.3)
+
+### 6.3 [1034] (A3, verificação final)
+
+- **Antes:** experimento de protocolo prévio (4.6)
+- **Depois:** experimento de protocolo prévio (3.3)
+
+### 7.12 [1086] (A3, verificação final)
+
+- **Antes:** pela especificação de interface (4.6)
+- **Depois:** pela especificação de interface (Quadro 36)
+
+### 7.12 [1087] (A3, verificação final)
+
+- **Antes:** com que incerteza (4.6 e 6.3)
+- **Depois:** com que incerteza (3.3, 4.6 e 6.3)
+
+### 5.4 [884] (A4, verificação final)
+
+- **Antes:** o que eleva a 667.200 o total de passos verificados.
+- **Depois:** o que eleva a 667.200 o total de passos verificados. Nesse total, a rampa do nó conteve a descida em 10.203 passos, cerca de 1,5 %, e a correção pelo piso não foi acionada; a contagem foi feita depois dos resultados, sobre os registros das execuções, sem nova execução.
+
+### Apêndice B, Quadro 47 (A4, verificação final)
+
+- **Antes:** 6.2.3 e 6.2.4 — conferência da H3 e das restrições
+- **Depois:** 5.4, 6.2.3 e 6.2.4 — conferência da H3 e das restrições
+
+### 6.2.5 [992] (A5, verificação final)
+
+- **Antes:** e ensaios de falha de 5.11 executados uma vez.
+- **Depois:** e ensaios de falha de 5.11 com uma execução reportada cada.
+
+### 6.3 [1032] (A5, verificação final)
+
+- **Antes:** Os ensaios de falha de 5.11 foram feitos uma vez cada,
+- **Depois:** Os ensaios de falha de 5.11 têm uma execução reportada cada,
+
+### 7.8 [1076] (A5, verificação final)
+
+- **Antes:** Os ensaios de falha foram feitos uma vez cada, e os do diagnóstico, com poucas repetições.
+- **Depois:** Os ensaios de falha têm uma execução reportada cada, e os do diagnóstico, poucas repetições.
+
+### 6.3 [1031] (A6, verificação final)
+
+- **Antes:** foi ensaiado em duas sessões de bancada (5.5, 5.6 e 5.11).
+- **Depois:** foi ensaiado em três sessões de bancada, em 10 de outubro e em 5 e 6 de dezembro de 2026 (5.5, 5.6 e 5.11).
+
+### 6.3 [999] (B1, verificação final)
+
+- **Antes:**  A verificação do invariante de segurança não padece dessa limitação, por ter critério integralmente externo.
+- **Depois:** 
+
+### 6.3 [1030] (B2, verificação final)
+
+- **Antes:** com perda de economia não quantificada.
+- **Depois:** com menor redução estimada de consumo, não quantificada.
+
+### 4.10 (B2, verificação final)
+
+- **Antes:** suspende a adaptação e, com ela, a economia,
+- **Depois:** suspende a adaptação e, com ela, a redução estimada de consumo,
+
+### 4.10 (B2, verificação final)
+
+- **Antes:** com perda de granularidade e de economia,
+- **Depois:** com perda de granularidade e menor redução estimada de consumo,
+
+### 4.2, Quadro 20 (B3, verificação final)
+
+- **Antes:** Sistema de inferência fuzzy
+- **Depois:** Sistema de inferência nebulosa
+
+### 4.7, Quadro 29 (B3, verificação final)
+
+- **Antes:** Conjuntos fuzzy
+- **Depois:** Conjuntos nebulosos
+
+### 7.2 [1052] (B4, verificação final)
+
+- **Antes:** em cenários emulados, e está por isso parcialmente sustentada (7.5).
+- **Depois:** em cenários emulados, e por isso a H1, que a afirma, é dada como parcialmente sustentada (7.5).
+
+### 7.4 [1064] (B5, verificação final)
+
+- **Antes:** O objetivo e) foi atendido com resultado negativo: a previsão superou as referências simples, e a antecipação
+- **Depois:** O objetivo e) foi atendido com resultado negativo na segunda avaliação: a previsão superou as referências simples, mas a antecipação
+
+### 6.3 [1035] (B6, verificação final)
+
+- **Antes:** O experimento com a série de 15 min de Zurique mede
+- **Depois:** O experimento que motivou a troca da série (Tabela 6) mede
+
+### 6.3 [1035] (B6, verificação final)
+
+- **Antes:** de 2016 a 2019, sem atributo de feriado, e os limiares
+- **Depois:** de 2016 a 2019, sem atributo de feriado, ao contrário do modelo em operação (3.3), e os limiares
+
+### 3.3 (B7, verificação final)
+
+- **Antes:** duas referências ingênuas — a persistência, que projeta o valor corrente, e a média sazonal, que projeta a média histórica daquela hora naquele dia da semana
+- **Depois:** três referências ingênuas — a persistência, que projeta o valor corrente, a média sazonal, que projeta a média histórica daquela hora naquele dia da semana, e o valor do mesmo horário na semana anterior
+
+### 3.3 (B7, verificação final)
+
+- **Antes:** menor na maioria dos sensores
+- **Depois:** menor na maioria dos pontos
+
+### 7.6 [1072] (B8, verificação final)
+
+- **Antes:** recusando conexão sem credencial e comando forjado (5.5 e 5.11)
+- **Depois:** recusando conexão sem credencial e comando forjado (5.5, 5.6 e 5.11)
+
+### Títulos 3.2.1–3.2.4, 4.1.1–4.1.7 e 4.2.1 (B9, verificação final)
+
+- **Antes:** 18 pt antes / 12 pt depois
+- **Depois:** 16 pt antes / 10 pt depois, como os outros títulos de terceiro nível
+
+### Título 5.11 (B10, verificação final)
+
+- **Antes:** segunda linha na margem
+- **Depois:** recuo deslocado: a segunda linha começa embaixo do F
+
+### Quadro 44 (B11, verificação final)
+
+- **Antes:** linhas presas (não dividem entre páginas)
+- **Depois:** linhas podem dividir-se
+
+### 3.3 [469] (C2a, verificação final)
+
+- **Antes:** caiu 0,3 %, de 0,0416 para 0,0415
+- **Depois:** caiu 0,3 %, de 0,04164 para 0,04151
+
+### 5.3 [882] (C2b, verificação final)
+
+- **Antes:** mudaram a faixa de 10,9 % dos blocos
+- **Depois:** mudaram a faixa de 10,94 % dos blocos
+
+### 5.3 [882] (C2b, verificação final)
+
+- **Antes:** 6,0 % passaram de média para baixa, e 5,0 %, de alta para média
+- **Depois:** 5,96 % passaram de média para baixa, e 4,98 %, de alta para média
+
+### 5.3 [882] (C2b, verificação final)
+
+- **Antes:** de 62,4 % para 68,3 % dos blocos
+- **Depois:** de 62,35 % para 68,31 % dos blocos
+
+### 5.3 [882] (C2b, verificação final)
+
+- **Antes:** de 13,8 % para 8,8 %
+- **Depois:** de 13,78 % para 8,80 %
+
+### 5.9, Tabela 6 (C2c, verificação final)
+
+- **Antes:** 91,4 % × 87,3 % (4,0 pontos
+- **Depois:** 91,35 % × 87,34 % (4,0 pontos
+
+### 5.9, Tabela 6 (C2c, verificação final)
+
+- **Antes:** 89,6 % × 87,8 % (1,8 ponto
+- **Depois:** 89,58 % × 87,82 % (1,8 ponto
+
+### 5.8 [919] (C2d, verificação final)
+
+- **Antes:** registrada pelo nó: 64 passos em 5,25 min
+- **Depois:** registrada pelo nó: 64 níveis registrados, do pleno ao piso, em 5,25 min
+
+### 6.2 [974] (C3, verificação final)
+
+- **Antes:** com dado de resolução fina: com a série de 15 min, supera a melhor delas em 4,0 pontos percentuais no acerto da faixa; somada por hora, não (Tabela 6).
+- **Depois:** com dado de resolução fina: no experimento da Tabela 6, com a série de 15 min, supera a melhor delas em 4,0 pontos percentuais no acerto da faixa; somada por hora, não.
+
+### 5.11 [941] (C4, verificação final)
+
+- **Antes:** a telemetria chegou 1,9 s depois da gravação do evento, com o estado
+- **Depois:** a telemetria chegou 1,9 s depois da gravação do evento, em execução isolada, fora da série de repetições de 5.5, com o estado
+
+### 5.6 [895] (C5, verificação final)
+
+- **Antes:** nos 16 trechos do recorte, associados a 35 pontos de luz, 33 deles simulados, em
+- **Depois:** nos 16 trechos do recorte, associados a 34 dos 35 pontos de luz cadastrados; responderam aos comandos os 33 postes simulados da frota, em
+
+### 5.6 [893] (C6, verificação final)
+
+- **Antes:** com o mesmo nó, depois de nova conferência e recalibração (sessão 115), exigidas porque a caixa havia sido deslocada.
+- **Depois:** com o mesmo nó, com a calibração conferida.
+
+### 6.2.4 [989] (C7, verificação final)
+
+- **Antes:** Na suíte de cenários, as duas empatam em segurança, aderência ao envelope e energia.
+- **Depois:** Na suíte de cenários, as duas se equivalem em segurança e energia, e a tabela teve aderência ao envelope ligeiramente maior (100 % contra 98,2 %, Tabela 4).
 
