@@ -38,4 +38,4 @@ Registro de trabalho, decidido item a item. Itens numerados como no `CONSOLIDADO
 
 ## Aplicação (07/12/2026)
 
-Aplicado no bloco 66 do `rev_v107.py` (D-76, PENDENTES_v107 item 66, REVISAR C109). A varredura achou e corrigiu quatro colisões: Quadro 43 "Seis das doze conferências"; "múltiplas luminárias" em 4.4 [736] e 7.12 [1091]; "em todas as avaliações" em 7.6; papel da rampa do nó em 6.2.4 [990]. Pendente: o Resumo e o Abstract passaram de uma página.
+Aplicado no bloco 66 do `rev_v107.py` (D-76, PENDENTES_v107 item 66, REVISAR C109). A varredura achou e corrigiu quatro colisões: Quadro 43 "Seis das doze conferências"; "múltiplas luminárias" em 4.4 [736] e 7.12 [1091]; "em todas as avaliações" em 7.6; papel da rampa do nó em 6.2.4 [990]. Resumo e Abstract depois compactados numa página cada, sem perder conteúdo (D-77).
