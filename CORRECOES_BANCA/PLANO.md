@@ -5,7 +5,9 @@ Itens citados como `N` ou `N.k` = numeração de `DEVOLUTIVA.md`.
 
 Estados: `a fazer` · `em análise` · `decidido` (registrado em DECISOES.md) · `aplicado vNN` · `revisado` (só os autores marcam) · `rebuttal ok`
 
-> **Versão de trabalho atual: v109** (07/12/2026) = v108 + folha de aprovação no leiaute do template da UNIP (D-81; `ferramentas_docx/folha_aprovacao_v109.py`); como a v108, traz o cabeçalho do Word e a revisão 111: para saber se os autores salvaram a v109, comparar a data de modificação e a revisão com 111. Mudança nova = v110 a partir da v109.
+> **Versão de trabalho atual: v110** (07/12/2026) = v109 salva pelos autores (revisão 112, 20:28, com ajustes deles) + agradecimentos aos dois professores reescritos, três linhas cada (D-82; `ferramentas_docx/agradecimentos_v110.py`); gerada copiando o arquivo salvo, traz o cabeçalho do Word e a revisão 112: para saber se os autores salvaram a v110, comparar a data de modificação e a revisão com 112. Mudança nova = v111 a partir da v110.
+>
+> Anterior: **v109 SALVA PELOS AUTORES** (07/12/2026, 20:28, revisão 112) = v108 + folha de aprovação no leiaute do template da UNIP (D-81; `ferramentas_docx/folha_aprovacao_v109.py`).
 >
 > Anterior: **v108** (07/12/2026) = v107 salva pelos autores + número de folhas da ficha catalográfica, 179 → 271 (D-80); gerada pela IA copiando o arquivo salvo, por isso traz o cabeçalho do Word e a revisão 111 da v107: para saber se os autores salvaram a v108, comparar a data de modificação e a revisão com 111. 
 >
