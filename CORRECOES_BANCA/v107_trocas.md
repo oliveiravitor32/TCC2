@@ -1,6 +1,6 @@
 # Trocas da v107 (gerado por ferramentas_docx/rev_v107.py)
 
-Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 64 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
+Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 65 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
 
 ### 3.7 [542] (C69 b)
 
@@ -616,4 +616,19 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 64 de PENDENTES_v107.md). Pará
 
 - **Antes:** casos_de_teste_20261205_234042.json; versão do código 606b34c
 - **Depois:** casos_de_teste_20261205_234042.json
+
+### 5.12 [958] (C104, credencial da frota)
+
+- **Antes:** o segundo ponto do CT20, com credencial própria, os pontos simulados do teste de carga (CT31) e os postes do recorte exibidos no painel, que compartilham uma credencial de demonstração
+- **Depois:** o segundo ponto do CT20, com credencial própria, e os 33 postes simulados do recorte, usados no teste de carga (CT31) e exibidos no painel, que compartilham uma credencial de demonstração
+
+### Apêndice B [1230] (C107, como conferir a ordem)
+
+- **Antes:** foi registrado no repositório antes da execução correspondente, e o histórico de versões do repositório público atesta essa ordem.
+- **Depois:** foi registrado no repositório antes da execução correspondente: no histórico de versões do repositório público, a data de registro de cada protocolo do Quadro 47 pode ser comparada com a do arquivo de resultado.
+
+### Apêndice B, título do Quadro 47 (C107)
+
+- **Antes:** Programas, dados e versões que reproduzem
+- **Depois:** Programas e dados que reproduzem
 

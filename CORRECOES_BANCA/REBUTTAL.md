@@ -138,7 +138,7 @@ A matriz de rastreabilidade (Quadro 41, 5.13) liga cada requisito ao objetivo es
 
 ### Item 11 — Hipóteses
 
-Agradecemos a orientação. As hipóteses passaram à Introdução (1.6), depois dos objetivos e antes da justificativa, com o mesmo conteúdo, para não formular hipótese depois do resultado: a H1 foi operacionalizada pela aderência ao envelope esperado, e a H2 perdeu a parte retórica. O Quadro 2 indica, para cada uma, a fundamentação, a subpergunta e os objetivos, as variáveis independente e dependente, a métrica, o critério de aceitação e o escopo da avaliação, e a nova subseção 3.7 descreve o procedimento de avaliação de cada hipótese.
+Agradecemos a orientação. As hipóteses passaram à Introdução (1.6), depois dos objetivos e antes da justificativa, com a mesma substância, para não formular hipótese depois do resultado: a H1 foi operacionalizada pela aderência ao envelope esperado, e a H2 perdeu a parte retórica. O Quadro 2 indica, para cada uma, a fundamentação, a subpergunta e os objetivos, as variáveis independente e dependente, a métrica, o critério de aceitação e o escopo da avaliação, e a nova subseção 3.7 descreve o procedimento de avaliação de cada hipótese.
 A síntese conclusiva está em 7.5 (Quadro 45), com critério explícito para cada categoria: a H2 foi sustentada, a H1 foi parcialmente sustentada e a H3 não foi sustentada.
 
 ### Item 13 — Estrutura acadêmica
