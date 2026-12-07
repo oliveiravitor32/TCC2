@@ -1,6 +1,6 @@
 # Trocas da v107 (gerado por ferramentas_docx/rev_v107.py)
 
-Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 63 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
+Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 64 de PENDENTES_v107.md). Parágrafos `[n]` do 'antes' pela **v106**. Para conferir no Word, procure (Ctrl+F) um trecho do **depois**.
 
 ### 3.7 [542] (C69 b)
 
@@ -471,4 +471,149 @@ Leitura guiada do REVISAR, 06/12/2026 (itens 1 a 63 de PENDENTES_v107.md). Pará
 
 - **Antes:** Na suíte de cenários, as duas empatam em segurança, aderência ao envelope e energia.
 - **Depois:** Na suíte de cenários, as duas se equivalem em segurança e energia, e a tabela teve aderência ao envelope ligeiramente maior (100 % contra 98,2 %, Tabela 4).
+
+### Apêndice B, Quadro 47, cabeçalho (commits fora do texto)
+
+- **Antes:** Comando e versão no repositório
+- **Depois:** Comando e arquivo de resultado
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 840800d; resultado 45d1e3c
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo f6d306c; resultado 7ad1b3c
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 785b245; resultado 0d3928e
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 034f190
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 034f190
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo da arquitetura a96f3a8; resultado afb87b3
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo f9f3573; resultados 0dcdf09 e 1793bc7; resultados vigentes em afb87b3
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 1793bc7; resultados vigentes em afb87b3
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo b69d78e; resultado 2360a2e; resultados vigentes em afb87b3
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 25a1ef5; resultados c2a31de e e84046f
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 32debde; resultado e61c315; resultados vigentes em afb87b3
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 034f190
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 2681dbf
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão a63a7ce
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 3c6a66d; resultados 6c04d4d e 471d901
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versões 1d7b3f7 e 396076b
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Critérios 081bbfe; registros 5be4c41
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão 1d7b3f7
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Versão a03a21f
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Critérios ca56361; correção do carimbo dos alertas 9f87305; registros 5a9360f
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Mapa 7a4083f; isolamento dos testes corrigido em ca70783; relatório 21286c5
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo b5f212c; programa ca70783, executado na versão 908bc8f; resultado e correção da medida da fila 3e20de0
+- **Depois:** .
+
+### Apêndice B, Quadro 47 (commits fora do texto)
+
+- **Antes:** . Protocolo 034de50 e adendo 1e6cbc7; resultado 39052ba
+- **Depois:** .
+
+### Apêndice B [1230] (commits fora do texto)
+
+- **Antes:** e o histórico de versões atesta essa ordem pelos identificadores do Quadro 47.
+- **Depois:** e o histórico de versões do repositório público atesta essa ordem.
+
+### Apêndice H, Conjunto 4 (commits fora do texto)
+
+- **Antes:** resultados vigentes na versão afb87b3 do repositório, de 08/10/2026 (Quadro 47)
+- **Depois:** resultados no repositório público (Apêndice B)
+
+### Apêndice H, Zurique (commits fora do texto)
+
+- **Antes:** com resumo SHA-256 iniciado por 34a41dce, registrado no repositório
+- **Depois:** com resumo SHA-256 registrado no repositório
+
+### Apêndice H, Melbourne (commits fora do texto)
+
+- **Antes:** com resumo SHA-256 iniciado por 2e8f9fc9, registrado no repositório
+- **Depois:** com resumo SHA-256 registrado no repositório
+
+### Apêndice I (commits fora do texto)
+
+- **Antes:** casos_de_teste_20261205_234042.json; versão do código 606b34c
+- **Depois:** casos_de_teste_20261205_234042.json
 
