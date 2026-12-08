@@ -1,5 +1,5 @@
 // Modal "de onde vem baixa/media/alta": as tres faixas da movimentacao
-// (tercis da serie de Zurique, 3.7), com a rampa de transicao e onde caiu o
+// (tercis da serie de Zurique, 4.7), com a rampa de transicao e onde caiu o
 // movimento observado e o previsto desta decisao. Os numeros vem da base de
 // regras da propria decisao (GET /eventos/{id}/explicacao), nao do painel.
 
@@ -100,7 +100,7 @@ export default function FaixasMovimento({ faixas, observada, prevista, reativo, 
             <b className="text-texto">Como foram tiradas:</b> nas contagens reais de pedestres de Zurique (15 min,
             14 sensores), cada contagem virou fração do pico do próprio sensor; todas foram postas em fila, da menor
             para a maior, e a fila foi cortada em três partes iguais (tercis). A NBR 5101 permite baixar a classe com
-            pouco movimento, mas não diz quanto é "pouco": é critério dos autores (seções 3.7 e 5.3 do TCC).
+            pouco movimento, mas não diz quanto é "pouco": é critério dos autores (seções 4.7 e 6.3 do TCC).
           </p>
           {Object.keys(reguas ?? {}).length > 0 && (
             <div className="text-suave">

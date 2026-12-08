@@ -32,7 +32,7 @@ function BotaoFaixas({ abrir }) {
   );
 }
 
-// Trechos que o poste enxerga: o "movimento agora" e o MAIOR deles (3.5.2).
+// Trechos que o poste enxerga: o "movimento agora" e o MAIOR deles (4.5).
 // Percentual pela regua de hoje; destaca o trecho que definiu a entrada.
 function nomeTrecho(t) {
   if (!t) return null;

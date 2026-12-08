@@ -1,6 +1,6 @@
 // Listas de apoio: cadeia de auditoria (decisoes), eventos recebidos e
 // alertas de diagnostico (RF11). Sao elas que tornam a execucao
-// inspecionavel decisao a decisao, como o TCC promete em 4.7.1.
+// inspecionavel decisao a decisao, como o TCC promete em 4.9.1.
 
 import { AlertOctagon, Radio, ScrollText } from "lucide-react";
 import { Cartao } from "./Cartoes";

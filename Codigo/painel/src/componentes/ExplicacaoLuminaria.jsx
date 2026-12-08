@@ -2,7 +2,7 @@
 // cada uma com os trechos que ela olhou e o trecho que definiu o nivel com o
 // fundo escuro. Cada decisao e do poste (ou do grupo dele), nao do trecho: o
 // servico le a publicacao vigente de cada trecho e usa a ocorrencia (se
-// houver em qualquer um) ou o MAIOR movimento pela regua (3.5.2).
+// houver em qualquer um) ou o MAIOR movimento pela regua (4.5).
 
 import { useEffect, useState } from "react";
 import { ArrowDown, ArrowRight, ArrowUp, ChevronDown, ChevronRight, Equal } from "lucide-react";

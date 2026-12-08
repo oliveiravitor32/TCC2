@@ -1,4 +1,4 @@
-// Painel de acompanhamento (TCC 4.6.1, RF08).
+// Painel de acompanhamento (TCC 4.2.4, RF08).
 //
 // Le o historico pela interface REST e exibe, lado a lado, o dado recebido,
 // o nivel pretendido pela inferencia, a correcao imposta pela camada de
@@ -350,7 +350,7 @@ export default function App() {
       <footer className="w-full bg-tinta text-[11px] leading-relaxed text-white/70">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center sm:px-6">
         O painel não decide: o botão de simulação só publica o volume ou a ocorrência de um trecho, como a plataforma
-        de monitoramento faria. A decisão é produzida no serviço municipal e verificada contra
+        de monitoramento faria. A decisão é produzida no serviço de decisão e verificada contra
         a ABNT NBR 5101 antes de qualquer comando; nenhum dado pessoal trafega aqui
         (RNF08).
         </div>

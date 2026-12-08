@@ -1,4 +1,4 @@
-// Cliente da interface de dados urbanos (TCC 4.6.2, Quadro 14).
+// Cliente da interface de dados urbanos (TCC 4.2.3 e Quadro 36).
 //
 // A base vem de VITE_API_URL: em desenvolvimento, o uvicorn local; na
 // Vercel, a URL publica da VM. Sem ela, o painel nao inventa dado - mostra
@@ -75,7 +75,7 @@ export const api = {
   energia: (params) => pegar("/energia", params),
 };
 
-// Rotulos das correcoes da camada de verificacao (3.7).
+// Rotulos das correcoes da camada de verificacao (4.7).
 export const RESTRICOES = {
   nenhuma: { texto: "sem correção", cor: "text-suave", fundo: "bg-borda/40" },
   piso: { texto: "piso da classe", cor: "text-piso", fundo: "bg-piso/15" },
@@ -98,7 +98,7 @@ export const lux = (v, casas = 2) =>
   v === null || v === undefined ? "--" : `${Number(v).toFixed(casas)} lx`;
 
 // Fronteiras da movimentacao (observada e prevista): os tercis da serie adotada
-// (3.7) - Zurique, base v6-zurique (decisao/regras/v6-zurique.toml).
+// (4.7 e 5.3) - Zurique, base v6-zurique (decisao/regras/v6-zurique.toml).
 export const TERCIS = [0.0693, 0.2946];
 export const faixaMov = (v) =>
   v === null || v === undefined ? "sem dado" : v < TERCIS[0] ? "baixa" : v < TERCIS[1] ? "média" : "alta";
@@ -131,7 +131,7 @@ export const descreverEvento = (e) =>
       : `ocorrência: ${OCORRENCIAS[e.ocorrencia]}`
     : `${num(e.pessoas_media)} ${Number(e.pessoas_media) === 1 ? "pessoa" : "pessoas"} em média`;
 
-// Degrau de classe da inferencia (3.7): 0 = classe da via, 1 = uma abaixo,
+// Degrau de classe da inferencia (4.7): 0 = classe da via, 1 = uma abaixo,
 // 2 = classe minima admitida. Valores intermediarios = mistura das regras.
 export const descreverDegrau = (d) =>
   d === null || d === undefined

@@ -1,5 +1,5 @@
 // Cartoes do topo: a cadeia de uma decisao, da esquerda para a direita
-// (RF08). E a leitura que o TCC pede em 4.6: o dado que entrou, o nivel que
+// (RF08). E a leitura que o TCC pede em 4.2.4: o dado que entrou, o nivel que
 // a inferencia pretendeu, a correcao que a verificacao impos e a luz que o
 // no entregou.
 

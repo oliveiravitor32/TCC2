@@ -1,6 +1,6 @@
 // Trajetoria do nivel ao longo do tempo (RF08).
 //
-// O no so responde a cada comando (uma telemetria por decisao, 3.13.2) e
+// O no so responde a cada comando (uma telemetria por decisao, 4.9) e
 // executa a rampa sozinho entre um comando e outro (DIVERGENCIAS 71). Por
 // isso a linha azul e o nivel ESPERADO no no, refeito aqui com a mesma regra
 // do controlador (decisao/rampa.py, firmware/no/no.ino): sobe na hora, desce

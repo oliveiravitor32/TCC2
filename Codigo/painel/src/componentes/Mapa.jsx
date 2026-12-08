@@ -36,7 +36,7 @@ function saude(p) {
   return SAUDE.ok;
 }
 
-// Volume vigente do trecho (normalizado pela regua) -> faixa dos tercis (3.7).
+// Volume vigente do trecho (normalizado pela regua) -> faixa dos tercis (4.7).
 function corTrecho(t) {
   if (t.ocorrencia_aberta) return { cor: "#c62828", texto: "ocorrência aberta" };
   const v = t.nivel_observado;
@@ -46,7 +46,7 @@ function corTrecho(t) {
   return { cor: "#f97316", texto: "movimento alto" };
 }
 
-// Raio da associacao poste -> trecho (3.5.2; cadastro/associar.py RAIO_M):
+// Raio da associacao poste -> trecho (4.5; cadastro/associar.py RAIO_M):
 // todo trecho a ate esta distancia do poste entra na decisao dele.
 const RAIO_ASSOCIACAO_M = 25;
 

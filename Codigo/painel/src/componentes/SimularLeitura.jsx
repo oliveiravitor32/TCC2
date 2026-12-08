@@ -8,9 +8,9 @@ import { useMemo, useState } from "react";
 import { Minus, Plus, Send, X } from "lucide-react";
 import { TERCIS, agoraServidor, api, faixaMov } from "../api";
 
-// Atalhos de volume calculados pela REGUA do trecho escolhido (3.6): cada
+// Atalhos de volume calculados pela REGUA do trecho escolhido (4.6): cada
 // rua tem o seu "cheio" tipico, e o servico compara o volume com ele. O nivel
-// normalizado (pessoas / regua) cai nas faixas dos tercis (3.7); os alvos
+// normalizado (pessoas / regua) cai nas faixas dos tercis (4.7); os alvos
 // abaixo ficam no meio de cada faixa.
 const ALVOS = [
   { rotulo: "vazia", nivel: 0 },

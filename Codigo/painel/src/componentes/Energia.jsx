@@ -1,9 +1,9 @@
-// Consumo estimado, projetado para a luminaria de referencia (TCC 3.11, RF12).
+// Consumo estimado, projetado para a luminaria de referencia (TCC 3.8, RF12).
 //
 // A area amarela e a potencia derivada da LUZ MEDIDA pelo sensor; o retangulo
 // cinza atras dela e o que a mesma luminaria consumiria em fluxo pleno
-// constante, que e o regime praticamente invariante de hoje (2.3). A distancia
-// entre as duas e a economia.
+// constante, que e o regime de operacao descrito no problema de pesquisa (1.2).
+// A distancia entre as duas e a reducao estimada, nao medida.
 //
 // A conta vem pronta do servidor (endpoint /energia), que usa o mesmo modulo
 // que produz os resultados do Capitulo 5: assim nao existe uma segunda
@@ -33,7 +33,7 @@ export default function Energia({ energia }) {
     divergencia_entre_estimativas: divergencia, luminaria, janela_min: janela,
   } = energia;
 
-  const economia = razao != null ? 1 - razao : null;
+  const reducao = razao != null ? 1 - razao : null;
 
   return (
     <Cartao icone={Gauge} titulo={`consumo estimado · ${luminaria} · ${janela} min`}>
@@ -49,11 +49,11 @@ export default function Energia({ energia }) {
             rotulo="ante o fluxo pleno"
             // acima do pleno (luz externa no sensor, por exemplo) o sinal se inverte;
             // antes saia "−-1550.9%"
-            valor={economia != null
-              ? `${economia >= 0 ? "−" : "+"}${Math.abs(economia * 100).toFixed(1)}%`
+            valor={reducao != null
+              ? `${reducao >= 0 ? "−" : "+"}${Math.abs(reducao * 100).toFixed(1)}%`
               : "--"}
             detalhe={razao != null ? `consome ${(razao * 100).toFixed(1)}% do pleno` : ""}
-            icone={economia > 0 ? TrendingDown : null}
+            icone={reducao > 0 ? TrendingDown : null}
           />
         </dl>
       </div>
@@ -61,7 +61,7 @@ export default function Energia({ energia }) {
       <p className="mt-3 text-[11px] leading-relaxed text-suave">
         Estimativa derivada da iluminância medida, e não medição elétrica: supõe potência
         proporcional ao nível e despreza o consumo fixo do driver e do controlador, o que
-        a torna um limite superior otimista (3.11).
+        a torna um limite superior otimista (3.8).
         {divergencia != null && (
           <> Divergência para a estimativa pelo comando: {(divergencia * 100).toFixed(1)}%.</>
         )}
